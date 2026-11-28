@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **377**
+Total repositories: **378**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -446,9 +446,7 @@ Collected GitHub skill repository.
 
 ### [FengruGaga/research-figure-studio](https://github.com/FengruGaga/research-figure-studio)
 
-Create and iteratively improve editable scientific method diagrams, experimental workflows and result charts from descriptions, code, reference figures, and screenshot feedback. Use for research-figure design, scientific palettes, process and structure diagrams, 科研绘图、论文配图、配色优化 and layout corrections. Produces vector artwork and reproducible drawing code.
-
-Example skill path: `skills/research-figure-studio/SKILL.md`
+Collected GitHub skill repository.
 
 ### [Ficere/archer](https://github.com/Ficere/archer)
 
@@ -522,6 +520,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [haohao6666666/MCMICM-skill](https://github.com/haohao6666666/MCMICM-skill)
+
+数学建模竞赛（MCM/ICM 美赛、APMCM 亚太赛、国赛英文论文等）论文插图的 O 奖级绘图规范与工具：统一配色（从 10 篇 O 奖论文像素聚类得到的 4 套色板，已过色盲/灰度检查）、按 LaTeX 实际版心宽度出图、标注技巧（增幅标签、区域命名、阈值线、置信带、局部放大）、"Our Work" 框架图生成、图表数量与位置规划、渲染后目视检查。只要用户要为建模论文画图、美化/统一现有图片、选配色、画流程图/技术路线图/框架图、做灵敏度图或结果对比图，或说"图不好看""把图改成 O 奖风格""统一图的颜色字体"，就使用本技能，即使没有提到"美赛"。不用于网页仪表盘或与建模论文无关的通用数据可视化。
+
+Example skill path: `skills/mcm-figure-style/SKILL.md`
+
 ### [helplessness/benchthread](https://github.com/helplessness/benchthread)
 
 Collected GitHub skill repository.
@@ -580,9 +584,7 @@ Collected GitHub skill repository.
 
 ### [Insightwithhari/rbai-cli](https://github.com/Insightwithhari/rbai-cli)
 
-Drive RBAi, the research assistant for the life sciences, through its command line (rbai): literature reviews, research projects and their sources, questions to the RBAi assistant (UniProt, PDB, Ensembl, ClinVar, PubMed and more), Galaxy analyses, Structure Studio, slides, Report Writer pages, files and Connect, all in the user's own RBAi account. Use when the user asks for biomedical or life-science research work through RBAi, or mentions rbai or RBAi.
-
-Example skill path: `skills/rbai/SKILL.md`
+Collected GitHub skill repository.
 
 ### [irrrricardo/fig-cos](https://github.com/irrrricardo/fig-cos)
 
@@ -862,9 +864,7 @@ Collected GitHub skill repository.
 
 ### [mobashirrahman/agentic-scientist](https://github.com/mobashirrahman/agentic-scientist)
 
-Exact signatures and docstrings of the installed library versions and of our own helpers (src.v2.*). Use before calling an unfamiliar function, to avoid version-mismatch crashes.
-
-Example skill path: `agentic_scientist/skills/api-docs/SKILL.md`
+Collected GitHub skill repository.
 
 ### [mtchuang1981/clin-data-nav](https://github.com/mtchuang1981/clin-data-nav)
 
@@ -1300,9 +1300,7 @@ Collected GitHub skill repository.
 
 ### [the-omics-os/lobster](https://github.com/the-omics-os/lobster)
 
-Develop and extend Lobster AI: agent plugins, stateless services, tool metadata, provenance IR, figure templates, contract tests, and local CLI behavior. Use for creating an agent or service, fixing Lobster code, adding a tool, understanding architecture, migrating a plugin, or writing tests. Before adding a new capability, follow the need-first planning workflow. Generate new agent packages with lobster scaffold agent, not by hand.
-
-Example skill path: `lobster/skills/lobster-dev/SKILL.md`
+Collected GitHub skill repository.
 
 ### [the8thday/AgenticPrism-SKILL](https://github.com/the8thday/AgenticPrism-SKILL)
 
