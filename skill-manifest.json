@@ -666,6 +666,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "JordideRaad/ConsGen-Scientific-Agent-Framework",
+    "cloneUrl": "https://github.com/JordideRaad/ConsGen-Scientific-Agent-Framework.git",
+    "localPath": "open-source/JordideRaad/ConsGen-Scientific-Agent-Framework",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/JordideRaad/ConsGen-Scientific-Agent-Framework",
+    "addedAt": "2026-11-29T21:35:19.874132Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "JuneYaooo/clinical-calculator",
     "cloneUrl": "https://github.com/JuneYaooo/clinical-calculator.git",
     "localPath": "open-source/JuneYaooo/clinical-calculator",
@@ -1746,6 +1755,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "diediray/bioinformatics-collaboration",
+    "cloneUrl": "https://github.com/diediray/bioinformatics-collaboration.git",
+    "localPath": "open-source/diediray/bioinformatics-collaboration",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/diediray/bioinformatics-collaboration",
+    "addedAt": "2026-11-29T21:35:58.170523Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "dks71yy-boop/plant-proteomics-skill",
     "cloneUrl": "https://github.com/dks71yy-boop/plant-proteomics-skill.git",
     "localPath": "open-source/dks71yy-boop/plant-proteomics-skill",
@@ -2302,6 +2320,15 @@
     "upstreamUrl": "https://github.com/ma-compbio-lab/SkillFoundry",
     "addedAt": "2026-04-11T17:13:46.638604Z",
     "addedBy": "migration-script"
+  },
+  {
+    "fullName": "ma-compbio-lab/TissueAgent",
+    "cloneUrl": "https://github.com/ma-compbio-lab/TissueAgent.git",
+    "localPath": "open-source/ma-compbio-lab/TissueAgent",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/ma-compbio-lab/TissueAgent",
+    "addedAt": "2026-11-29T21:36:31.455431Z",
+    "addedBy": "github-actions"
   },
   {
     "fullName": "makidav/clinical-assistant",

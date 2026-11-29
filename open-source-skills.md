@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **378**
+Total repositories: **381**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -368,6 +368,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [diediray/bioinformatics-collaboration](https://github.com/diediray/bioinformatics-collaboration)
+
+根据当前任务的实际目的与整段上下文判断。在理解、设计、解释或推进生物医学、生物学研究与生信分析相关工作时默认使用，并联动 useful-judgment（说人话）；承接同一研究目标的后续交流持续沿用。
+
+Example skill path: `skills/bioinformatics-collaboration/SKILL.md`
+
 ### [dks71yy-boop/plant-proteomics-skill](https://github.com/dks71yy-boop/plant-proteomics-skill)
 
 Collected GitHub skill repository.
@@ -522,9 +528,7 @@ Collected GitHub skill repository.
 
 ### [haohao6666666/MCMICM-skill](https://github.com/haohao6666666/MCMICM-skill)
 
-数学建模竞赛（MCM/ICM 美赛、APMCM 亚太赛、国赛英文论文等）论文插图的 O 奖级绘图规范与工具：统一配色（从 10 篇 O 奖论文像素聚类得到的 4 套色板，已过色盲/灰度检查）、按 LaTeX 实际版心宽度出图、标注技巧（增幅标签、区域命名、阈值线、置信带、局部放大）、"Our Work" 框架图生成、图表数量与位置规划、渲染后目视检查。只要用户要为建模论文画图、美化/统一现有图片、选配色、画流程图/技术路线图/框架图、做灵敏度图或结果对比图，或说"图不好看""把图改成 O 奖风格""统一图的颜色字体"，就使用本技能，即使没有提到"美赛"。不用于网页仪表盘或与建模论文无关的通用数据可视化。
-
-Example skill path: `skills/mcm-figure-style/SKILL.md`
+Collected GitHub skill repository.
 
 ### [helplessness/benchthread](https://github.com/helplessness/benchthread)
 
@@ -661,6 +665,12 @@ Collected GitHub skill repository.
 ### [jonfunk21/co-scientist](https://github.com/jonfunk21/co-scientist)
 
 Collected GitHub skill repository.
+
+### [JordideRaad/ConsGen-Scientific-Agent-Framework](https://github.com/JordideRaad/ConsGen-Scientific-Agent-Framework)
+
+Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.
+
+Example skill path: `.claude/skills/codebase-design/SKILL.md`
 
 ### [jostelzer/grounded](https://github.com/jostelzer/grounded)
 
@@ -805,6 +815,12 @@ Collected GitHub skill repository.
 ### [ma-compbio-lab/SkillFoundry](https://github.com/ma-compbio-lab/SkillFoundry)
 
 Collected GitHub skill repository.
+
+### [ma-compbio-lab/TissueAgent](https://github.com/ma-compbio-lab/TissueAgent)
+
+Final ccc_ensemble step. Run the shipped aggregator; it inner-joins the four member score tables and writes project/outputs/ccc_ensemble.csv.
+
+Example skill path: `knowledge/skills/ccc-aggregate/SKILL.md`
 
 ### [makidav/clinical-assistant](https://github.com/makidav/clinical-assistant)
 
