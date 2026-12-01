@@ -3177,6 +3177,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "vxxqv/workflow-verification-skills",
+    "cloneUrl": "https://github.com/vxxqv/workflow-verification-skills.git",
+    "localPath": "open-source/vxxqv/workflow-verification-skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/vxxqv/workflow-verification-skills",
+    "addedAt": "2026-12-01T04:28:39.729924Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "waldronlab/agent-protocol-standard",
     "cloneUrl": "https://github.com/waldronlab/agent-protocol-standard.git",
     "localPath": "open-source/waldronlab/agent-protocol-standard",

@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **381**
+Total repositories: **382**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -370,9 +370,7 @@ Collected GitHub skill repository.
 
 ### [diediray/bioinformatics-collaboration](https://github.com/diediray/bioinformatics-collaboration)
 
-根据当前任务的实际目的与整段上下文判断。在理解、设计、解释或推进生物医学、生物学研究与生信分析相关工作时默认使用，并联动 useful-judgment（说人话）；承接同一研究目标的后续交流持续沿用。
-
-Example skill path: `skills/bioinformatics-collaboration/SKILL.md`
+Collected GitHub skill repository.
 
 ### [dks71yy-boop/plant-proteomics-skill](https://github.com/dks71yy-boop/plant-proteomics-skill)
 
@@ -668,9 +666,7 @@ Collected GitHub skill repository.
 
 ### [JordideRaad/ConsGen-Scientific-Agent-Framework](https://github.com/JordideRaad/ConsGen-Scientific-Agent-Framework)
 
-Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.
-
-Example skill path: `.claude/skills/codebase-design/SKILL.md`
+Collected GitHub skill repository.
 
 ### [jostelzer/grounded](https://github.com/jostelzer/grounded)
 
@@ -818,9 +814,7 @@ Collected GitHub skill repository.
 
 ### [ma-compbio-lab/TissueAgent](https://github.com/ma-compbio-lab/TissueAgent)
 
-Final ccc_ensemble step. Run the shipped aggregator; it inner-joins the four member score tables and writes project/outputs/ccc_ensemble.csv.
-
-Example skill path: `knowledge/skills/ccc-aggregate/SKILL.md`
+Collected GitHub skill repository.
 
 ### [makidav/clinical-assistant](https://github.com/makidav/clinical-assistant)
 
@@ -1377,6 +1371,12 @@ Collected GitHub skill repository.
 ### [vsff6/bioagent-genomics](https://github.com/vsff6/bioagent-genomics)
 
 Collected GitHub skill repository.
+
+### [vxxqv/workflow-verification-skills](https://github.com/vxxqv/workflow-verification-skills)
+
+Check typed single-cell metadata, labelled count matrices, and observation binding across an exported handoff. Use when comparing exports from tools such as AnnData, Seurat or SingleCellExperiment, or when a downstream step assigns metadata to an observation-indexed matrix.
+
+Example skill path: `skills/audit-single-cell-handoff/SKILL.md`
 
 ### [waldronlab/agent-protocol-standard](https://github.com/waldronlab/agent-protocol-standard)
 
