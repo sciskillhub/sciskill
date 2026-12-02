@@ -1656,6 +1656,33 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "cosmicprawin-ux/compbio-agent",
+    "cloneUrl": "https://github.com/cosmicprawin-ux/compbio-agent.git",
+    "localPath": "open-source/cosmicprawin-ux/compbio-agent",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/cosmicprawin-ux/compbio-agent",
+    "addedAt": "2026-12-02T12:17:19.483232Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "cosmicprawin-ux/compbio-skills",
+    "cloneUrl": "https://github.com/cosmicprawin-ux/compbio-skills.git",
+    "localPath": "open-source/cosmicprawin-ux/compbio-skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/cosmicprawin-ux/compbio-skills",
+    "addedAt": "2026-12-02T12:19:43.335078Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "cyanheads/clingen-mcp-server",
+    "cloneUrl": "https://github.com/cyanheads/clingen-mcp-server.git",
+    "localPath": "open-source/cyanheads/clingen-mcp-server",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/cyanheads/clingen-mcp-server",
+    "addedAt": "2026-12-02T12:15:42.194897Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "cyanheads/ensembl-mcp-server",
     "cloneUrl": "https://github.com/cyanheads/ensembl-mcp-server.git",
     "localPath": "open-source/cyanheads/ensembl-mcp-server",
@@ -2241,6 +2268,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "kiki154546/molchi",
+    "cloneUrl": "https://github.com/kiki154546/molchi.git",
+    "localPath": "open-source/kiki154546/molchi",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/kiki154546/molchi",
+    "addedAt": "2026-12-02T12:20:48.380829Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "kikixiong/craft-scientific-figure-prompts",
     "cloneUrl": "https://github.com/kikixiong/craft-scientific-figure-prompts.git",
     "localPath": "open-source/kikixiong/craft-scientific-figure-prompts",
@@ -2700,6 +2736,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "pkotecha-eng/aria-mcp-server",
+    "cloneUrl": "https://github.com/pkotecha-eng/aria-mcp-server.git",
+    "localPath": "open-source/pkotecha-eng/aria-mcp-server",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/pkotecha-eng/aria-mcp-server",
+    "addedAt": "2026-12-02T12:21:22.838100Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "pmall/curation",
     "cloneUrl": "https://github.com/pmall/curation.git",
     "localPath": "open-source/pmall/curation",
@@ -3042,6 +3087,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "terravic/foldseek-structural-search-skill",
+    "cloneUrl": "https://github.com/terravic/foldseek-structural-search-skill.git",
+    "localPath": "open-source/terravic/foldseek-structural-search-skill",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/terravic/foldseek-structural-search-skill",
+    "addedAt": "2026-12-02T12:15:51.353450Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "terravic/human-protein-atlas-database-visualize-skill",
     "cloneUrl": "https://github.com/terravic/human-protein-atlas-database-visualize-skill.git",
     "localPath": "open-source/terravic/human-protein-atlas-database-visualize-skill",
@@ -3249,6 +3303,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "xck0903/science-figure-blender",
+    "cloneUrl": "https://github.com/xck0903/science-figure-blender.git",
+    "localPath": "open-source/xck0903/science-figure-blender",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/xck0903/science-figure-blender",
+    "addedAt": "2026-12-02T12:20:44.618704Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "xcl2005/academic-paper-writing-skill",
     "cloneUrl": "https://github.com/xcl2005/academic-paper-writing-skill.git",
     "localPath": "open-source/xcl2005/academic-paper-writing-skill",
@@ -3408,6 +3471,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/zhoy0409-debug/scholarflow-skills",
     "addedAt": "2026-07-04T15:06:34.435304Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "zhuangl/stix-paper-figures",
+    "cloneUrl": "https://github.com/zhuangl/stix-paper-figures.git",
+    "localPath": "open-source/zhuangl/stix-paper-figures",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/zhuangl/stix-paper-figures",
+    "addedAt": "2026-12-02T12:20:46.306157Z",
     "addedBy": "github-actions"
   },
   {
