@@ -369,6 +369,15 @@
     "addedBy": "migration-script"
   },
   {
+    "fullName": "Corollary-Labs-bio/corollary-mcp",
+    "cloneUrl": "https://github.com/Corollary-Labs-bio/corollary-mcp.git",
+    "localPath": "open-source/Corollary-Labs-bio/corollary-mcp",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Corollary-Labs-bio/corollary-mcp",
+    "addedAt": "2026-12-03T16:18:00.937619Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "Curtisflo/karyon",
     "cloneUrl": "https://github.com/Curtisflo/karyon.git",
     "localPath": "open-source/Curtisflo/karyon",
@@ -1266,6 +1275,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/WUWeifeng710/bioinfo-trust-framework",
     "addedAt": "2026-09-19T17:01:37.640278Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "WhatBiNf/research-orchestrator-antigravity",
+    "cloneUrl": "https://github.com/WhatBiNf/research-orchestrator-antigravity.git",
+    "localPath": "open-source/WhatBiNf/research-orchestrator-antigravity",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/WhatBiNf/research-orchestrator-antigravity",
+    "addedAt": "2026-12-03T16:17:26.052207Z",
     "addedBy": "github-actions"
   },
   {

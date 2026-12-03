@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **390**
+Total repositories: **392**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -300,17 +300,19 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [Corollary-Labs-bio/corollary-mcp](https://github.com/Corollary-Labs-bio/corollary-mcp)
+
+Choose and run open scientific AI models and bioinformatics tools through Corollary. Use when the user asks which model or tool fits a biology or chemistry task (protein structure prediction, protein design, docking, antibodies, genomics, single-cell, ADMET, phage or CRISPR analysis), what a model's licence allows, where to run a model without a GPU, or wants a model run or a scientific analysis done from code.
+
+Example skill path: `skills/corollary-science/SKILL.md`
+
 ### [cosmicprawin-ux/compbio-agent](https://github.com/cosmicprawin-ux/compbio-agent)
 
-Start or resume a named CompBio Agent CLI session and review evidence from a project file or retrieved skill. Use for CompBio follow-ups, session isolation, or provenance checks.
-
-Example skill path: `skills/compbio-agent-project-session/SKILL.md`
+Collected GitHub skill repository.
 
 ### [cosmicprawin-ux/compbio-skills](https://github.com/cosmicprawin-ux/compbio-skills)
 
-Review docking preparation and results while separating chemical/pose plausibility, pose ranking, screening enrichment and affinity evidence.
-
-Example skill path: `skills/docking-and-screening/intake/docking-evidence-review/SKILL.md`
+Collected GitHub skill repository.
 
 ### [Curtisflo/karyon](https://github.com/Curtisflo/karyon)
 
@@ -318,9 +320,7 @@ Collected GitHub skill repository.
 
 ### [cyanheads/clingen-mcp-server](https://github.com/cyanheads/clingen-mcp-server)
 
-Scaffold an MCP App tool + UI resource pair. Use when the user asks to add a tool with interactive UI, create an MCP App, or build a visual/interactive tool.
-
-Example skill path: `framework-skills/add-app-tool/SKILL.md`
+Collected GitHub skill repository.
 
 ### [cyanheads/ensembl-mcp-server](https://github.com/cyanheads/ensembl-mcp-server)
 
@@ -760,9 +760,7 @@ Collected GitHub skill repository.
 
 ### [kiki154546/molchi](https://github.com/kiki154546/molchi)
 
-AI 药物发现分子评审。当用户给出一批 SMILES/CSV、要求评估成药性/给药途径/工艺门槛/毒理风险/靶点候选池筛选/上市药对标时使用。基于本地 MCP 工具链 aidd（14 个工具）+ 经真实数据校准的规则/模型混合评审，输出可审计的标签报告而非分数。
-
-Example skill path: `bundle/skills/molchi/SKILL.md`
+Collected GitHub skill repository.
 
 ### [kikixiong/craft-scientific-figure-prompts](https://github.com/kikixiong/craft-scientific-figure-prompts)
 
@@ -1062,9 +1060,7 @@ Collected GitHub skill repository.
 
 ### [pkotecha-eng/aria-mcp-server](https://github.com/pkotecha-eng/aria-mcp-server)
 
-Use ARIA's search_pubmed, search_clinical_trials and search_isrctn tools for clinical research questions - literature searches, evidence reviews for a drug or intervention in a condition, finding or checking registered trials (ClinicalTrials.gov NCT IDs, UK/European ISRCTN IDs), trial status and eligibility criteria, safety or adverse-event evidence, and "is there a trial for X?" questions. Covers which tool to use, query construction, multi-step workflows, handling empty, truncated or partial results, and citing PMIDs, NCT IDs and ISRCTN IDs without inventing any. Not for individual diagnosis or treatment advice.
-
-Example skill path: `skills/aria-clinical-research/SKILL.md`
+Collected GitHub skill repository.
 
 ### [PlutoLei/paperbanana-skill](https://github.com/PlutoLei/paperbanana-skill)
 
@@ -1320,9 +1316,7 @@ Collected GitHub skill repository.
 
 ### [terravic/foldseek-structural-search-skill](https://github.com/terravic/foldseek-structural-search-skill)
 
-Performs 3D structural searches of proteins against various databases (PDB, AlphaFold, CATH, MGnify, etc.) using the Foldseek API and generates an interactive 3D structure and alignment visualization dashboard. Use ONLY when the user provides a physical 3D coordinate file (.cif, .mmcif, or .pdb) and wants to find structurally similar proteins. Do NOT use if the user only provides a protein sequence, gene name, or UniProt ID.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [terravic/human-protein-atlas-database-visualize-skill](https://github.com/terravic/human-protein-atlas-database-visualize-skill)
 
@@ -1428,6 +1422,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [WhatBiNf/research-orchestrator-antigravity](https://github.com/WhatBiNf/research-orchestrator-antigravity)
+
+Tiered scientific audit checklist for environmental, microbiology, and natural science research: Quick Audit (default for Standard tasks) and Full Red-Team Audit (Deep submission-grade). Covers citation verification, statistical rigor, and numeric parity.
+
+Example skill path: `skills/audit-checklist/SKILL.md`
+
 ### [wjulien888-tech/research-figure-skill](https://github.com/wjulien888-tech/research-figure-skill)
 
 Collected GitHub skill repository.
@@ -1450,9 +1450,7 @@ Collected GitHub skill repository.
 
 ### [xck0903/science-figure-blender](https://github.com/xck0903/science-figure-blender)
 
-Design and build scientific schematics, Blender illustrations, and technical or real-world 3D visualizations through a structured interview, visual reference research, sketch review, and editable production. Use for 科研示意图、三维制图、Blender 建模, including biological structures, fibers and soft matter, experimental apparatus in operation, transfer systems, furniture, and scientific process diagrams. Use the requested plotting workflow for data charts.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [xcl2005/academic-paper-writing-skill](https://github.com/xcl2005/academic-paper-writing-skill)
 
@@ -1560,9 +1558,7 @@ Collected GitHub skill repository.
 
 ### [zhuangl/stix-paper-figures](https://github.com/zhuangl/stix-paper-figures)
 
-Create and refine multi-panel scientific figures at their final print width with STIX Two typography. Use for consistent figure sets, vector export, or horizontal labels on calculated contour lines. 适用于论文组图、刊印字号与等值线嵌字。
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [zinxj/uikit-expert-skill](https://github.com/zinxj/uikit-expert-skill)
 
