@@ -1998,6 +1998,15 @@
     "addedBy": "migration-script"
   },
   {
+    "fullName": "ghchinoy/cellgemma",
+    "cloneUrl": "https://github.com/ghchinoy/cellgemma.git",
+    "localPath": "open-source/ghchinoy/cellgemma",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/ghchinoy/cellgemma",
+    "addedAt": "2026-12-04T21:50:53.626170Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "google-deepmind/science-skills",
     "cloneUrl": "https://github.com/google-deepmind/science-skills.git",
     "localPath": "open-source/google-deepmind/science-skills",
@@ -2733,6 +2742,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/pengqianhan/codex-paper-figure-skill",
     "addedAt": "2026-10-06T19:21:50.656801Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "penguinyogurt/BioHacks-2026",
+    "cloneUrl": "https://github.com/penguinyogurt/BioHacks-2026.git",
+    "localPath": "open-source/penguinyogurt/BioHacks-2026",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/penguinyogurt/BioHacks-2026",
+    "addedAt": "2026-12-04T21:52:14.241958Z",
     "addedBy": "github-actions"
   },
   {

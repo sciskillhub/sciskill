@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **392**
+Total repositories: **394**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -302,9 +302,7 @@ Collected GitHub skill repository.
 
 ### [Corollary-Labs-bio/corollary-mcp](https://github.com/Corollary-Labs-bio/corollary-mcp)
 
-Choose and run open scientific AI models and bioinformatics tools through Corollary. Use when the user asks which model or tool fits a biology or chemistry task (protein structure prediction, protein design, docking, antibodies, genomics, single-cell, ADMET, phage or CRISPR analysis), what a model's licence allows, where to run a model without a GPU, or wants a model run or a scientific analysis done from code.
-
-Example skill path: `skills/corollary-science/SKILL.md`
+Collected GitHub skill repository.
 
 ### [cosmicprawin-ux/compbio-agent](https://github.com/cosmicprawin-ux/compbio-agent)
 
@@ -513,6 +511,12 @@ Collected GitHub skill repository.
 ### [genepattern/module-toolkit](https://github.com/genepattern/module-toolkit)
 
 Collected GitHub skill repository.
+
+### [ghchinoy/cellgemma](https://github.com/ghchinoy/cellgemma)
+
+Turns a coding agent into a disciplined CellGemma (google/cellgemma-e4b) virtual perturbation analyst across both local Apple Silicon (mlx-lm / chrispatil/cellgemma-mlx-tuned + pure-NumPy ExpressionDecoder) and remote Google Colab (googlecolab/colab-mcp). Enforces CellGemma's strict non-conversational Gemma 4 prompt schema, hardware/precision guardrails (including the T4 float16 collapse veto and MLX 8-bit vs. BF16 sizing), Exploratory (n=1) vs. Replicate Consensus (n=5-10) run modes, PubChem SMILES verification, dataset-matched Stage 2 ExpressionDecoder loading, programmatic Enrichr/MyGene pathway grounding, and mandatory in silico caveats. Use whenever running CellGemma locally or on Colab, designing virtual drug/CRISPR screens, or analyzing CellGemma +GENE/-GENE and LFC outputs.
+
+Example skill path: `skills/cellgemma-analyst/SKILL.md`
 
 ### [google-deepmind/science-skills](https://github.com/google-deepmind/science-skills)
 
@@ -1050,6 +1054,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [penguinyogurt/BioHacks-2026](https://github.com/penguinyogurt/BioHacks-2026)
+
+Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations.
+
+Example skill path: `.claude/skills/animate/SKILL.md`
+
 ### [pgraber/agentic-research-loop](https://github.com/pgraber/agentic-research-loop)
 
 Collected GitHub skill repository.
@@ -1424,9 +1434,7 @@ Collected GitHub skill repository.
 
 ### [WhatBiNf/research-orchestrator-antigravity](https://github.com/WhatBiNf/research-orchestrator-antigravity)
 
-Tiered scientific audit checklist for environmental, microbiology, and natural science research: Quick Audit (default for Standard tasks) and Full Red-Team Audit (Deep submission-grade). Covers citation verification, statistical rigor, and numeric parity.
-
-Example skill path: `skills/audit-checklist/SKILL.md`
+Collected GitHub skill repository.
 
 ### [wjulien888-tech/research-figure-skill](https://github.com/wjulien888-tech/research-figure-skill)
 
