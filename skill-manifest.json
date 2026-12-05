@@ -3078,6 +3078,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "techdou-cli/visualization-innovation",
+    "cloneUrl": "https://github.com/techdou-cli/visualization-innovation.git",
+    "localPath": "open-source/techdou-cli/visualization-innovation",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/techdou-cli/visualization-innovation",
+    "addedAt": "2026-12-05T21:46:17.723232Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "techdou/visualization-innovation",
     "cloneUrl": "https://github.com/techdou/visualization-innovation.git",
     "localPath": "open-source/techdou/visualization-innovation",
@@ -3354,6 +3363,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/xcl2005/academic-paper-writing-skill",
     "addedAt": "2026-09-01T17:37:13.588838Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "xmdongju/paper-figure-craft",
+    "cloneUrl": "https://github.com/xmdongju/paper-figure-craft.git",
+    "localPath": "open-source/xmdongju/paper-figure-craft",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/xmdongju/paper-figure-craft",
+    "addedAt": "2026-12-05T21:46:19.630229Z",
     "addedBy": "github-actions"
   },
   {

@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **394**
+Total repositories: **396**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -514,9 +514,7 @@ Collected GitHub skill repository.
 
 ### [ghchinoy/cellgemma](https://github.com/ghchinoy/cellgemma)
 
-Turns a coding agent into a disciplined CellGemma (google/cellgemma-e4b) virtual perturbation analyst across both local Apple Silicon (mlx-lm / chrispatil/cellgemma-mlx-tuned + pure-NumPy ExpressionDecoder) and remote Google Colab (googlecolab/colab-mcp). Enforces CellGemma's strict non-conversational Gemma 4 prompt schema, hardware/precision guardrails (including the T4 float16 collapse veto and MLX 8-bit vs. BF16 sizing), Exploratory (n=1) vs. Replicate Consensus (n=5-10) run modes, PubChem SMILES verification, dataset-matched Stage 2 ExpressionDecoder loading, programmatic Enrichr/MyGene pathway grounding, and mandatory in silico caveats. Use whenever running CellGemma locally or on Colab, designing virtual drug/CRISPR screens, or analyzing CellGemma +GENE/-GENE and LFC outputs.
-
-Example skill path: `skills/cellgemma-analyst/SKILL.md`
+Collected GitHub skill repository.
 
 ### [google-deepmind/science-skills](https://github.com/google-deepmind/science-skills)
 
@@ -1056,9 +1054,7 @@ Collected GitHub skill repository.
 
 ### [penguinyogurt/BioHacks-2026](https://github.com/penguinyogurt/BioHacks-2026)
 
-Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations.
-
-Example skill path: `.claude/skills/animate/SKILL.md`
+Collected GitHub skill repository.
 
 ### [pgraber/agentic-research-loop](https://github.com/pgraber/agentic-research-loop)
 
@@ -1300,6 +1296,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [techdou-cli/visualization-innovation](https://github.com/techdou-cli/visualization-innovation)
+
+Design or critique research visualization innovation (图表二创/新视图/交互创新/多图联动创新). Use for mechanism-level redesign of reference figures, custom visual grammars, coordinated-view workflows, evidence-based visual stories, or prior-art-aware contribution claims. Exclude routine charting, styling-only polish, and faithful implementation of an already-fixed design.
+
+Example skill path: `SKILL.md`
+
 ### [techdou/visualization-innovation](https://github.com/techdou/visualization-innovation)
 
 Collected GitHub skill repository.
@@ -1463,6 +1465,12 @@ Collected GitHub skill repository.
 ### [xcl2005/academic-paper-writing-skill](https://github.com/xcl2005/academic-paper-writing-skill)
 
 Collected GitHub skill repository.
+
+### [xmdongju/paper-figure-craft](https://github.com/xmdongju/paper-figure-craft)
+
+Creates, refines, and audits publication-grade, de-AIed academic figures (vector SVG/PDF + 600 DPI PNG) for Chinese, Japanese, and English scholarly papers, theses, and course decks. Defaults to the Economics / Accounting / Management / Social Science serif standard (Times New Roman + Noto Serif SC / Source Han Serif SC / SimSun on pure #FFFFFF) alongside monochrome and Nature/Science tracks. Enforces dual-track routing (Matplotlib for quantitative data vs. sharp architectural line-art SVG for conceptual diagrams), anti-AI rules, honest data encoding, CJK academic orthography, and mandatory pixel visual QA.
+
+Example skill path: `SKILL.md`
 
 ### [Xroft12/RedNet-Airin-skillbook-public](https://github.com/Xroft12/RedNet-Airin-skillbook-public)
 
