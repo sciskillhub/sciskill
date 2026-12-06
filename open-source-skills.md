@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **396**
+Total repositories: **401**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -31,6 +31,12 @@ Collected GitHub skill repository.
 ### [AdamsukS/data-viz-skill](https://github.com/AdamsukS/data-viz-skill)
 
 Collected GitHub skill repository.
+
+### [Adobiz/scifig-master](https://github.com/Adobiz/scifig-master)
+
+Publication-grade scientific figure framework modeled after ppt-master: a 4-stage AI state machine (Planner -> Panel Builder -> Deterministic Compositor -> Linter & Visual Critic) paired with a local Python SVG/matplotlib toolchain. Use whenever the user wants to create, redesign, combine, align, or lint academic figures for journals (Nature, IEEE, etc.), including multi-panel data plots, microscopy/SEM images with physical scale bars and ROI zoom insets, or time-series curves with confidence bands and statistical significance brackets.
+
+Example skill path: `skills/scifig-master/SKILL.md`
 
 ### [agentcures/NanoCures](https://github.com/agentcures/NanoCures)
 
@@ -384,9 +390,21 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [dengrish/paper-architect](https://github.com/dengrish/paper-architect)
+
+Multi-agent computational biology manuscript architect that optimizes manuscript structure, section-by-section presentation, cross-section result placement, figure-text alignment, and statistical density (integrated scidedense). Deterministically splits a manuscript bundle by section, coordinates specialist section agents plus a Chief Editor overseer and fresh Integrity Auditor, tracks cross-section moves via a lossless Transfer Ledger, and verifies 100% numeric and structural conservation. Assumes all findings and numbers are correct (never validates methodology or reruns analyses). Run before /paper-polish.
+
+Example skill path: `skills/paper-architect/SKILL.md`
+
 ### [diediray/bioinformatics-collaboration](https://github.com/diediray/bioinformatics-collaboration)
 
 Collected GitHub skill repository.
+
+### [dirty1234dirty-dev/theia-figure](https://github.com/dirty1234dirty-dev/theia-figure)
+
+把研究內容編譯成可驗收的學術圖：先定義讀者問題與證據骨架，再寫圖稿契約、生成或重繪示意圖、統計圖與熱圖，最後逐節點審核並可轉成可編輯 PPT。Use when the user asks for academic figure planning, journal-style schematics, mechanism diagrams, statistical plots, heatmaps, figure audits, or editable PPTX conversion. 觸發詞：論文配圖、科研繪圖、學術圖表、示意圖、統計圖、熱圖、可編輯 PPT、圖稿契約、FigureContract、圖表風格、期刊風格、期刊規範、機制圖、箭頭、nature。
+
+Example skill path: `SKILL.md`
 
 ### [dks71yy-boop/plant-proteomics-skill](https://github.com/dks71yy-boop/plant-proteomics-skill)
 
@@ -419,6 +437,12 @@ Collected GitHub skill repository.
 ### [drsh4dow/phi-router](https://github.com/drsh4dow/phi-router)
 
 Collected GitHub skill repository.
+
+### [drthyang/nebula3d](https://github.com/drthyang/nebula3d)
+
+Audit the Bragg nodes of a reduced volume: are the allowed peaks punched cleanly, is there intensity at forbidden nodes or satellites, and are the peaks off the lattice a second grain, a UB slightly off, or spurious? Use it when asked whether the punch is clean, whether the volume shows superlattice peaks, satellites, a lower symmetry, λ/2 or multiple scattering, and before changing or tuning the punch or the backfill. NOT for the broad diffuse maxima, which are the signal and stay.
+
+Example skill path: `.claude/skills/bragg-node-audit/SKILL.md`
 
 ### [drthyang/rmc-toolkits](https://github.com/drthyang/rmc-toolkits)
 
@@ -1152,6 +1176,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [RussReadsBooks/rstack](https://github.com/RussReadsBooks/rstack)
+
+Mandatory. Read this before you draw, change or review any figure, every time, however small the job: a plot, a chart, a graph, a diagram, a table drawn as a picture, or a quick sketch to explain something. Enforces Edward Tufte, Stephen Few, and publication-quality matplotlib standards: direct labeling, no chartjunk, dot plots over bar charts, honest scales, and automated layout checks. The user rejects any figure made without it.
+
+Example skill path: `skills/deslop-figures/SKILL.md`
+
 ### [ruthannepai-tech/inflammatory-target-analyst](https://github.com/ruthannepai-tech/inflammatory-target-analyst)
 
 Collected GitHub skill repository.
@@ -1298,9 +1328,7 @@ Collected GitHub skill repository.
 
 ### [techdou-cli/visualization-innovation](https://github.com/techdou-cli/visualization-innovation)
 
-Design or critique research visualization innovation (图表二创/新视图/交互创新/多图联动创新). Use for mechanism-level redesign of reference figures, custom visual grammars, coordinated-view workflows, evidence-based visual stories, or prior-art-aware contribution claims. Exclude routine charting, styling-only polish, and faithful implementation of an already-fixed design.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [techdou/visualization-innovation](https://github.com/techdou/visualization-innovation)
 
@@ -1468,9 +1496,7 @@ Collected GitHub skill repository.
 
 ### [xmdongju/paper-figure-craft](https://github.com/xmdongju/paper-figure-craft)
 
-Creates, refines, and audits publication-grade, de-AIed academic figures (vector SVG/PDF + 600 DPI PNG) for Chinese, Japanese, and English scholarly papers, theses, and course decks. Defaults to the Economics / Accounting / Management / Social Science serif standard (Times New Roman + Noto Serif SC / Source Han Serif SC / SimSun on pure #FFFFFF) alongside monochrome and Nature/Science tracks. Enforces dual-track routing (Matplotlib for quantitative data vs. sharp architectural line-art SVG for conceptual diagrams), anti-AI rules, honest data encoding, CJK academic orthography, and mandatory pixel visual QA.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [Xroft12/RedNet-Airin-skillbook-public](https://github.com/Xroft12/RedNet-Airin-skillbook-public)
 

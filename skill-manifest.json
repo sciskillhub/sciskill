@@ -72,6 +72,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "Adobiz/scifig-master",
+    "cloneUrl": "https://github.com/Adobiz/scifig-master.git",
+    "localPath": "open-source/Adobiz/scifig-master",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Adobiz/scifig-master",
+    "addedAt": "2026-12-06T21:41:38.798794Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "Agents365-ai/ccc-skill",
     "cloneUrl": "https://github.com/Agents365-ai/ccc-skill.git",
     "localPath": "open-source/Agents365-ai/ccc-skill",
@@ -1053,6 +1062,15 @@
     "addedBy": "migration-script"
   },
   {
+    "fullName": "RussReadsBooks/rstack",
+    "cloneUrl": "https://github.com/RussReadsBooks/rstack.git",
+    "localPath": "open-source/RussReadsBooks/rstack",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/RussReadsBooks/rstack",
+    "addedAt": "2026-12-06T21:41:35.635455Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "SID-6921/biomedical-research-skill",
     "cloneUrl": "https://github.com/SID-6921/biomedical-research-skill.git",
     "localPath": "open-source/SID-6921/biomedical-research-skill",
@@ -1800,12 +1818,30 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "dengrish/paper-architect",
+    "cloneUrl": "https://github.com/dengrish/paper-architect.git",
+    "localPath": "open-source/dengrish/paper-architect",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/dengrish/paper-architect",
+    "addedAt": "2026-12-06T21:41:13.825363Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "diediray/bioinformatics-collaboration",
     "cloneUrl": "https://github.com/diediray/bioinformatics-collaboration.git",
     "localPath": "open-source/diediray/bioinformatics-collaboration",
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/diediray/bioinformatics-collaboration",
     "addedAt": "2026-11-29T21:35:58.170523Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "dirty1234dirty-dev/theia-figure",
+    "cloneUrl": "https://github.com/dirty1234dirty-dev/theia-figure.git",
+    "localPath": "open-source/dirty1234dirty-dev/theia-figure",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/dirty1234dirty-dev/theia-figure",
+    "addedAt": "2026-12-06T21:41:22.492134Z",
     "addedBy": "github-actions"
   },
   {
@@ -1851,6 +1887,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/drsh4dow/phi-router",
     "addedAt": "2026-11-26T22:51:18.680772Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "drthyang/nebula3d",
+    "cloneUrl": "https://github.com/drthyang/nebula3d.git",
+    "localPath": "open-source/drthyang/nebula3d",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/drthyang/nebula3d",
+    "addedAt": "2026-12-06T21:41:20.463855Z",
     "addedBy": "github-actions"
   },
   {
