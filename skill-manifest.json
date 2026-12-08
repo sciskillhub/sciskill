@@ -936,6 +936,24 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "NathanKazen/anti-slop-skills",
+    "cloneUrl": "https://github.com/NathanKazen/anti-slop-skills.git",
+    "localPath": "open-source/NathanKazen/anti-slop-skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/NathanKazen/anti-slop-skills",
+    "addedAt": "2026-12-08T03:23:43.322776Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "Neiyako/GeoScience-Visual-Skills",
+    "cloneUrl": "https://github.com/Neiyako/GeoScience-Visual-Skills.git",
+    "localPath": "open-source/Neiyako/GeoScience-Visual-Skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Neiyako/GeoScience-Visual-Skills",
+    "addedAt": "2026-12-08T03:23:33.500071Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "Nonsteroidevangel872/research-writing-skill",
     "cloneUrl": "https://github.com/Nonsteroidevangel872/research-writing-skill.git",
     "localPath": "open-source/Nonsteroidevangel872/research-writing-skill",
@@ -2157,6 +2175,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/inhabitants/living-dossier",
     "addedAt": "2026-10-13T20:06:39.209816Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "int2t05/science-skills",
+    "cloneUrl": "https://github.com/int2t05/science-skills.git",
+    "localPath": "open-source/int2t05/science-skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/int2t05/science-skills",
+    "addedAt": "2026-12-08T03:22:12.117523Z",
     "addedBy": "github-actions"
   },
   {
@@ -3453,6 +3480,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/xuzhougeng/wisp-science",
     "addedAt": "2026-07-16T15:33:23.933108Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "yangsong0626/medchem-design-skills",
+    "cloneUrl": "https://github.com/yangsong0626/medchem-design-skills.git",
+    "localPath": "open-source/yangsong0626/medchem-design-skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/yangsong0626/medchem-design-skills",
+    "addedAt": "2026-12-08T03:23:47.146380Z",
     "addedBy": "github-actions"
   },
   {
