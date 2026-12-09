@@ -1998,6 +1998,15 @@
     "addedBy": "migration-script"
   },
   {
+    "fullName": "fengf5723-arch/QIMEN",
+    "cloneUrl": "https://github.com/fengf5723-arch/QIMEN.git",
+    "localPath": "open-source/fengf5723-arch/QIMEN",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/fengf5723-arch/QIMEN",
+    "addedAt": "2026-12-09T00:34:37.195864Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "fluxsci/flux",
     "cloneUrl": "https://github.com/fluxsci/flux.git",
     "localPath": "open-source/fluxsci/flux",
@@ -2517,6 +2526,24 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/mianaz/biomed-skills",
     "addedAt": "2026-10-24T17:14:19.369116Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "miaoxiannv/Figure-skill",
+    "cloneUrl": "https://github.com/miaoxiannv/Figure-skill.git",
+    "localPath": "open-source/miaoxiannv/Figure-skill",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/miaoxiannv/Figure-skill",
+    "addedAt": "2026-12-09T00:33:52.833800Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "miaoxiannv/claude-code-skills",
+    "cloneUrl": "https://github.com/miaoxiannv/claude-code-skills.git",
+    "localPath": "open-source/miaoxiannv/claude-code-skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/miaoxiannv/claude-code-skills",
+    "addedAt": "2026-12-09T00:33:08.863080Z",
     "addedBy": "github-actions"
   },
   {

@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **405**
+Total repositories: **408**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -480,6 +480,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [fengf5723-arch/QIMEN](https://github.com/fengf5723-arch/QIMEN)
+
+读懂题面并拆成逐问任务，说明已知信息、所求答案、变量、约束与小问依赖，并为新赛题衔接文献启发和模型比较。主触发：分析题目、拆题、这题要求什么、各小问有什么关系。
+
+Example skill path: `.agents/skills/qimen-analysis/SKILL.md`
+
 ### [FengruGaga/research-figure-studio](https://github.com/FengruGaga/research-figure-studio)
 
 Collected GitHub skill repository.
@@ -626,9 +632,7 @@ Collected GitHub skill repository.
 
 ### [int2t05/science-skills](https://github.com/int2t05/science-skills)
 
-Structure evidence-backed grant proposals and thesis research plans. Triggers on "grant proposal", "基金申请书", "开题报告".
-
-Example skill path: `skills/01-ideate/grant-proposal/SKILL.md`
+Collected GitHub skill repository.
 
 ### [irrrricardo/fig-cos](https://github.com/irrrricardo/fig-cos)
 
@@ -894,6 +898,18 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [miaoxiannv/claude-code-skills](https://github.com/miaoxiannv/claude-code-skills)
+
+End-to-end CLIP/eCLIP (and related CLIP/iCLIP/PAR-CLIP) processing from raw FASTQ to peaks/motifs: QC, adapter/UMI handling, alignment (STAR/Bowtie2/Bowtie1), UMI-based deduplication, strand-aware coverage tracks, peak calling (e.g., PEAKachu/PureCLIP), and motif/functional analysis. Trigger when analyzing CLIP-seq data, troubleshooting low mapping rates, or generating bigWig/peak outputs.
+
+Example skill path: `bioinformatics/clipseq-workflow/SKILL.md`
+
+### [miaoxiannv/Figure-skill](https://github.com/miaoxiannv/Figure-skill)
+
+Submission-grade single-message scientific figures for Nature, Science, Immunity and similar journals, in Python. Use whenever the user asks to create, revise, audit, or polish manuscript figures or journal-ready PDFs (出图/论文图/投稿图/富集图/ enrichment dotplot/house-style heatmap). Doctrine: ONE figure = ONE message — composites and cnsplots multipanel helpers forbidden. Python basic charts (bar/scatter/line/box/violin/strip/histogram/ KDE/regression) MUST use cnsplots; raw seaborn/matplotlib for these is a reported blocker. Arial 7 pt only, ASCII labels; colors only from documented palettes (viridis/cividis/Okabe-Ito/ColorBrewer/cnsplots journal presets), never rainbow/jet/turbo. Dumbbell/lollipop charts forbidden. Heatmaps follow the locked house style in chart-types.md. No Chinese text inside figures; Chinese filenames. Deliver one submission PDF plus one 300-dpi _预览.png companion, QA'd with scripts/figure_qa.py. Python-only backend — never plot in R; export R data to CSV/TSV first. Not for interactive/EDA.
+
+Example skill path: `SKILL.md`
+
 ### [mingeric/bioinformatics-sci-master](https://github.com/mingeric/bioinformatics-sci-master)
 
 Collected GitHub skill repository.
@@ -952,9 +968,7 @@ Collected GitHub skill repository.
 
 ### [NathanKazen/anti-slop-skills](https://github.com/NathanKazen/anti-slop-skills)
 
-Anti-AI-slop standard AND deterministic gate for visual design, UI code, slides, figures, and technical documentation (English and Indonesian, including EYD V). Use for landing pages, web or mobile apps (React, Next.js, Tailwind, Flutter, React Native), slide decks (.pptx, Marp, Slidev, Beamer), thesis/seminar defenses, scientific posters, journal figures and diagrams (Matplotlib, TikZ, draw.io), learning modules, SOPs, and READMEs. Ships zero-dependency Python gates (audit_ui.py, audit_slides.py, scaffold_design.py) plus Vale YAML rules. Triggers: design, redesign, unslop, audit UI, create slides, paper figures, README, DESIGN.md, desain web, slide sidang, grafik jurnal, modul belajar.
-
-Example skill path: `skills/anti-slop-design-system/SKILL.md`
+Collected GitHub skill repository.
 
 ### [nazeeh111/flowcraft-codex](https://github.com/nazeeh111/flowcraft-codex)
 
@@ -962,9 +976,7 @@ Collected GitHub skill repository.
 
 ### [Neiyako/GeoScience-Visual-Skills](https://github.com/Neiyako/GeoScience-Visual-Skills)
 
-Selects, validates and documents scientific colour encodings for charts and maps: sequential, diverging, qualitative, cyclic, terrain and density palettes; zero-centred anomaly rules; gradient taxonomy; colour-vision-deficiency (CVD) and greyscale checks; cross-figure palette consistency. Use when choosing a palette or colormap, assigning colours to anomalies, land cover, wind direction, terrain or density, building a gradient bar/line/violin, adding a colorbar, auditing a figure for accessibility, or keeping colours consistent across panels. Trigger terms: palette, colormap, colour map, colorbar, gradient, anomaly colours, colour-blind safe, CVD, greyscale, land-cover colours, 配色、色标、渐变色、色盲友好、冷暖色、异常值、地形配色.
-
-Example skill path: `skills/color-intelligence/SKILL.md`
+Collected GitHub skill repository.
 
 ### [nextflow-io/agent-skills](https://github.com/nextflow-io/agent-skills)
 
@@ -1532,9 +1544,7 @@ Collected GitHub skill repository.
 
 ### [yangsong0626/medchem-design-skills](https://github.com/yangsong0626/medchem-design-skills)
 
-Enumerate classical and modern medicinal chemistry bioisosteric replacements for a SMILES string (halogens, carboxylic acids, amides/esters/ureas, linkers, heteroaryls, and 3D escape-from-flatland BCP/oxetane/morpholine swaps). Use when asked for bioisosteres, acid/amide/phenyl replacements, or functional group swaps.
-
-Example skill path: `.agents/skills/medchem-bioisostere/SKILL.md`
+Collected GitHub skill repository.
 
 ### [yeyuan98/bioresearcher-skills](https://github.com/yeyuan98/bioresearcher-skills)
 
