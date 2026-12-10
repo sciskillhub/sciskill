@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **408**
+Total repositories: **413**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -376,6 +376,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [daydayup-xq/cns-skills](https://github.com/daydayup-xq/cns-skills)
+
+Create, triage, plot, audit, and package Cell, Nature, and Science (CNS) publication-grade scientific results figures with millimeter precision, bundled Helvetica-metric fonts, zero-friction orthogonal palettes, visual-anchor selection (hero panel or homogeneous small-multiples), structured 4-section per-figure READMEs, canonical FigX directories, and optional AI manuscript handoff packaging.
+
+Example skill path: `skills/cns-results-figure-skill/SKILL.md`
+
 ### [dcc-mcp/dcc-mcp-paraview](https://github.com/dcc-mcp/dcc-mcp-paraview)
 
 Collected GitHub skill repository.
@@ -482,9 +488,7 @@ Collected GitHub skill repository.
 
 ### [fengf5723-arch/QIMEN](https://github.com/fengf5723-arch/QIMEN)
 
-读懂题面并拆成逐问任务，说明已知信息、所求答案、变量、约束与小问依赖，并为新赛题衔接文献启发和模型比较。主触发：分析题目、拆题、这题要求什么、各小问有什么关系。
-
-Example skill path: `.agents/skills/qimen-analysis/SKILL.md`
+Collected GitHub skill repository.
 
 ### [FengruGaga/research-figure-studio](https://github.com/FengruGaga/research-figure-studio)
 
@@ -854,6 +858,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [LY2260879/scientific-illustrator-agent](https://github.com/LY2260879/scientific-illustrator-agent)
+
+Create editable scientific diagrams in desktop Adobe Illustrator through Python and Windows COM. Use for reference reconstruction, projected 3D solids and arrows, native multiline labels, or optional multi-cursor drawing on Windows.
+
+Example skill path: `SKILL.md`
+
 ### [m4bwav/science-study-evaluator](https://github.com/m4bwav/science-study-evaluator)
 
 Collected GitHub skill repository.
@@ -900,15 +910,11 @@ Collected GitHub skill repository.
 
 ### [miaoxiannv/claude-code-skills](https://github.com/miaoxiannv/claude-code-skills)
 
-End-to-end CLIP/eCLIP (and related CLIP/iCLIP/PAR-CLIP) processing from raw FASTQ to peaks/motifs: QC, adapter/UMI handling, alignment (STAR/Bowtie2/Bowtie1), UMI-based deduplication, strand-aware coverage tracks, peak calling (e.g., PEAKachu/PureCLIP), and motif/functional analysis. Trigger when analyzing CLIP-seq data, troubleshooting low mapping rates, or generating bigWig/peak outputs.
-
-Example skill path: `bioinformatics/clipseq-workflow/SKILL.md`
+Collected GitHub skill repository.
 
 ### [miaoxiannv/Figure-skill](https://github.com/miaoxiannv/Figure-skill)
 
-Submission-grade single-message scientific figures for Nature, Science, Immunity and similar journals, in Python. Use whenever the user asks to create, revise, audit, or polish manuscript figures or journal-ready PDFs (出图/论文图/投稿图/富集图/ enrichment dotplot/house-style heatmap). Doctrine: ONE figure = ONE message — composites and cnsplots multipanel helpers forbidden. Python basic charts (bar/scatter/line/box/violin/strip/histogram/ KDE/regression) MUST use cnsplots; raw seaborn/matplotlib for these is a reported blocker. Arial 7 pt only, ASCII labels; colors only from documented palettes (viridis/cividis/Okabe-Ito/ColorBrewer/cnsplots journal presets), never rainbow/jet/turbo. Dumbbell/lollipop charts forbidden. Heatmaps follow the locked house style in chart-types.md. No Chinese text inside figures; Chinese filenames. Deliver one submission PDF plus one 300-dpi _预览.png companion, QA'd with scripts/figure_qa.py. Python-only backend — never plot in R; export R data to CSV/TSV first. Not for interactive/EDA.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [mingeric/bioinformatics-sci-master](https://github.com/mingeric/bioinformatics-sci-master)
 
@@ -985,6 +991,12 @@ Collected GitHub skill repository.
 ### [NIAGADS/open-access-service](https://github.com/NIAGADS/open-access-service)
 
 Collected GitHub skill repository.
+
+### [nickjlamb/pubcrawl](https://github.com/nickjlamb/pubcrawl)
+
+Check whether a cited paper supports a claim, using the paper's full text from PubMed Central rather than its abstract. Use when asked to verify, QC or reference-check a statement, slide, or manuscript sentence against its source.
+
+Example skill path: `skills/check-claim-against-full-text/SKILL.md`
 
 ### [nihaoWX/svg_grid](https://github.com/nihaoWX/svg_grid)
 
@@ -1185,6 +1197,12 @@ Collected GitHub skill repository.
 ### [RobinaMirbahar/antigravity-science-plugin-cookbook](https://github.com/RobinaMirbahar/antigravity-science-plugin-cookbook)
 
 Collected GitHub skill repository.
+
+### [RohanRajesh55/MediSense-AI](https://github.com/RohanRajesh55/MediSense-AI)
+
+Run deterministic clinical red-flag screening, normalize medications via NLM RxNorm, inspect OpenFDA drug labels and FAERS post-market reaction signals, search recruiting ClinicalTrials.gov v2 studies and PubMed citations, and format an appointment-prep brief with plain-language explanations and verified IDs. Use when a user asks about medication side effects, drug warnings, clinical trials, medical literature, or preparing symptom/medication questions for a doctor visit.
+
+Example skill path: `skills/medisense-evidence-brief/SKILL.md`
 
 ### [ruiwuniu/My-Academic-Skills](https://github.com/ruiwuniu/My-Academic-Skills)
 
@@ -1485,6 +1503,12 @@ Collected GitHub skill repository.
 ### [WhatBiNf/research-orchestrator-antigravity](https://github.com/WhatBiNf/research-orchestrator-antigravity)
 
 Collected GitHub skill repository.
+
+### [whiteMo0623/MethodDraw](https://github.com/whiteMo0623/MethodDraw)
+
+Draw or revise research-paper method figures for architectures, training, inference, and algorithms, in fully editable PowerPoint (.pptx) by default. Combine faithful scientific explanation, compact information-dense composition, and visible methodological structure; review the figure at publication width.
+
+Example skill path: `SKILL.md`
 
 ### [wjulien888-tech/research-figure-skill](https://github.com/wjulien888-tech/research-figure-skill)
 

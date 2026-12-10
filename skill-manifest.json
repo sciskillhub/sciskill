@@ -810,6 +810,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "LY2260879/scientific-illustrator-agent",
+    "cloneUrl": "https://github.com/LY2260879/scientific-illustrator-agent.git",
+    "localPath": "open-source/LY2260879/scientific-illustrator-agent",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/LY2260879/scientific-illustrator-agent",
+    "addedAt": "2026-12-10T04:56:18.332871Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "LabOnoM/AROS_Pipeline_Factory",
     "cloneUrl": "https://github.com/LabOnoM/AROS_Pipeline_Factory.git",
     "localPath": "open-source/LabOnoM/AROS_Pipeline_Factory",
@@ -1068,6 +1077,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/RobinaMirbahar/antigravity-science-plugin-cookbook",
     "addedAt": "2026-10-25T17:25:24.099130Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "RohanRajesh55/MediSense-AI",
+    "cloneUrl": "https://github.com/RohanRajesh55/MediSense-AI.git",
+    "localPath": "open-source/RohanRajesh55/MediSense-AI",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/RohanRajesh55/MediSense-AI",
+    "addedAt": "2026-12-10T04:54:31.205838Z",
     "addedBy": "github-actions"
   },
   {
@@ -1806,6 +1824,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/databricks-industry-solutions/vital-skills",
     "addedAt": "2026-10-23T18:08:28.115848Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "daydayup-xq/cns-skills",
+    "cloneUrl": "https://github.com/daydayup-xq/cns-skills.git",
+    "localPath": "open-source/daydayup-xq/cns-skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/daydayup-xq/cns-skills",
+    "addedAt": "2026-12-10T04:55:59.963678Z",
     "addedBy": "github-actions"
   },
   {
@@ -2655,6 +2682,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "nickjlamb/pubcrawl",
+    "cloneUrl": "https://github.com/nickjlamb/pubcrawl.git",
+    "localPath": "open-source/nickjlamb/pubcrawl",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/nickjlamb/pubcrawl",
+    "addedAt": "2026-12-10T04:54:25.565381Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "nihaoWX/svg_grid",
     "cloneUrl": "https://github.com/nihaoWX/svg_grid.git",
     "localPath": "open-source/nihaoWX/svg_grid",
@@ -3418,6 +3454,15 @@
     "upstreamUrl": "https://github.com/wenmin-wu/ds-skills",
     "addedAt": "2026-04-12T06:39:25.318Z",
     "addedBy": "huang-sh"
+  },
+  {
+    "fullName": "whiteMo0623/MethodDraw",
+    "cloneUrl": "https://github.com/whiteMo0623/MethodDraw.git",
+    "localPath": "open-source/whiteMo0623/MethodDraw",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/whiteMo0623/MethodDraw",
+    "addedAt": "2026-12-10T04:56:19.714265Z",
+    "addedBy": "github-actions"
   },
   {
     "fullName": "wjulien888-tech/research-figure-skill",
