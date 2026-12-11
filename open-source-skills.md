@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **413**
+Total repositories: **416**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -378,9 +378,7 @@ Collected GitHub skill repository.
 
 ### [daydayup-xq/cns-skills](https://github.com/daydayup-xq/cns-skills)
 
-Create, triage, plot, audit, and package Cell, Nature, and Science (CNS) publication-grade scientific results figures with millimeter precision, bundled Helvetica-metric fonts, zero-friction orthogonal palettes, visual-anchor selection (hero panel or homogeneous small-multiples), structured 4-section per-figure READMEs, canonical FigX directories, and optional AI manuscript handoff packaging.
-
-Example skill path: `skills/cns-results-figure-skill/SKILL.md`
+Collected GitHub skill repository.
 
 ### [dcc-mcp/dcc-mcp-paraview](https://github.com/dcc-mcp/dcc-mcp-paraview)
 
@@ -546,6 +544,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [GoogleCloudPlatform/LifeSciences](https://github.com/GoogleCloudPlatform/LifeSciences)
+
+Predict ADMET endpoint classifications from molecular descriptors — metabolic stability, CYP inhibition risk, permeability, hERG liability, and solubility. Use when assessing a compound's predicted ADMET profile before in vitro studies: identifying which endpoints may need early experimental attention, flagging structural features associated with hERG liability, or screening predicted solubility and permeability for a compound series. Do not use for measured ADMET data or in vitro results (use bioactivity-landscape when it covers in vitro data), for in vivo pharmacokinetics or PBPK modelling (untooled), or for compound drug-likeness rules and structural alerts (use compound-property-profile).
+
+Example skill path: `applications/open-agentic-science-engine/skills/admet-property-prediction/SKILL.md`
+
 ### [GPTomics/bioSkills](https://github.com/GPTomics/bioSkills)
 
 Collected GitHub skill repository.
@@ -577,6 +581,12 @@ Collected GitHub skill repository.
 ### [helplessness/benchthread](https://github.com/helplessness/benchthread)
 
 Collected GitHub skill repository.
+
+### [hengyuhang61-creator/research-decision-engine](https://github.com/hengyuhang61-creator/research-decision-engine)
+
+Audit whether a percentage reported for survey respondents supports a numeric claim about the entire eligible population. Compute exact finite-population bounds when response counts are known.
+
+Example skill path: `benchmarks/solverfails/skills/survey-denominator/SKILL.md`
 
 ### [HinaShirosaki/Hikari](https://github.com/HinaShirosaki/Hikari)
 
@@ -860,9 +870,7 @@ Collected GitHub skill repository.
 
 ### [LY2260879/scientific-illustrator-agent](https://github.com/LY2260879/scientific-illustrator-agent)
 
-Create editable scientific diagrams in desktop Adobe Illustrator through Python and Windows COM. Use for reference reconstruction, projected 3D solids and arrows, native multiline labels, or optional multi-cursor drawing on Windows.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [m4bwav/science-study-evaluator](https://github.com/m4bwav/science-study-evaluator)
 
@@ -994,9 +1002,7 @@ Collected GitHub skill repository.
 
 ### [nickjlamb/pubcrawl](https://github.com/nickjlamb/pubcrawl)
 
-Check whether a cited paper supports a claim, using the paper's full text from PubMed Central rather than its abstract. Use when asked to verify, QC or reference-check a statement, slide, or manuscript sentence against its source.
-
-Example skill path: `skills/check-claim-against-full-text/SKILL.md`
+Collected GitHub skill repository.
 
 ### [nihaoWX/svg_grid](https://github.com/nihaoWX/svg_grid)
 
@@ -1200,9 +1206,7 @@ Collected GitHub skill repository.
 
 ### [RohanRajesh55/MediSense-AI](https://github.com/RohanRajesh55/MediSense-AI)
 
-Run deterministic clinical red-flag screening, normalize medications via NLM RxNorm, inspect OpenFDA drug labels and FAERS post-market reaction signals, search recruiting ClinicalTrials.gov v2 studies and PubMed citations, and format an appointment-prep brief with plain-language explanations and verified IDs. Use when a user asks about medication side effects, drug warnings, clinical trials, medical literature, or preparing symptom/medication questions for a doctor visit.
-
-Example skill path: `skills/medisense-evidence-brief/SKILL.md`
+Collected GitHub skill repository.
 
 ### [ruiwuniu/My-Academic-Skills](https://github.com/ruiwuniu/My-Academic-Skills)
 
@@ -1506,9 +1510,7 @@ Collected GitHub skill repository.
 
 ### [whiteMo0623/MethodDraw](https://github.com/whiteMo0623/MethodDraw)
 
-Draw or revise research-paper method figures for architectures, training, inference, and algorithms, in fully editable PowerPoint (.pptx) by default. Combine faithful scientific explanation, compact information-dense composition, and visible methodological structure; review the figure at publication width.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [wjulien888-tech/research-figure-skill](https://github.com/wjulien888-tech/research-figure-skill)
 
@@ -1537,6 +1539,12 @@ Collected GitHub skill repository.
 ### [xcl2005/academic-paper-writing-skill](https://github.com/xcl2005/academic-paper-writing-skill)
 
 Collected GitHub skill repository.
+
+### [xk2992865977-ui/agent-hub-starter](https://github.com/xk2992865977-ui/agent-hub-starter)
+
+跨课题通用学术组会与科研汇报 PPT 制作工作流（含叙事框架、python-pptx 无变形嵌图库与逐页视觉渲染质检闭环）。 当用户提到“组会 PPT”、“汇报 PPT”、“做个 PPT”、“答辩 PPT”、“讲好一个故事”或点名 group-meeting-ppt 时激活。
+
+Example skill path: `_tools/core/group-meeting-ppt/SKILL.md`
 
 ### [xmdongju/paper-figure-craft](https://github.com/xmdongju/paper-figure-craft)
 
