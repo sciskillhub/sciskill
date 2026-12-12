@@ -45,6 +45,15 @@
     "addedBy": "migration-script"
   },
   {
+    "fullName": "871922384/jikeyan-agent-skills",
+    "cloneUrl": "https://github.com/871922384/jikeyan-agent-skills.git",
+    "localPath": "open-source/871922384/jikeyan-agent-skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/871922384/jikeyan-agent-skills",
+    "addedAt": "2026-12-12T06:58:38.364314Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "ALMAZENY1/order-hub",
     "cloneUrl": "https://github.com/ALMAZENY1/order-hub.git",
     "localPath": "open-source/ALMAZENY1/order-hub",
@@ -1683,6 +1692,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "cellgeni/pipeline-pages",
+    "cloneUrl": "https://github.com/cellgeni/pipeline-pages.git",
+    "localPath": "open-source/cellgeni/pipeline-pages",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/cellgeni/pipeline-pages",
+    "addedAt": "2026-12-12T06:56:58.962755Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "changyufei222/fbbp-research-workbench",
     "cloneUrl": "https://github.com/changyufei222/fbbp-research-workbench.git",
     "localPath": "open-source/changyufei222/fbbp-research-workbench",
@@ -3121,6 +3139,15 @@
     "upstreamUrl": "https://github.com/sethikasithum/skill-generator",
     "addedAt": "2026-04-11T17:13:45.447681Z",
     "addedBy": "migration-script"
+  },
+  {
+    "fullName": "shang-pixel/math-modeling-pro",
+    "cloneUrl": "https://github.com/shang-pixel/math-modeling-pro.git",
+    "localPath": "open-source/shang-pixel/math-modeling-pro",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/shang-pixel/math-modeling-pro",
+    "addedAt": "2026-12-12T06:57:55.263084Z",
+    "addedBy": "github-actions"
   },
   {
     "fullName": "shear559/fabius",

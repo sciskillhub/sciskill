@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **416**
+Total repositories: **419**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -23,6 +23,12 @@ Collected GitHub skill repository.
 ### [24111999/claude-skills](https://github.com/24111999/claude-skills)
 
 Collected GitHub skill repository.
+
+### [871922384/jikeyan-agent-skills](https://github.com/871922384/jikeyan-agent-skills)
+
+Plan reproducible randomized allocation and evaluate inter-rater agreement or scale reliability. Use when a protocol needs simple, permuted-block or stratified randomization with a SHA-256 audit digest and a CONSORT methods draft, or when a measurement study needs Cohen or weighted kappa with Gwet AC1, all six Shrout-Fleiss ICC forms, Bland-Altman limits of agreement with Lin concordance correlation, or Cronbach alpha with the Feldt confidence interval. Triggers include 随机分组, 区组随机, 分层随机, allocation concealment, SHA-256, CONSORT randomization, kappa, 加权kappa, Gwet AC1, ICC, Bland-Altman, 一致性, Lin CCC, Cronbach alpha, 信度, and 内部一致性. Research-methodology teaching and protocol planning only; a real trial must follow GCP with independent statistician double-checking.
+
+Example skill path: `skills/clinical-agreement-and-randomization/SKILL.md`
 
 ### [AbhignanVajjala/Bioinformatics-agent-skills](https://github.com/AbhignanVajjala/Bioinformatics-agent-skills)
 
@@ -259,6 +265,12 @@ Collected GitHub skill repository.
 ### [celikgo/GlowSky](https://github.com/celikgo/GlowSky)
 
 Collected GitHub skill repository.
+
+### [cellgeni/pipeline-pages](https://github.com/cellgeni/pipeline-pages)
+
+Build or revise a one-page interactive guide for a data pipeline (Nextflow, Snakemake, WDL, CWL…) with the pipeline-pages framework, with a numbered map of every step beside a step-by-step tour with small animated scenes, clickable input formats, a What you get section, a Run it command builder (and a Which mode? guide when the pipeline has modes for different data), optional search, and the tool's own logo glyph and colour pair, contrast-checked in light and dark. Use it whenever someone wants a docs page, explainer, walkthrough or visual guide for a pipeline or workflow repository, or a page "like scautoqc.html", and when editing or reviewing such a page (map, tour, scenes, logo, colours, page.json) or the framework itself. In a checkout of the CellGenIT pipelines site it adds the page through a pull request; anywhere else it makes one standalone HTML page. Not for README or Markdown docs, slide decks, or changes to the pipeline's own code.
+
+Example skill path: `skills/pipeline-pages/SKILL.md`
 
 ### [Chandrikakt/earl](https://github.com/Chandrikakt/earl)
 
@@ -546,9 +558,7 @@ Collected GitHub skill repository.
 
 ### [GoogleCloudPlatform/LifeSciences](https://github.com/GoogleCloudPlatform/LifeSciences)
 
-Predict ADMET endpoint classifications from molecular descriptors — metabolic stability, CYP inhibition risk, permeability, hERG liability, and solubility. Use when assessing a compound's predicted ADMET profile before in vitro studies: identifying which endpoints may need early experimental attention, flagging structural features associated with hERG liability, or screening predicted solubility and permeability for a compound series. Do not use for measured ADMET data or in vitro results (use bioactivity-landscape when it covers in vitro data), for in vivo pharmacokinetics or PBPK modelling (untooled), or for compound drug-likeness rules and structural alerts (use compound-property-profile).
-
-Example skill path: `applications/open-agentic-science-engine/skills/admet-property-prediction/SKILL.md`
+Collected GitHub skill repository.
 
 ### [GPTomics/bioSkills](https://github.com/GPTomics/bioSkills)
 
@@ -584,9 +594,7 @@ Collected GitHub skill repository.
 
 ### [hengyuhang61-creator/research-decision-engine](https://github.com/hengyuhang61-creator/research-decision-engine)
 
-Audit whether a percentage reported for survey respondents supports a numeric claim about the entire eligible population. Compute exact finite-population bounds when response counts are known.
-
-Example skill path: `benchmarks/solverfails/skills/survey-denominator/SKILL.md`
+Collected GitHub skill repository.
 
 ### [HinaShirosaki/Hikari](https://github.com/HinaShirosaki/Hikari)
 
@@ -1280,6 +1288,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [shang-pixel/math-modeling-pro](https://github.com/shang-pixel/math-modeling-pro)
+
+End-to-end mathematical modeling competition workflow (CUMCM / MCM / ICM / APMCM) optimized for sharp modeling, publication-grade typography and data visualization, natural de-AI academic prose, and strict anti-overthinking discipline. Use when solving math modeling problems, building simulations and ablation plots, writing or polishing competition papers (LaTeX / Typst / publication HTML-to-PDF), or auditing layout and AI-writing tells.
+
+Example skill path: `SKILL.md`
+
 ### [shear559/fabius](https://github.com/shear559/fabius)
 
 Collected GitHub skill repository.
@@ -1542,9 +1556,7 @@ Collected GitHub skill repository.
 
 ### [xk2992865977-ui/agent-hub-starter](https://github.com/xk2992865977-ui/agent-hub-starter)
 
-跨课题通用学术组会与科研汇报 PPT 制作工作流（含叙事框架、python-pptx 无变形嵌图库与逐页视觉渲染质检闭环）。 当用户提到“组会 PPT”、“汇报 PPT”、“做个 PPT”、“答辩 PPT”、“讲好一个故事”或点名 group-meeting-ppt 时激活。
-
-Example skill path: `_tools/core/group-meeting-ppt/SKILL.md`
+Collected GitHub skill repository.
 
 ### [xmdongju/paper-figure-craft](https://github.com/xmdongju/paper-figure-craft)
 
