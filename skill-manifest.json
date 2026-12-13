@@ -486,6 +486,15 @@
     "addedBy": "migration-script"
   },
   {
+    "fullName": "EduardMock/matplotlib-vectorize",
+    "cloneUrl": "https://github.com/EduardMock/matplotlib-vectorize.git",
+    "localPath": "open-source/EduardMock/matplotlib-vectorize",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/EduardMock/matplotlib-vectorize",
+    "addedAt": "2026-12-13T05:32:30.111570Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "Elfredaaroused655/claude-skills",
     "cloneUrl": "https://github.com/Elfredaaroused655/claude-skills.git",
     "localPath": "open-source/Elfredaaroused655/claude-skills",
@@ -1923,6 +1932,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/dks71yy-boop/plant-proteomics-skill",
     "addedAt": "2026-09-05T16:34:03.023278Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "dolmeda-DBM/bioskills",
+    "cloneUrl": "https://github.com/dolmeda-DBM/bioskills.git",
+    "localPath": "open-source/dolmeda-DBM/bioskills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/dolmeda-DBM/bioskills",
+    "addedAt": "2026-12-13T05:31:42.548754Z",
     "addedBy": "github-actions"
   },
   {

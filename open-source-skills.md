@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **419**
+Total repositories: **421**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -26,9 +26,7 @@ Collected GitHub skill repository.
 
 ### [871922384/jikeyan-agent-skills](https://github.com/871922384/jikeyan-agent-skills)
 
-Plan reproducible randomized allocation and evaluate inter-rater agreement or scale reliability. Use when a protocol needs simple, permuted-block or stratified randomization with a SHA-256 audit digest and a CONSORT methods draft, or when a measurement study needs Cohen or weighted kappa with Gwet AC1, all six Shrout-Fleiss ICC forms, Bland-Altman limits of agreement with Lin concordance correlation, or Cronbach alpha with the Feldt confidence interval. Triggers include 随机分组, 区组随机, 分层随机, allocation concealment, SHA-256, CONSORT randomization, kappa, 加权kappa, Gwet AC1, ICC, Bland-Altman, 一致性, Lin CCC, Cronbach alpha, 信度, and 内部一致性. Research-methodology teaching and protocol planning only; a real trial must follow GCP with independent statistician double-checking.
-
-Example skill path: `skills/clinical-agreement-and-randomization/SKILL.md`
+Collected GitHub skill repository.
 
 ### [AbhignanVajjala/Bioinformatics-agent-skills](https://github.com/AbhignanVajjala/Bioinformatics-agent-skills)
 
@@ -268,9 +266,7 @@ Collected GitHub skill repository.
 
 ### [cellgeni/pipeline-pages](https://github.com/cellgeni/pipeline-pages)
 
-Build or revise a one-page interactive guide for a data pipeline (Nextflow, Snakemake, WDL, CWL…) with the pipeline-pages framework, with a numbered map of every step beside a step-by-step tour with small animated scenes, clickable input formats, a What you get section, a Run it command builder (and a Which mode? guide when the pipeline has modes for different data), optional search, and the tool's own logo glyph and colour pair, contrast-checked in light and dark. Use it whenever someone wants a docs page, explainer, walkthrough or visual guide for a pipeline or workflow repository, or a page "like scautoqc.html", and when editing or reviewing such a page (map, tour, scenes, logo, colours, page.json) or the framework itself. In a checkout of the CellGenIT pipelines site it adds the page through a pull request; anywhere else it makes one standalone HTML page. Not for README or Markdown docs, slide decks, or changes to the pipeline's own code.
-
-Example skill path: `skills/pipeline-pages/SKILL.md`
+Collected GitHub skill repository.
 
 ### [Chandrikakt/earl](https://github.com/Chandrikakt/earl)
 
@@ -424,6 +420,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [dolmeda-DBM/bioskills](https://github.com/dolmeda-DBM/bioskills)
+
+Find and compare skills for bioinformatics, biomedical data analysis, microscopy, literature search and evidence synthesis, scientific writing and manuscript review. Use when someone asks which skill, tool or workflow fits a research question or dataset.
+
+Example skill path: `SKILL.md`
+
 ### [Domikohlh/gene_to_care_agent_skill](https://github.com/Domikohlh/gene_to_care_agent_skill)
 
 Collected GitHub skill repository.
@@ -475,6 +477,12 @@ Collected GitHub skill repository.
 ### [eamag/papers2dataset](https://github.com/eamag/papers2dataset)
 
 Collected GitHub skill repository.
+
+### [EduardMock/matplotlib-vectorize](https://github.com/EduardMock/matplotlib-vectorize)
+
+Hand-edit matplotlib figures in a vector editor (VectorCraft, Inkscape, any SVG editor) and sync every change back into the Python plot script. Use when the user wants to move, rotate, scale, recolour or retype labels, annotations, legends or panels with the mouse, draw arrows or notes on a plot, or polish a publication figure by hand and keep the edits after the data changes. Triggers include "let me move the labels myself", "edit the figure by hand", "drag the annotations", "fix overlapping labels by hand", "open the plot in Inkscape", "make the matplotlib figure editable", "sync my SVG edits back into the script", "interactive figure layout for a paper", "pylustrator alternative", "figsync".
+
+Example skill path: `skills/matplotlib-vectorize/SKILL.md`
 
 ### [electricsheephq/caduceus](https://github.com/electricsheephq/caduceus)
 
@@ -1290,9 +1298,7 @@ Collected GitHub skill repository.
 
 ### [shang-pixel/math-modeling-pro](https://github.com/shang-pixel/math-modeling-pro)
 
-End-to-end mathematical modeling competition workflow (CUMCM / MCM / ICM / APMCM) optimized for sharp modeling, publication-grade typography and data visualization, natural de-AI academic prose, and strict anti-overthinking discipline. Use when solving math modeling problems, building simulations and ablation plots, writing or polishing competition papers (LaTeX / Typst / publication HTML-to-PDF), or auditing layout and AI-writing tells.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [shear559/fabius](https://github.com/shear559/fabius)
 
