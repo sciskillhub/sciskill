@@ -882,6 +882,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "LeanoA/cellgemma-gate",
+    "cloneUrl": "https://github.com/LeanoA/cellgemma-gate.git",
+    "localPath": "open-source/LeanoA/cellgemma-gate",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/LeanoA/cellgemma-gate",
+    "addedAt": "2026-12-14T04:51:28.115281Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "LiX-Works/Origin_MCP-Skill_for_Scientific-Plots",
     "cloneUrl": "https://github.com/LiX-Works/Origin_MCP-Skill_for_Scientific-Plots.git",
     "localPath": "open-source/LiX-Works/Origin_MCP-Skill_for_Scientific-Plots",
@@ -1258,6 +1267,15 @@
     "upstreamUrl": "https://github.com/Sibyl-Research-Team/AutoResearch-SibylSystem",
     "addedAt": "2026-04-11T17:13:45.922885Z",
     "addedBy": "migration-script"
+  },
+  {
+    "fullName": "TJCSGAO/ppt-doctor-tj",
+    "cloneUrl": "https://github.com/TJCSGAO/ppt-doctor-tj.git",
+    "localPath": "open-source/TJCSGAO/ppt-doctor-tj",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/TJCSGAO/ppt-doctor-tj",
+    "addedAt": "2026-12-14T04:52:52.843470Z",
+    "addedBy": "github-actions"
   },
   {
     "fullName": "Taison472/codex-skills",
@@ -2158,6 +2176,60 @@
     "upstreamUrl": "https://github.com/google-deepmind/science-skills",
     "addedAt": "2026-06-03T18:13:44.929Z",
     "addedBy": "huang-sh"
+  },
+  {
+    "fullName": "guaikei/douyin-medical",
+    "cloneUrl": "https://github.com/guaikei/douyin-medical.git",
+    "localPath": "open-source/guaikei/douyin-medical",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/guaikei/douyin-medical",
+    "addedAt": "2026-12-14T04:54:33.699563Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "guaikei/kuaishou-medical",
+    "cloneUrl": "https://github.com/guaikei/kuaishou-medical.git",
+    "localPath": "open-source/guaikei/kuaishou-medical",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/guaikei/kuaishou-medical",
+    "addedAt": "2026-12-14T04:54:27.462652Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "guaikei/tiktok-medical",
+    "cloneUrl": "https://github.com/guaikei/tiktok-medical.git",
+    "localPath": "open-source/guaikei/tiktok-medical",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/guaikei/tiktok-medical",
+    "addedAt": "2026-12-14T04:54:25.400225Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "guaikei/weibo-medical",
+    "cloneUrl": "https://github.com/guaikei/weibo-medical.git",
+    "localPath": "open-source/guaikei/weibo-medical",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/guaikei/weibo-medical",
+    "addedAt": "2026-12-14T04:54:23.306843Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "guaikei/xiao-hong-shu-medical",
+    "cloneUrl": "https://github.com/guaikei/xiao-hong-shu-medical.git",
+    "localPath": "open-source/guaikei/xiao-hong-shu-medical",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/guaikei/xiao-hong-shu-medical",
+    "addedAt": "2026-12-14T04:54:29.505733Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "guaikei/xiaohongshu-medical",
+    "cloneUrl": "https://github.com/guaikei/xiaohongshu-medical.git",
+    "localPath": "open-source/guaikei/xiaohongshu-medical",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/guaikei/xiaohongshu-medical",
+    "addedAt": "2026-12-14T04:54:31.586248Z",
+    "addedBy": "github-actions"
   },
   {
     "fullName": "guhou-hvi/elsevier-figure-style",
