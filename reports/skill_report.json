@@ -26,7 +26,7 @@
   "query_failure_count": 0,
   "repo_error_count": 0,
   "error_report": "reports/skill_errors.json",
-  "repo_count": 500,
+  "repo_count": 505,
   "results": [
     {
       "repo": "fluxsci/flux",
@@ -1059,6 +1059,25 @@
       "matches": []
     },
     {
+      "repo": "jostelzer/grounded",
+      "matched_domain_topics": [
+        "science"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "science",
+          "qualifier_topic": "agent-skills"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/jostelzer/grounded",
+      "matches": []
+    },
+    {
       "repo": "HiteSit/real-scientist-skills",
       "matched_domain_topics": [
         "science"
@@ -1171,25 +1190,6 @@
       "status": "no_valid_skill"
     },
     {
-      "repo": "jostelzer/grounded",
-      "matched_domain_topics": [
-        "science"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "science",
-          "qualifier_topic": "agent-skills"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/jostelzer/grounded",
-      "matches": []
-    },
-    {
       "repo": "foryourhealth111-pixel/research-innovation-explorer",
       "matched_domain_topics": [
         "science"
@@ -1271,6 +1271,74 @@
       "matches": []
     },
     {
+      "repo": "Cloufield/gwaslab-agent",
+      "matched_domain_topics": [
+        "bioinformatics"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "added",
+      "clone_url": "https://github.com/Cloufield/gwaslab-agent.git",
+      "chosen_skill_path": "plugins/gwaslab-agent/skills/gwaslab-dev/SKILL.md",
+      "front_matter": {
+        "name": "gwaslab-dev",
+        "description": "Develop GWASLab itself under its v5 architecture - adding or changing ops, plots, plot layers, style keys, pipelines, polars-accelerated functions, or moving code between layers. Use when editing files under src/gwaslab_agent or src/gwaslab_agent_cli, or when asked to fix, refactor or extend GWASLab."
+      },
+      "html_url": "https://github.com/Cloufield/gwaslab-agent",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/Cloufield/gwaslab-agent"
+    },
+    {
+      "repo": "SamDozer/antigravity-elite-harness",
+      "matched_domain_topics": [
+        "bioinformatics",
+        "computational-biology"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        },
+        {
+          "domain_topic": "computational-biology",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/SamDozer/antigravity-elite-harness",
+      "matches": []
+    },
+    {
+      "repo": "daormar/debasher",
+      "matched_domain_topics": [
+        "bioinformatics"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/daormar/debasher",
+      "matches": []
+    },
+    {
       "repo": "robert-mcdermott/solvio",
       "matched_domain_topics": [
         "bioinformatics"
@@ -1288,10 +1356,48 @@
       "status": "no_valid_skill"
     },
     {
-      "repo": "rare-disease-atlas/rare-tx-bench",
+      "repo": "cyanheads/pubmed-mcp-server",
+      "matched_domain_topics": [
+        "bioinformatics"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/cyanheads/pubmed-mcp-server",
+      "matches": []
+    },
+    {
+      "repo": "helplessness/benchthread",
+      "matched_domain_topics": [
+        "bioinformatics"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/helplessness/benchthread",
+      "matches": []
+    },
+    {
+      "repo": "cyanheads/ensembl-mcp-server",
       "matched_domain_topics": [
         "bioinformatics",
-        "drug-discovery"
+        "genomics"
       ],
       "matched_qualifier_topics": [
         "ai-agents"
@@ -1302,12 +1408,14 @@
           "qualifier_topic": "ai-agents"
         },
         {
-          "domain_topic": "drug-discovery",
+          "domain_topic": "genomics",
           "qualifier_topic": "ai-agents"
         }
       ],
       "matched_topics": [],
-      "status": "no_valid_skill"
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/cyanheads/ensembl-mcp-server",
+      "matches": []
     },
     {
       "repo": "runpapers/runpapers",
@@ -1343,7 +1451,29 @@
       "matches": []
     },
     {
-      "repo": "daormar/debasher",
+      "repo": "NIAGADS/open-access-client",
+      "matched_domain_topics": [
+        "bioinformatics",
+        "genomics"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        },
+        {
+          "domain_topic": "genomics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
+    },
+    {
+      "repo": "mdmanurung/mycelium-extra",
       "matched_domain_topics": [
         "bioinformatics"
       ],
@@ -1358,11 +1488,11 @@
       ],
       "matched_topics": [],
       "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/daormar/debasher",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/mdmanurung/mycelium-extra",
       "matches": []
     },
     {
-      "repo": "cyanheads/ensembl-mcp-server",
+      "repo": "NIAGADS/open-access-service",
       "matched_domain_topics": [
         "bioinformatics",
         "genomics"
@@ -1382,13 +1512,14 @@
       ],
       "matched_topics": [],
       "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/cyanheads/ensembl-mcp-server",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/NIAGADS/open-access-service",
       "matches": []
     },
     {
-      "repo": "cyanheads/pubmed-mcp-server",
+      "repo": "BrunoFOmena/XcaliburAI",
       "matched_domain_topics": [
-        "bioinformatics"
+        "bioinformatics",
+        "genomics"
       ],
       "matched_qualifier_topics": [
         "ai-agents"
@@ -1397,20 +1528,20 @@
         {
           "domain_topic": "bioinformatics",
           "qualifier_topic": "ai-agents"
+        },
+        {
+          "domain_topic": "genomics",
+          "qualifier_topic": "ai-agents"
         }
       ],
       "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/cyanheads/pubmed-mcp-server",
-      "matches": []
+      "status": "no_valid_skill"
     },
     {
-      "repo": "SorceryLabsHQ/SorceryStudio",
+      "repo": "terravic/alphafold-database-visualize-skill",
       "matched_domain_topics": [
         "bioinformatics",
-        "computational-biology",
-        "drug-discovery",
-        "genomics"
+        "computational-biology"
       ],
       "matched_qualifier_topics": [
         "ai-agents"
@@ -1423,18 +1554,12 @@
         {
           "domain_topic": "computational-biology",
           "qualifier_topic": "ai-agents"
-        },
-        {
-          "domain_topic": "drug-discovery",
-          "qualifier_topic": "ai-agents"
-        },
-        {
-          "domain_topic": "genomics",
-          "qualifier_topic": "ai-agents"
         }
       ],
       "matched_topics": [],
-      "status": "no_valid_skill"
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/terravic/alphafold-database-visualize-skill",
+      "matches": []
     },
     {
       "repo": "ClawBio/ClawBio",
@@ -1509,6 +1634,211 @@
       "matches": []
     },
     {
+      "repo": "sushuqiong/agent-skills-showcase",
+      "matched_domain_topics": [
+        "bioinformatics"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills",
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
+    },
+    {
+      "repo": "nickjlamb/pubcrawl",
+      "matched_domain_topics": [
+        "bioinformatics"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/nickjlamb/pubcrawl",
+      "matches": []
+    },
+    {
+      "repo": "rpinho/fixing-research-software",
+      "matched_domain_topics": [
+        "bioinformatics"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
+    },
+    {
+      "repo": "xk2992865977-ui/agent-hub-starter",
+      "matched_domain_topics": [
+        "bioinformatics"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/xk2992865977-ui/agent-hub-starter",
+      "matches": []
+    },
+    {
+      "repo": "alfonsoguv/deepdna-mcp",
+      "matched_domain_topics": [
+        "bioinformatics",
+        "genomics"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        },
+        {
+          "domain_topic": "genomics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
+    },
+    {
+      "repo": "K-Dense-AI/drug-discovery-agent-skills",
+      "matched_domain_topics": [
+        "bioinformatics",
+        "drug-discovery"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills",
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        },
+        {
+          "domain_topic": "drug-discovery",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "drug-discovery",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/K-Dense-AI/drug-discovery-agent-skills",
+      "matches": []
+    },
+    {
+      "repo": "waldronlab/agent-protocol-standard",
+      "matched_domain_topics": [
+        "bioinformatics"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/waldronlab/agent-protocol-standard",
+      "matches": []
+    },
+    {
+      "repo": "rare-disease-atlas/rare-tx-bench",
+      "matched_domain_topics": [
+        "bioinformatics",
+        "drug-discovery"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        },
+        {
+          "domain_topic": "drug-discovery",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
+    },
+    {
+      "repo": "SorceryLabsHQ/SorceryStudio",
+      "matched_domain_topics": [
+        "bioinformatics",
+        "computational-biology",
+        "drug-discovery",
+        "genomics"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        },
+        {
+          "domain_topic": "computational-biology",
+          "qualifier_topic": "ai-agents"
+        },
+        {
+          "domain_topic": "drug-discovery",
+          "qualifier_topic": "ai-agents"
+        },
+        {
+          "domain_topic": "genomics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
+    },
+    {
       "repo": "GeneralSubhra/variant-analysis-evo2",
       "matched_domain_topics": [
         "bioinformatics",
@@ -1563,25 +1893,6 @@
       "status": "no_valid_skill"
     },
     {
-      "repo": "xk2992865977-ui/agent-hub-starter",
-      "matched_domain_topics": [
-        "bioinformatics"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/xk2992865977-ui/agent-hub-starter",
-      "matches": []
-    },
-    {
       "repo": "MichaLie/life-science-benchmarks",
       "matched_domain_topics": [
         "bioinformatics",
@@ -1597,23 +1908,6 @@
         },
         {
           "domain_topic": "single-cell",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "no_valid_skill"
-    },
-    {
-      "repo": "rpinho/fixing-research-software",
-      "matched_domain_topics": [
-        "bioinformatics"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
           "qualifier_topic": "ai-agents"
         }
       ],
@@ -1682,28 +1976,6 @@
       "matched_topic_pairs": [
         {
           "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "no_valid_skill"
-    },
-    {
-      "repo": "NIAGADS/open-access-client",
-      "matched_domain_topics": [
-        "bioinformatics",
-        "genomics"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        },
-        {
-          "domain_topic": "genomics",
           "qualifier_topic": "ai-agents"
         }
       ],
@@ -2092,28 +2364,6 @@
       "status": "no_valid_skill"
     },
     {
-      "repo": "BrunoFOmena/XcaliburAI",
-      "matched_domain_topics": [
-        "bioinformatics",
-        "genomics"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        },
-        {
-          "domain_topic": "genomics",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "no_valid_skill"
-    },
-    {
       "repo": "rare-disease-atlas/orphan-disease-opportunity-mcp",
       "matched_domain_topics": [
         "bioinformatics",
@@ -2233,25 +2483,6 @@
       "matches": []
     },
     {
-      "repo": "nickjlamb/pubcrawl",
-      "matched_domain_topics": [
-        "bioinformatics"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/nickjlamb/pubcrawl",
-      "matches": []
-    },
-    {
       "repo": "IskakovDamir/nci60-mcp",
       "matched_domain_topics": [
         "bioinformatics"
@@ -2267,30 +2498,6 @@
       ],
       "matched_topics": [],
       "status": "no_valid_skill"
-    },
-    {
-      "repo": "SamDozer/antigravity-elite-harness",
-      "matched_domain_topics": [
-        "bioinformatics",
-        "computational-biology"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        },
-        {
-          "domain_topic": "computational-biology",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/SamDozer/antigravity-elite-harness",
-      "matches": []
     },
     {
       "repo": "ddpoe/workflow-canvas",
@@ -2334,25 +2541,6 @@
       "status": "no_valid_skill"
     },
     {
-      "repo": "waldronlab/agent-protocol-standard",
-      "matched_domain_topics": [
-        "bioinformatics"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/waldronlab/agent-protocol-standard",
-      "matches": []
-    },
-    {
       "repo": "gabrielvpina/agent-sra",
       "matched_domain_topics": [
         "bioinformatics",
@@ -2373,25 +2561,6 @@
       ],
       "matched_topics": [],
       "status": "no_valid_skill"
-    },
-    {
-      "repo": "mdmanurung/mycelium-extra",
-      "matched_domain_topics": [
-        "bioinformatics"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/mdmanurung/mycelium-extra",
-      "matches": []
     },
     {
       "repo": "miaoxiannv/claude-code-skills",
@@ -2427,49 +2596,6 @@
       "matches": []
     },
     {
-      "repo": "helplessness/benchthread",
-      "matched_domain_topics": [
-        "bioinformatics"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/helplessness/benchthread",
-      "matches": []
-    },
-    {
-      "repo": "terravic/alphafold-database-visualize-skill",
-      "matched_domain_topics": [
-        "bioinformatics",
-        "computational-biology"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        },
-        {
-          "domain_topic": "computational-biology",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/terravic/alphafold-database-visualize-skill",
-      "matches": []
-    },
-    {
       "repo": "sonishsivarajkumar/parallax",
       "matched_domain_topics": [
         "bioinformatics",
@@ -2490,39 +2616,6 @@
       ],
       "matched_topics": [],
       "status": "no_valid_skill"
-    },
-    {
-      "repo": "K-Dense-AI/drug-discovery-agent-skills",
-      "matched_domain_topics": [
-        "bioinformatics",
-        "drug-discovery"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills",
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        },
-        {
-          "domain_topic": "drug-discovery",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "drug-discovery",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/K-Dense-AI/drug-discovery-agent-skills",
-      "matches": []
     },
     {
       "repo": "LabOnoM/AROS_Pipeline_Factory",
@@ -2590,28 +2683,6 @@
       "matched_topic_pairs": [
         {
           "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "no_valid_skill"
-    },
-    {
-      "repo": "alfonsoguv/deepdna-mcp",
-      "matched_domain_topics": [
-        "bioinformatics",
-        "genomics"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        },
-        {
-          "domain_topic": "genomics",
           "qualifier_topic": "ai-agents"
         }
       ],
@@ -2692,30 +2763,6 @@
       "matched_topics": [],
       "status": "already_added",
       "target_path": "/home/runner/work/sciskill/sciskill/open-source/cyanheads/clingen-mcp-server",
-      "matches": []
-    },
-    {
-      "repo": "NIAGADS/open-access-service",
-      "matched_domain_topics": [
-        "bioinformatics",
-        "genomics"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        },
-        {
-          "domain_topic": "genomics",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/NIAGADS/open-access-service",
       "matches": []
     },
     {
@@ -3641,48 +3688,10 @@
       "matches": []
     },
     {
-      "repo": "tayier-ai/bio-atlas-medical-showcase",
+      "repo": "dolmeda-DBM/bioskills",
       "matched_domain_topics": [
         "bioinformatics",
-        "genomics"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        },
-        {
-          "domain_topic": "genomics",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "no_valid_skill"
-    },
-    {
-      "repo": "bmds-tue/nf-claw",
-      "matched_domain_topics": [
-        "bioinformatics"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "no_valid_skill"
-    },
-    {
-      "repo": "LeanoA/cellgemma-gate",
-      "matched_domain_topics": [
-        "bioinformatics",
+        "computational-biology",
         "single-cell"
       ],
       "matched_qualifier_topics": [
@@ -3694,25 +3703,113 @@
           "qualifier_topic": "agent-skills"
         },
         {
+          "domain_topic": "computational-biology",
+          "qualifier_topic": "agent-skills"
+        },
+        {
           "domain_topic": "single-cell",
           "qualifier_topic": "agent-skills"
         }
       ],
       "matched_topics": [],
-      "status": "added",
-      "clone_url": "https://github.com/LeanoA/cellgemma-gate.git",
-      "chosen_skill_path": ".agents/skills/cellgemma-gate/SKILL.md",
-      "front_matter": {
-        "name": "cellgemma-gate",
-        "description": "Trigger: cellgemma, cellgemma-e4b, ExpressionDecoder, GGUF gene parity, Top-1000 gene check. Verify CellGemma contracts and preclinical safety via compact CLI gates.",
-        "license": "Apache-2.0",
-        "metadata": {
-          "author": "LeanoA",
-          "version": "1.0"
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/dolmeda-DBM/bioskills",
+      "matches": []
+    },
+    {
+      "repo": "Insightwithhari/rbai-cli",
+      "matched_domain_topics": [
+        "bioinformatics",
+        "computational-biology",
+        "drug-discovery",
+        "genomics"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "computational-biology",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "drug-discovery",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "genomics",
+          "qualifier_topic": "agent-skills"
         }
-      },
-      "html_url": "https://github.com/LeanoA/cellgemma-gate",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/LeanoA/cellgemma-gate"
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/Insightwithhari/rbai-cli",
+      "matches": []
+    },
+    {
+      "repo": "speetle/SCI-writing-VIP",
+      "matched_domain_topics": [
+        "bioinformatics"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "agent-skills"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
+    },
+    {
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "matched_domain_topics": [
+        "bioinformatics",
+        "clinical-research",
+        "computational-biology",
+        "drug-discovery",
+        "genomics",
+        "scientific-visualization"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "clinical-research",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "computational-biology",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "drug-discovery",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "genomics",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "scientific-visualization",
+          "qualifier_topic": "agent-skills"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/K-Dense-AI/scientific-agent-skills",
+      "matches": []
     },
     {
       "repo": "FridrichMethod/awesome-skills",
@@ -3782,35 +3879,6 @@
       "matches": []
     },
     {
-      "repo": "dolmeda-DBM/bioskills",
-      "matched_domain_topics": [
-        "bioinformatics",
-        "computational-biology",
-        "single-cell"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "computational-biology",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "single-cell",
-          "qualifier_topic": "agent-skills"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/dolmeda-DBM/bioskills",
-      "matches": []
-    },
-    {
       "repo": "miaoxiannv/Figure-skill",
       "matched_domain_topics": [
         "bioinformatics",
@@ -3833,23 +3901,6 @@
       "status": "already_added",
       "target_path": "/home/runner/work/sciskill/sciskill/open-source/miaoxiannv/Figure-skill",
       "matches": []
-    },
-    {
-      "repo": "speetle/SCI-writing-VIP",
-      "matched_domain_topics": [
-        "bioinformatics"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "agent-skills"
-        }
-      ],
-      "matched_topics": [],
-      "status": "no_valid_skill"
     },
     {
       "repo": "DLeader-Inc/kumichem-skills",
@@ -4020,50 +4071,6 @@
       "matches": []
     },
     {
-      "repo": "K-Dense-AI/scientific-agent-skills",
-      "matched_domain_topics": [
-        "bioinformatics",
-        "clinical-research",
-        "computational-biology",
-        "drug-discovery",
-        "genomics",
-        "scientific-visualization"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "clinical-research",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "computational-biology",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "drug-discovery",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "genomics",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "scientific-visualization",
-          "qualifier_topic": "agent-skills"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/K-Dense-AI/scientific-agent-skills",
-      "matches": []
-    },
-    {
       "repo": "cosmicprawin-ux/compbio-skills",
       "matched_domain_topics": [
         "bioinformatics",
@@ -4090,40 +4097,6 @@
       "matched_topics": [],
       "status": "already_added",
       "target_path": "/home/runner/work/sciskill/sciskill/open-source/cosmicprawin-ux/compbio-skills",
-      "matches": []
-    },
-    {
-      "repo": "Insightwithhari/rbai-cli",
-      "matched_domain_topics": [
-        "bioinformatics",
-        "computational-biology",
-        "drug-discovery",
-        "genomics"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "computational-biology",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "drug-discovery",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "genomics",
-          "qualifier_topic": "agent-skills"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/Insightwithhari/rbai-cli",
       "matches": []
     },
     {
@@ -5659,6 +5632,23 @@
       "status": "no_valid_skill"
     },
     {
+      "repo": "tayier-ai/bio-atlas-medical-showcase",
+      "matched_domain_topics": [
+        "genomics"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "genomics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
+    },
+    {
       "repo": "zozo123/genomics-sandboxes",
       "matched_domain_topics": [
         "genomics"
@@ -6215,7 +6205,7 @@
       "matches": []
     },
     {
-      "repo": "paper-rerun/paper-rerun",
+      "repo": "jligm-hash/tutorialPhysiCell",
       "matched_domain_topics": [
         "computational-biology"
       ],
@@ -6264,6 +6254,23 @@
         },
         {
           "domain_topic": "drug-discovery",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
+    },
+    {
+      "repo": "paper-rerun/paper-rerun",
+      "matched_domain_topics": [
+        "computational-biology"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "computational-biology",
           "qualifier_topic": "ai-agents"
         }
       ],
@@ -6765,6 +6772,49 @@
       "matches": []
     },
     {
+      "repo": "Neiyako/GeoScience-Visual-Skills",
+      "matched_domain_topics": [
+        "scientific-visualization"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "scientific-visualization",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/Neiyako/GeoScience-Visual-Skills",
+      "matches": []
+    },
+    {
+      "repo": "fengf5723-arch/QIMEN",
+      "matched_domain_topics": [
+        "scientific-visualization"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills",
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "scientific-visualization",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "scientific-visualization",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/fengf5723-arch/QIMEN",
+      "matches": []
+    },
+    {
       "repo": "davidackerman/manim-talk-kit",
       "matched_domain_topics": [
         "scientific-visualization"
@@ -6947,30 +6997,6 @@
       "matches": []
     },
     {
-      "repo": "fengf5723-arch/QIMEN",
-      "matched_domain_topics": [
-        "scientific-visualization"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills",
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "scientific-visualization",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "scientific-visualization",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/fengf5723-arch/QIMEN",
-      "matches": []
-    },
-    {
       "repo": "ChizkiyahuOhayon/CVPR-Figure",
       "matched_domain_topics": [
         "scientific-visualization"
@@ -6987,25 +7013,6 @@
       "matched_topics": [],
       "status": "already_added",
       "target_path": "/home/runner/work/sciskill/sciskill/open-source/ChizkiyahuOhayon/CVPR-Figure",
-      "matches": []
-    },
-    {
-      "repo": "Neiyako/GeoScience-Visual-Skills",
-      "matched_domain_topics": [
-        "scientific-visualization"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "scientific-visualization",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/Neiyako/GeoScience-Visual-Skills",
       "matches": []
     },
     {
@@ -7405,6 +7412,23 @@
       "status": "no_valid_skill"
     },
     {
+      "repo": "Neiyako/opensci-skills",
+      "matched_domain_topics": [
+        "scientific-visualization"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "scientific-visualization",
+          "qualifier_topic": "agent-skills"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
+    },
+    {
       "repo": "yrjmdqmmx/Tuyan",
       "matched_domain_topics": [
         "scientific-visualization"
@@ -7424,6 +7448,31 @@
       "matches": []
     },
     {
+      "repo": "EcstaticMurdockal/draw-research-figures",
+      "matched_domain_topics": [
+        "scientific-visualization"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "scientific-visualization",
+          "qualifier_topic": "agent-skills"
+        }
+      ],
+      "matched_topics": [],
+      "status": "added",
+      "clone_url": "https://github.com/EcstaticMurdockal/draw-research-figures.git",
+      "chosen_skill_path": "SKILL.md",
+      "front_matter": {
+        "name": "draw-research-figures",
+        "description": "Turn research context, papers, notes, equations, protocols or existing diagrams into information-dense scientific figures with checked equations, technical insets and hand-drawn illustrations in editable PowerPoint and draw.io. Use for experimental workflows, study design, model components, mechanism diagrams, architectures, feedback loops, graphical abstracts, method comparisons and revisions, including requests for a TRACE-Agent-like comic look, 研究流程图, 实验流程图, 模型架构图 or 机制图. Produce separate paper and talk layouts, with two user reviews."
+      },
+      "html_url": "https://github.com/EcstaticMurdockal/draw-research-figures",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/EcstaticMurdockal/draw-research-figures"
+    },
+    {
       "repo": "pork-pay/awesome-ai-figure-skills",
       "matched_domain_topics": [
         "scientific-visualization"
@@ -7441,7 +7490,7 @@
       "status": "no_valid_skill"
     },
     {
-      "repo": "TJCSGAO/ppt-doctor-tj",
+      "repo": "TJCSGAO/tj-ppt-doctor",
       "matched_domain_topics": [
         "scientific-visualization"
       ],
@@ -7456,14 +7505,58 @@
       ],
       "matched_topics": [],
       "status": "added",
-      "clone_url": "https://github.com/TJCSGAO/ppt-doctor-tj.git",
+      "clone_url": "https://github.com/TJCSGAO/tj-ppt-doctor.git",
       "chosen_skill_path": "SKILL.md",
       "front_matter": {
-        "name": "ppt-doctor-tj",
-        "description": "用同济土木课题组的红蓝原型或指定手改稿制作、增补和审查可编辑科研 PPTX。适用于工科国自然上会、博士答辩、开题、项目论证、学术交流与施工讲座，尤其适合含技术路线、出版级矢量公式、试验及数值对照的页面。"
+        "name": "tj-ppt-doctor",
+        "description": "按研究题目、论文或已有演示策划分镜，使用同济红蓝模板或指定母版制作、增补和检查可编辑中文科研 PPTX。适用于工科国自然上会、博士答辩、开题、项目论证、学术交流与施工讲座，尤其适合含技术路线、出版级矢量公式、试验及数值对照的页面。"
       },
-      "html_url": "https://github.com/TJCSGAO/ppt-doctor-tj",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/TJCSGAO/ppt-doctor-tj"
+      "html_url": "https://github.com/TJCSGAO/tj-ppt-doctor",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/TJCSGAO/tj-ppt-doctor"
+    },
+    {
+      "repo": "langxin11/maniplot",
+      "matched_domain_topics": [
+        "scientific-visualization"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "scientific-visualization",
+          "qualifier_topic": "agent-skills"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/langxin11/maniplot",
+      "matches": []
+    },
+    {
+      "repo": "Sulv-yi/bohr-product-weekly-skills",
+      "matched_domain_topics": [
+        "scientific-visualization"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "scientific-visualization",
+          "qualifier_topic": "agent-skills"
+        }
+      ],
+      "matched_topics": [],
+      "status": "added",
+      "clone_url": "https://github.com/Sulv-yi/bohr-product-weekly-skills.git",
+      "chosen_skill_path": "aigh3874/skill/SKILL.md",
+      "front_matter": {
+        "name": "paper-claim-audit",
+        "description": "把一篇论文里的\"带数字的结论\"逐条钉回原文条件。适用于要引用某篇论文的数值、判断结论能否外推到自己的体系、或核对 AI 读后摘要是否可信。输出结论清单、证据底账与核对报告，指出哪些数字是条件被压缩、哪些是同量换了口径、哪些是作者主张无法核验。"
+      },
+      "html_url": "https://github.com/Sulv-yi/bohr-product-weekly-skills",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/Sulv-yi/bohr-product-weekly-skills"
     },
     {
       "repo": "KumarNavish/MechanismFigures",
@@ -7540,23 +7633,6 @@
       "status": "already_added",
       "target_path": "/home/runner/work/sciskill/sciskill/open-source/shang-pixel/math-modeling-pro",
       "matches": []
-    },
-    {
-      "repo": "Neiyako/opensci-skills",
-      "matched_domain_topics": [
-        "scientific-visualization"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "scientific-visualization",
-          "qualifier_topic": "agent-skills"
-        }
-      ],
-      "matched_topics": [],
-      "status": "no_valid_skill"
     },
     {
       "repo": "PlutoLei/paperbanana-skill",
@@ -8053,25 +8129,6 @@
       "matched_topics": [],
       "status": "already_added",
       "target_path": "/home/runner/work/sciskill/sciskill/open-source/jiangfeng-strathclyde/explorable-paper",
-      "matches": []
-    },
-    {
-      "repo": "langxin11/maniplot",
-      "matched_domain_topics": [
-        "scientific-visualization"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "scientific-visualization",
-          "qualifier_topic": "agent-skills"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/langxin11/maniplot",
       "matches": []
     },
     {
@@ -8607,23 +8664,6 @@
       "matches": []
     },
     {
-      "repo": "deepbioacademy/deepbioacademy.github.io",
-      "matched_domain_topics": [
-        "drug-discovery"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "drug-discovery",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "no_valid_skill"
-    },
-    {
       "repo": "di-omics/autonomous-lab-instruments",
       "matched_domain_topics": [
         "drug-discovery"
@@ -8642,6 +8682,48 @@
     },
     {
       "repo": "allengoldon/clinical-trials-biotech-radar-mcp",
+      "matched_domain_topics": [
+        "drug-discovery"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "drug-discovery",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
+    },
+    {
+      "repo": "Membrsltd/forge",
+      "matched_domain_topics": [
+        "drug-discovery"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "drug-discovery",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "added",
+      "clone_url": "https://github.com/Membrsltd/forge.git",
+      "chosen_skill_path": "skills/feasibility-rnd/SKILL.md",
+      "front_matter": {
+        "name": "feasibility-rnd",
+        "description": "Run practical research and feasibility studies for product, invention, and startup ideas, then turn the findings into a clear build decision and implementation plan. Use when someone asks whether an idea is viable, wants evidence before building, needs competitor or market research, wants technical and business risks assessed, or wants a research brief converted into an MVP plan."
+      },
+      "html_url": "https://github.com/Membrsltd/forge",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/Membrsltd/forge"
+    },
+    {
+      "repo": "deepbioacademy/deepbioacademy.github.io",
       "matched_domain_topics": [
         "drug-discovery"
       ],
@@ -9264,21 +9346,28 @@
       "matches": []
     },
     {
-      "repo": "871922384/jikeyan-open-api-sdk",
+      "repo": "jevony1016/ferryman",
       "matched_domain_topics": [
         "clinical-research"
       ],
       "matched_qualifier_topics": [
+        "agent-skills",
         "ai-agents"
       ],
       "matched_topic_pairs": [
+        {
+          "domain_topic": "clinical-research",
+          "qualifier_topic": "agent-skills"
+        },
         {
           "domain_topic": "clinical-research",
           "qualifier_topic": "ai-agents"
         }
       ],
       "matched_topics": [],
-      "status": "no_valid_skill"
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/jevony1016/ferryman",
+      "matches": []
     },
     {
       "repo": "871922384/jikeyan-agent-skills",
@@ -9303,6 +9392,23 @@
       "status": "already_added",
       "target_path": "/home/runner/work/sciskill/sciskill/open-source/871922384/jikeyan-agent-skills",
       "matches": []
+    },
+    {
+      "repo": "871922384/jikeyan-open-api-sdk",
+      "matched_domain_topics": [
+        "clinical-research"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "clinical-research",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
     },
     {
       "repo": "anonymous-temp/EviMed-Science",
@@ -9381,30 +9487,6 @@
       "matched_topics": [],
       "status": "already_added",
       "target_path": "/home/runner/work/sciskill/sciskill/open-source/u9401066/med-paper-assistant",
-      "matches": []
-    },
-    {
-      "repo": "jevony1016/ferryman",
-      "matched_domain_topics": [
-        "clinical-research"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills",
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "clinical-research",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "clinical-research",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/jevony1016/ferryman",
       "matches": []
     },
     {
@@ -9555,7 +9637,7 @@
       "status": "no_valid_skill"
     },
     {
-      "repo": "mtchuang1981/clin-data-nav",
+      "repo": "kaider22/clinical-research-toolkit",
       "matched_domain_topics": [
         "clinical-research"
       ],
@@ -9569,9 +9651,15 @@
         }
       ],
       "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/mtchuang1981/clin-data-nav",
-      "matches": []
+      "status": "added",
+      "clone_url": "https://github.com/kaider22/clinical-research-toolkit.git",
+      "chosen_skill_path": "skills/clinical-biostatistics-audit/SKILL.md",
+      "front_matter": {
+        "name": "clinical-biostatistics-audit",
+        "description": "Deterministic clinical study design, EQUATOR reporting compliance (PRISMA 2020, STROBE, STARD, TRIPOD+AI, CARE), and biostatistical verification skill for Claude Code, Codex, OpenClaw, and Antigravity. Use when auditing medical manuscripts, checking Propensity Score Matching balance, verifying diagnostic 2x2 Wilson CIs, or running DerSimonian-Laird meta-analyses."
+      },
+      "html_url": "https://github.com/kaider22/clinical-research-toolkit",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/kaider22/clinical-research-toolkit"
     },
     {
       "repo": "Aperivue/medsci-skills",
@@ -9590,6 +9678,25 @@
       "matched_topics": [],
       "status": "already_added",
       "target_path": "/home/runner/work/sciskill/sciskill/open-source/Aperivue/medsci-skills",
+      "matches": []
+    },
+    {
+      "repo": "mtchuang1981/clin-data-nav",
+      "matched_domain_topics": [
+        "clinical-research"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "clinical-research",
+          "qualifier_topic": "agent-skills"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/mtchuang1981/clin-data-nav",
       "matches": []
     },
     {
@@ -10252,46 +10359,9 @@
         }
       ],
       "matched_topics": [],
-      "status": "added",
-      "clone_url": "https://github.com/guaikei/weibo-medical.git",
-      "chosen_skill_path": "SKILL.md",
-      "front_matter": {
-        "summary": "微博医疗舆情数据所需的公开数据（只读）：hot-cli 返回实时热搜榜，search-cli 按关键词返回微博/话题/用户，comment-cli 返回单条微博评论。输出结构化 JSON，按需取回、不自动更新。适用于看微博医疗舆情与健康话题内容表现。触发词：微博医疗舆情数据、微博热搜、微博搜索、微博评论、weibo medical。",
-        "displayName": "微博医疗舆情数据｜热搜榜·关键词搜索·微博评论",
-        "slug": "weibo-medical",
-        "name": "weibo-medical",
-        "description": "微博医疗舆情数据只读：热搜榜、关键词搜索、单条微博评论。触发：微博医疗舆情数据、微博热搜、微博搜索、微博评论、weibo medical。抖音、小红书、快手、B站、公众号不要用本技能。weibo hot、weibo search、weibo comment。",
-        "license": "MIT",
-        "version": "1.0.1",
-        "metadata": {
-          "openclaw": {
-            "primaryEnv": "GUAIKEI_API_TOKEN",
-            "requires": {
-              "bins": [
-                "node"
-              ],
-              "env": [
-                "GUAIKEI_API_TOKEN"
-              ]
-            }
-          },
-          "tags": [
-            "微博热搜",
-            "微博搜索",
-            "微博评论",
-            "舆情",
-            "weibo"
-          ],
-          "examples": [
-            "今天微博在聊什么 → node \"<SKILL_ROOT>/scripts/weibo/hot-cli.js\"",
-            "文娱热搜 → node \"<SKILL_ROOT>/scripts/weibo/hot-cli.js\" --category fun",
-            "搜「AI 教程」的实时微博 → node \"<SKILL_ROOT>/scripts/weibo/search-cli.js\" --keyword \"AI 教程\" --search-type 2",
-            "这条微博的评论 → node \"<SKILL_ROOT>/scripts/weibo/comment-cli.js\" --url \"https://weibo.com/detail/123\" --limit 20"
-          ]
-        }
-      },
-      "html_url": "https://github.com/guaikei/weibo-medical",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/guaikei/weibo-medical"
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/guaikei/weibo-medical",
+      "matches": []
     },
     {
       "repo": "guaikei/tiktok-medical",
@@ -10318,91 +10388,9 @@
         }
       ],
       "matched_topics": [],
-      "status": "added",
-      "clone_url": "https://github.com/guaikei/tiktok-medical.git",
-      "chosen_skill_path": "SKILL.md",
-      "front_matter": {
-        "summary": "TikTok医疗舆情数据所需的公开数据（只读）：按医疗/医院/健康/医学关键词搜索返回作品 desc 与互动字段。输出多语言结构化 JSON，为医疗舆情观察提供公开内容数据源，按需取回、不自动更新。适用于看医疗内容表现。触发词：TikTok医疗舆情数据、TikTok医疗内容、tiktok medical。",
-        "displayName": "TikTok医疗舆情数据｜关键词内容·互动·按需取回",
-        "slug": "tiktok-medical",
-        "name": "tiktok-medical",
-        "description": "TikTok医疗舆情数据只读技能：关键词搜视频、博主作品、视频评论；适合公开内容研究、选题洞察、对标账号分析、评论区观点归纳。返回接口当次快照，时效性以接口为准。不采集私信、手机号、微信号等非公开联系方式。输出 JSON，不登录不发布。触发词：TikTok、tiktok、抖音国际版、TikTok搜索、TikTok评论、TikTok博主。用户要查 TikTok 视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、快手、B站、微博、公众号不要用本技能。",
-        "license": "MIT",
-        "version": "1.1.5",
-        "metadata": {
-          "openclaw": {
-            "primaryEnv": "GUAIKEI_API_TOKEN",
-            "requires": {
-              "bins": [
-                "node"
-              ],
-              "env": [
-                "GUAIKEI_API_TOKEN"
-              ]
-            }
-          },
-          "type": "command",
-          "requires": {
-            "bins": [
-              "node"
-            ],
-            "env": [
-              "GUAIKEI_API_TOKEN"
-            ]
-          },
-          "tags": [
-            "TikTok搜索",
-            "TikTok评论",
-            "TikTok博主",
-            "博主作品",
-            "抖音国际版",
-            "爆款选题",
-            "竞品分析",
-            "评论舆情",
-            "公开内容研究",
-            "评论区洞察",
-            "KOL筛选",
-            "tiktok"
-          ],
-          "schemas": [
-            {
-              "name": "输出信封",
-              "file": "assets/output_envelope.schema.json"
-            },
-            {
-              "name": "搜索入参",
-              "file": "assets/search_cli_req.schema.json"
-            },
-            {
-              "name": "搜索出参",
-              "file": "assets/search_cli_resp.schema.json"
-            },
-            {
-              "name": "作品入参",
-              "file": "assets/post_cli_req.schema.json"
-            },
-            {
-              "name": "作品出参",
-              "file": "assets/post_cli_resp.schema.json"
-            },
-            {
-              "name": "评论入参",
-              "file": "assets/comment_cli_req.schema.json"
-            },
-            {
-              "name": "评论出参",
-              "file": "assets/comment_cli_resp.schema.json"
-            }
-          ],
-          "examples": [
-            "帮我搜 TikTok 上 AI 点赞最多的视频 → node \"<SKILL_ROOT>/scripts/tiktok/search-cli.js\" --keyword \"AI\" --sort 1 --limit 20",
-            "这个 TikTok 博主最近 30 条作品 → node \"<SKILL_ROOT>/scripts/tiktok/post-cli.js\" --url \"https://www.tiktok.com/@username\" --sort 0 --limit 30",
-            "这条 TikTok 视频评论区在说什么，帮我归纳舆情 → node \"<SKILL_ROOT>/scripts/tiktok/comment-cli.js\" --url \"https://www.tiktok.com/@username/video/1234567890123456789\" --limit 40"
-          ]
-        }
-      },
-      "html_url": "https://github.com/guaikei/tiktok-medical",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/guaikei/tiktok-medical"
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/guaikei/tiktok-medical",
+      "matches": []
     },
     {
       "repo": "guaikei/kuaishou-medical",
@@ -10429,90 +10417,9 @@
         }
       ],
       "matched_topics": [],
-      "status": "added",
-      "clone_url": "https://github.com/guaikei/kuaishou-medical.git",
-      "chosen_skill_path": "SKILL.md",
-      "front_matter": {
-        "summary": "快手医疗舆情数据所需的公开数据（只读）：按医疗/医院/健康/医学关键词搜索返回作品 caption/content 与互动字段。输出结构化 JSON，为医疗舆情观察提供公开内容数据源，按需取回、不自动更新。适用于看医疗内容表现。触发词：快手医疗舆情数据、快手医疗内容、kuaishou medical。",
-        "displayName": "快手医疗舆情数据｜关键词内容·互动·按需取回",
-        "slug": "kuaishou-medical",
-        "name": "kuaishou-medical",
-        "description": "快手医疗舆情数据只读技能：关键词搜视频、博主作品与粉丝数据、视频评论；适合公开内容研究、选题洞察、对标账号分析、评论区观点归纳。返回接口当次快照，时效性以接口为准。不采集私信、手机号、微信号等非公开联系方式。输出 JSON，不登录不发布。触发词：快手、Kuaishou、kwai、快手搜索、快手评论、快手博主。用户要查快手视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、B站、微博、公众号不要用本技能。",
-        "license": "MIT",
-        "version": "1.1.5",
-        "metadata": {
-          "openclaw": {
-            "primaryEnv": "GUAIKEI_API_TOKEN",
-            "requires": {
-              "bins": [
-                "node"
-              ],
-              "env": [
-                "GUAIKEI_API_TOKEN"
-              ]
-            }
-          },
-          "type": "command",
-          "requires": {
-            "bins": [
-              "node"
-            ],
-            "env": [
-              "GUAIKEI_API_TOKEN"
-            ]
-          },
-          "tags": [
-            "快手搜索",
-            "快手评论",
-            "快手博主",
-            "博主作品",
-            "爆款选题",
-            "竞品分析",
-            "评论舆情",
-            "公开内容研究",
-            "评论区洞察",
-            "快手",
-            "Kuaishou"
-          ],
-          "schemas": [
-            {
-              "name": "输出信封",
-              "file": "assets/output_envelope.schema.json"
-            },
-            {
-              "name": "搜索入参",
-              "file": "assets/search_cli_req.schema.json"
-            },
-            {
-              "name": "搜索出参",
-              "file": "assets/search_cli_resp.schema.json"
-            },
-            {
-              "name": "作品入参",
-              "file": "assets/post_cli_req.schema.json"
-            },
-            {
-              "name": "作品出参",
-              "file": "assets/post_cli_resp.schema.json"
-            },
-            {
-              "name": "评论入参",
-              "file": "assets/comment_cli_req.schema.json"
-            },
-            {
-              "name": "评论出参",
-              "file": "assets/comment_cli_resp.schema.json"
-            }
-          ],
-          "examples": [
-            "帮我搜快手里「具身智能」的高赞视频 → node \"<SKILL_ROOT>/scripts/kuaishou/search-cli.js\" --keyword \"具身智能\" --sort 2 --limit 20",
-            "这条快手视频评论区在说什么 → node \"<SKILL_ROOT>/scripts/kuaishou/comment-cli.js\" --url \"https://www.kuaishou.com/short-video/3xabc\" --limit 40",
-            "这个快手博主最近 20 条作品 → node \"<SKILL_ROOT>/scripts/kuaishou/post-cli.js\" --url \"https://www.kuaishou.com/profile/3xabc\" --sort 0 --limit 20"
-          ]
-        }
-      },
-      "html_url": "https://github.com/guaikei/kuaishou-medical",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/guaikei/kuaishou-medical"
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/guaikei/kuaishou-medical",
+      "matches": []
     },
     {
       "repo": "guaikei/xiao-hong-shu-medical",
@@ -10539,102 +10446,9 @@
         }
       ],
       "matched_topics": [],
-      "status": "added",
-      "clone_url": "https://github.com/guaikei/xiao-hong-shu-medical.git",
-      "chosen_skill_path": "SKILL.md",
-      "front_matter": {
-        "summary": "小红shu医疗舆情数据所需的公开数据（只读）：按医疗/医院/健康/医学关键词搜索返回笔记 desc/content 与互动字段。输出结构化 JSON，为医疗舆情观察提供公开内容数据源，按需取回、不自动更新。适用于医疗笔记表现。触发词：小红shu医疗舆情数据、小红shu医疗内容、xhs medical。",
-        "displayName": "小红shu医疗舆情数据｜笔记内容·互动·按需取回",
-        "slug": "xiao-hong-shu-medical",
-        "name": "xiao-hong-shu-medical",
-        "description": "小红shu医疗舆情数据只读技能：关键词搜笔记、爆款选题、笔记详情、评论舆情、博主作品、粉丝获赞与收藏；适合公开内容研究、选题洞察、对标账号分析、评论区观点归纳。返回接口当次快照，时效性以接口为准。不采集私信、手机号、微信号等非公开联系方式。输出 JSON，不登录不发布。触发词：小红书、小红薯、xhs、rednote、笔记链接、博主主页、竞品监控、KOL筛选、评论分析。用户要查小红书笔记、评论、选题、竞品或舆情时使用；抖音、快手、B站、微博、公众号不要用本技能。",
-        "license": "MIT",
-        "version": "1.2.5",
-        "homepage": "https://www.guaikei.com",
-        "metadata": {
-          "openclaw": {
-            "primaryEnv": "GUAIKEI_API_TOKEN",
-            "requires": {
-              "bins": [
-                "node"
-              ],
-              "env": [
-                "GUAIKEI_API_TOKEN"
-              ]
-            }
-          },
-          "type": "command",
-          "requires": {
-            "bins": [
-              "node"
-            ],
-            "env": [
-              "GUAIKEI_API_TOKEN"
-            ]
-          },
-          "tags": [
-            "小红书搜索",
-            "小红书笔记",
-            "小红书评论",
-            "小红书博主",
-            "爆款选题",
-            "竞品分析",
-            "KOL筛选",
-            "评论舆情",
-            "公开内容研究",
-            "评论区洞察",
-            "xhs",
-            "rednote",
-            "xiaohongshu"
-          ],
-          "schemas": [
-            {
-              "name": "输出信封",
-              "file": "assets/output_envelope.schema.json"
-            },
-            {
-              "name": "搜索入参",
-              "file": "assets/search_cli_req.schema.json"
-            },
-            {
-              "name": "搜索出参",
-              "file": "assets/search_cli_resp.schema.json"
-            },
-            {
-              "name": "详情入参",
-              "file": "assets/detail_cli_req.schema.json"
-            },
-            {
-              "name": "详情出参",
-              "file": "assets/detail_cli_resp.schema.json"
-            },
-            {
-              "name": "评论入参",
-              "file": "assets/comment_cli_req.schema.json"
-            },
-            {
-              "name": "评论出参",
-              "file": "assets/comment_cli_resp.schema.json"
-            },
-            {
-              "name": "作品入参",
-              "file": "assets/post_cli_req.schema.json"
-            },
-            {
-              "name": "作品出参",
-              "file": "assets/post_cli_resp.schema.json"
-            }
-          ],
-          "examples": [
-            "帮我找最近一周小红书『露营装备』的高赞图文笔记 → node \"<SKILL_ROOT>/src/xiaohongshu/search-cli.js\" --keyword \"露营装备\" --type 2 --sort 2 --time 2 --limit 20",
-            "这条小红书笔记评论区在吐槽什么 → node \"<SKILL_ROOT>/src/xiaohongshu/comment-cli.js\" --url \"https://www.xiaohongshu.com/explore/xxx?xsec_token=yyy\" --limit 20",
-            "看这个小红书博主最近 30 条作品发什么 → node \"<SKILL_ROOT>/src/xiaohongshu/post-cli.js\" --url \"https://www.xiaohongshu.com/user/profile/xxx?xsec_token=yyy\" --limit 30",
-            "分析这篇小红书爆款笔记为什么火 → node \"<SKILL_ROOT>/src/xiaohongshu/detail-cli.js\" --url \"https://www.xiaohongshu.com/explore/xxx?xsec_token=yyy\""
-          ]
-        }
-      },
-      "html_url": "https://github.com/guaikei/xiao-hong-shu-medical",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/guaikei/xiao-hong-shu-medical"
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/guaikei/xiao-hong-shu-medical",
+      "matches": []
     },
     {
       "repo": "guaikei/xiaohongshu-medical",
@@ -10661,102 +10475,9 @@
         }
       ],
       "matched_topics": [],
-      "status": "added",
-      "clone_url": "https://github.com/guaikei/xiaohongshu-medical.git",
-      "chosen_skill_path": "SKILL.md",
-      "front_matter": {
-        "summary": "小红shu医疗舆情数据所需的公开数据（只读）：按医疗/医院/健康/医学关键词搜索返回笔记 desc/content 与互动字段。输出结构化 JSON，为医疗舆情观察提供公开内容数据源，按需取回、不自动更新。适用于医疗笔记表现。触发词：小红shu医疗舆情数据、小红shu医疗内容、xhs medical。",
-        "displayName": "小红shu医疗舆情数据｜笔记内容·互动·按需取回",
-        "slug": "xiaohongshu-medical",
-        "name": "xiaohongshu-medical",
-        "description": "小红shu医疗舆情数据只读技能：关键词搜笔记、爆款选题、笔记详情、评论舆情、博主作品、粉丝获赞与收藏；适合公开内容研究、选题洞察、对标账号分析、评论区观点归纳。返回接口当次快照，时效性以接口为准。不采集私信、手机号、微信号等非公开联系方式。输出 JSON，不登录不发布。触发词：小红书、小红薯、xhs、rednote、笔记链接、博主主页、竞品监控、KOL筛选、评论分析。用户要查小红书笔记、评论、选题、竞品或舆情时使用；抖音、快手、B站、微博、公众号不要用本技能。",
-        "license": "MIT",
-        "version": "1.2.5",
-        "homepage": "https://www.guaikei.com",
-        "metadata": {
-          "openclaw": {
-            "primaryEnv": "GUAIKEI_API_TOKEN",
-            "requires": {
-              "bins": [
-                "node"
-              ],
-              "env": [
-                "GUAIKEI_API_TOKEN"
-              ]
-            }
-          },
-          "type": "command",
-          "requires": {
-            "bins": [
-              "node"
-            ],
-            "env": [
-              "GUAIKEI_API_TOKEN"
-            ]
-          },
-          "tags": [
-            "小红书搜索",
-            "小红书笔记",
-            "小红书评论",
-            "小红书博主",
-            "爆款选题",
-            "竞品分析",
-            "KOL筛选",
-            "评论舆情",
-            "公开内容研究",
-            "评论区洞察",
-            "xhs",
-            "rednote",
-            "xiaohongshu"
-          ],
-          "schemas": [
-            {
-              "name": "输出信封",
-              "file": "assets/output_envelope.schema.json"
-            },
-            {
-              "name": "搜索入参",
-              "file": "assets/search_cli_req.schema.json"
-            },
-            {
-              "name": "搜索出参",
-              "file": "assets/search_cli_resp.schema.json"
-            },
-            {
-              "name": "详情入参",
-              "file": "assets/detail_cli_req.schema.json"
-            },
-            {
-              "name": "详情出参",
-              "file": "assets/detail_cli_resp.schema.json"
-            },
-            {
-              "name": "评论入参",
-              "file": "assets/comment_cli_req.schema.json"
-            },
-            {
-              "name": "评论出参",
-              "file": "assets/comment_cli_resp.schema.json"
-            },
-            {
-              "name": "作品入参",
-              "file": "assets/post_cli_req.schema.json"
-            },
-            {
-              "name": "作品出参",
-              "file": "assets/post_cli_resp.schema.json"
-            }
-          ],
-          "examples": [
-            "帮我找最近一周小红书『露营装备』的高赞图文笔记 → node \"<SKILL_ROOT>/src/xiaohongshu/search-cli.js\" --keyword \"露营装备\" --type 2 --sort 2 --time 2 --limit 20",
-            "这条小红书笔记评论区在吐槽什么 → node \"<SKILL_ROOT>/src/xiaohongshu/comment-cli.js\" --url \"https://www.xiaohongshu.com/explore/xxx?xsec_token=yyy\" --limit 20",
-            "看这个小红书博主最近 30 条作品发什么 → node \"<SKILL_ROOT>/src/xiaohongshu/post-cli.js\" --url \"https://www.xiaohongshu.com/user/profile/xxx?xsec_token=yyy\" --limit 30",
-            "分析这篇小红书爆款笔记为什么火 → node \"<SKILL_ROOT>/src/xiaohongshu/detail-cli.js\" --url \"https://www.xiaohongshu.com/explore/xxx?xsec_token=yyy\""
-          ]
-        }
-      },
-      "html_url": "https://github.com/guaikei/xiaohongshu-medical",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/guaikei/xiaohongshu-medical"
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/guaikei/xiaohongshu-medical",
+      "matches": []
     },
     {
       "repo": "guaikei/douyin-medical",
@@ -10783,56 +10504,9 @@
         }
       ],
       "matched_topics": [],
-      "status": "added",
-      "clone_url": "https://github.com/guaikei/douyin-medical.git",
-      "chosen_skill_path": "SKILL.md",
-      "front_matter": {
-        "summary": "抖音医疗舆情数据所需的公开数据（只读）：按医疗/医院/健康/医学关键词搜索返回作品 desc 与互动字段。输出结构化 JSON，为医疗舆情观察提供公开内容数据源，按需取回、不自动更新。适用于看医疗内容表现。触发词：抖音医疗舆情数据、抖音医疗内容、douyin medical。",
-        "displayName": "抖音医疗舆情数据｜关键词内容·互动·按需取回",
-        "slug": "douyin-medical",
-        "name": "douyin-medical",
-        "description": "抖音医疗舆情数据只读：关键词搜视频/图文、用户/达人搜索、博主作品、作品详情、评论、热榜；适合公开内容研究、选题洞察、对标账号分析、评论区观点归纳与需求挖掘。返回接口当次快照，时效性以接口为准。不采集私信、手机号、微信号等非公开联系方式。触发：抖音搜索、搜用户、找达人、找对标账号、获客、线索、截流、高意向、热搜、评论、需求挖掘、痛点、作品详情、博主作品、播放量、选题、舆情、竞品。小红书、快手、B站、微博、公众号不要用本技能。sec_uid、aweme_id、douyin search、douyin user search、douyin hot、douyin detail、douyin comments。",
-        "license": "MIT",
-        "version": "1.5.3",
-        "metadata": {
-          "openclaw": {
-            "primaryEnv": "GUAIKEI_API_TOKEN",
-            "requires": {
-              "bins": [
-                "node"
-              ],
-              "env": [
-                "GUAIKEI_API_TOKEN"
-              ]
-            }
-          },
-          "tags": [
-            "抖音搜索",
-            "抖音用户搜索",
-            "抖音热榜",
-            "抖音评论",
-            "作品详情",
-            "博主作品",
-            "对标账号",
-            "需求挖掘",
-            "公开内容研究",
-            "评论区洞察",
-            "舆情监控",
-            "选题",
-            "douyin"
-          ],
-          "examples": [
-            "抖音上\"AI 教程\"最火的视频 → node \"<SKILL_ROOT>/src/douyin/search-cli.js\" --keyword \"AI 教程\" --sort 1",
-            "找做 AI 的对标账号 / 搜达人 → node \"<SKILL_ROOT>/src/douyin/user-search-cli.js\" --keyword \"AI\" --limit 20",
-            "这个博主最近 30 条作品 → node \"<SKILL_ROOT>/src/douyin/post-cli.js\" --url \"https://www.douyin.com/user/MS4wLjABxxx\" --limit 30",
-            "这条视频的评论区都在说什么 → node \"<SKILL_ROOT>/src/douyin/comment-cli.js\" --url \"https://www.douyin.com/video/xxx\" --limit 40",
-            "这条视频的评论里有什么痛点 → 先确认至少取 50 条，同意后 node \"<SKILL_ROOT>/src/douyin/comment-cli.js\" --url \"https://www.douyin.com/video/xxx\" --limit 50，再读 references/demand-mining.md",
-            "这条视频多少播放、点赞和文案 → node \"<SKILL_ROOT>/src/douyin/detail-cli.js\" --url \"https://www.douyin.com/video/xxx\""
-          ]
-        }
-      },
-      "html_url": "https://github.com/guaikei/douyin-medical",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/guaikei/douyin-medical"
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/guaikei/douyin-medical",
+      "matches": []
     },
     {
       "repo": "drtranquanghung91-vn/grand-rounds",

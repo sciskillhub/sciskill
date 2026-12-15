@@ -387,6 +387,15 @@
     "addedBy": "migration-script"
   },
   {
+    "fullName": "Cloufield/gwaslab-agent",
+    "cloneUrl": "https://github.com/Cloufield/gwaslab-agent.git",
+    "localPath": "open-source/Cloufield/gwaslab-agent",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Cloufield/gwaslab-agent",
+    "addedAt": "2026-12-15T11:10:28.715744Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "Corollary-Labs-bio/corollary-mcp",
     "cloneUrl": "https://github.com/Corollary-Labs-bio/corollary-mcp.git",
     "localPath": "open-source/Corollary-Labs-bio/corollary-mcp",
@@ -484,6 +493,15 @@
     "upstreamUrl": "https://github.com/DrugClaw/DrugClaw",
     "addedAt": "2026-04-11T17:13:46.168990Z",
     "addedBy": "migration-script"
+  },
+  {
+    "fullName": "EcstaticMurdockal/draw-research-figures",
+    "cloneUrl": "https://github.com/EcstaticMurdockal/draw-research-figures.git",
+    "localPath": "open-source/EcstaticMurdockal/draw-research-figures",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/EcstaticMurdockal/draw-research-figures",
+    "addedAt": "2026-12-15T11:13:02.540392Z",
+    "addedBy": "github-actions"
   },
   {
     "fullName": "EduardMock/matplotlib-vectorize",
@@ -936,6 +954,15 @@
     "addedBy": "migration-script"
   },
   {
+    "fullName": "Membrsltd/forge",
+    "cloneUrl": "https://github.com/Membrsltd/forge.git",
+    "localPath": "open-source/Membrsltd/forge",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Membrsltd/forge",
+    "addedAt": "2026-12-15T11:13:23.118307Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "MisterBrookT/paper-skills",
     "cloneUrl": "https://github.com/MisterBrookT/paper-skills.git",
     "localPath": "open-source/MisterBrookT/paper-skills",
@@ -1269,12 +1296,30 @@
     "addedBy": "migration-script"
   },
   {
+    "fullName": "Sulv-yi/bohr-product-weekly-skills",
+    "cloneUrl": "https://github.com/Sulv-yi/bohr-product-weekly-skills.git",
+    "localPath": "open-source/Sulv-yi/bohr-product-weekly-skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Sulv-yi/bohr-product-weekly-skills",
+    "addedAt": "2026-12-15T11:13:16.540769Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "TJCSGAO/ppt-doctor-tj",
     "cloneUrl": "https://github.com/TJCSGAO/ppt-doctor-tj.git",
     "localPath": "open-source/TJCSGAO/ppt-doctor-tj",
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/TJCSGAO/ppt-doctor-tj",
     "addedAt": "2026-12-14T04:52:52.843470Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "TJCSGAO/tj-ppt-doctor",
+    "cloneUrl": "https://github.com/TJCSGAO/tj-ppt-doctor.git",
+    "localPath": "open-source/TJCSGAO/tj-ppt-doctor",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/TJCSGAO/tj-ppt-doctor",
+    "addedAt": "2026-12-15T11:13:05.544382Z",
     "addedBy": "github-actions"
   },
   {
@@ -2508,6 +2553,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/k-telux/OpticalModeler",
     "addedAt": "2026-07-15T15:26:54.676826Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "kaider22/clinical-research-toolkit",
+    "cloneUrl": "https://github.com/kaider22/clinical-research-toolkit.git",
+    "localPath": "open-source/kaider22/clinical-research-toolkit",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/kaider22/clinical-research-toolkit",
+    "addedAt": "2026-12-15T11:14:03.093548Z",
     "addedBy": "github-actions"
   },
   {

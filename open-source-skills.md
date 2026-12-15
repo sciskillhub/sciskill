@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **429**
+Total repositories: **435**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -296,6 +296,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [Cloufield/gwaslab-agent](https://github.com/Cloufield/gwaslab-agent)
+
+Develop GWASLab itself under its v5 architecture - adding or changing ops, plots, plot layers, style keys, pipelines, polars-accelerated functions, or moving code between layers. Use when editing files under src/gwaslab_agent or src/gwaslab_agent_cli, or when asked to fix, refactor or extend GWASLab.
+
+Example skill path: `plugins/gwaslab-agent/skills/gwaslab-dev/SKILL.md`
+
 ### [cndoin/clusterprofiler-skill](https://github.com/cndoin/clusterprofiler-skill)
 
 Collected GitHub skill repository.
@@ -476,6 +482,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [EcstaticMurdockal/draw-research-figures](https://github.com/EcstaticMurdockal/draw-research-figures)
+
+Turn research context, papers, notes, equations, protocols or existing diagrams into information-dense scientific figures with checked equations, technical insets and hand-drawn illustrations in editable PowerPoint and draw.io. Use for experimental workflows, study design, model components, mechanism diagrams, architectures, feedback loops, graphical abstracts, method comparisons and revisions, including requests for a TRACE-Agent-like comic look, 研究流程图, 实验流程图, 模型架构图 or 机制图. Produce separate paper and talk layouts, with two user reviews.
+
+Example skill path: `SKILL.md`
+
 ### [EduardMock/matplotlib-vectorize](https://github.com/EduardMock/matplotlib-vectorize)
 
 Collected GitHub skill repository.
@@ -574,39 +586,27 @@ Collected GitHub skill repository.
 
 ### [guaikei/douyin-medical](https://github.com/guaikei/douyin-medical)
 
-抖音医疗舆情数据只读：关键词搜视频/图文、用户/达人搜索、博主作品、作品详情、评论、热榜；适合公开内容研究、选题洞察、对标账号分析、评论区观点归纳与需求挖掘。返回接口当次快照，时效性以接口为准。不采集私信、手机号、微信号等非公开联系方式。触发：抖音搜索、搜用户、找达人、找对标账号、获客、线索、截流、高意向、热搜、评论、需求挖掘、痛点、作品详情、博主作品、播放量、选题、舆情、竞品。小红书、快手、B站、微博、公众号不要用本技能。sec_uid、aweme_id、douyin search、douyin user search、douyin hot、douyin detail、douyin comments。
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [guaikei/kuaishou-medical](https://github.com/guaikei/kuaishou-medical)
 
-快手医疗舆情数据只读技能：关键词搜视频、博主作品与粉丝数据、视频评论；适合公开内容研究、选题洞察、对标账号分析、评论区观点归纳。返回接口当次快照，时效性以接口为准。不采集私信、手机号、微信号等非公开联系方式。输出 JSON，不登录不发布。触发词：快手、Kuaishou、kwai、快手搜索、快手评论、快手博主。用户要查快手视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、B站、微博、公众号不要用本技能。
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [guaikei/tiktok-medical](https://github.com/guaikei/tiktok-medical)
 
-TikTok医疗舆情数据只读技能：关键词搜视频、博主作品、视频评论；适合公开内容研究、选题洞察、对标账号分析、评论区观点归纳。返回接口当次快照，时效性以接口为准。不采集私信、手机号、微信号等非公开联系方式。输出 JSON，不登录不发布。触发词：TikTok、tiktok、抖音国际版、TikTok搜索、TikTok评论、TikTok博主。用户要查 TikTok 视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、快手、B站、微博、公众号不要用本技能。
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [guaikei/weibo-medical](https://github.com/guaikei/weibo-medical)
 
-微博医疗舆情数据只读：热搜榜、关键词搜索、单条微博评论。触发：微博医疗舆情数据、微博热搜、微博搜索、微博评论、weibo medical。抖音、小红书、快手、B站、公众号不要用本技能。weibo hot、weibo search、weibo comment。
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [guaikei/xiao-hong-shu-medical](https://github.com/guaikei/xiao-hong-shu-medical)
 
-小红shu医疗舆情数据只读技能：关键词搜笔记、爆款选题、笔记详情、评论舆情、博主作品、粉丝获赞与收藏；适合公开内容研究、选题洞察、对标账号分析、评论区观点归纳。返回接口当次快照，时效性以接口为准。不采集私信、手机号、微信号等非公开联系方式。输出 JSON，不登录不发布。触发词：小红书、小红薯、xhs、rednote、笔记链接、博主主页、竞品监控、KOL筛选、评论分析。用户要查小红书笔记、评论、选题、竞品或舆情时使用；抖音、快手、B站、微博、公众号不要用本技能。
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [guaikei/xiaohongshu-medical](https://github.com/guaikei/xiaohongshu-medical)
 
-小红shu医疗舆情数据只读技能：关键词搜笔记、爆款选题、笔记详情、评论舆情、博主作品、粉丝获赞与收藏；适合公开内容研究、选题洞察、对标账号分析、评论区观点归纳。返回接口当次快照，时效性以接口为准。不采集私信、手机号、微信号等非公开联系方式。输出 JSON，不登录不发布。触发词：小红书、小红薯、xhs、rednote、笔记链接、博主主页、竞品监控、KOL筛选、评论分析。用户要查小红书笔记、评论、选题、竞品或舆情时使用；抖音、快手、B站、微博、公众号不要用本技能。
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [guhou-hvi/elsevier-figure-style](https://github.com/guhou-hvi/elsevier-figure-style)
 
@@ -816,6 +816,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [kaider22/clinical-research-toolkit](https://github.com/kaider22/clinical-research-toolkit)
+
+Deterministic clinical study design, EQUATOR reporting compliance (PRISMA 2020, STROBE, STARD, TRIPOD+AI, CARE), and biostatistical verification skill for Claude Code, Codex, OpenClaw, and Antigravity. Use when auditing medical manuscripts, checking Propensity Score Matching balance, verifying diagnostic 2x2 Wilson CIs, or running DerSimonian-Laird meta-analyses.
+
+Example skill path: `skills/clinical-biostatistics-audit/SKILL.md`
+
 ### [KaiyiHu/ResearchFigureSkill](https://github.com/KaiyiHu/ResearchFigureSkill)
 
 Collected GitHub skill repository.
@@ -886,9 +892,7 @@ Collected GitHub skill repository.
 
 ### [LeanoA/cellgemma-gate](https://github.com/LeanoA/cellgemma-gate)
 
-Trigger: cellgemma, cellgemma-e4b, ExpressionDecoder, GGUF gene parity, Top-1000 gene check. Verify CellGemma contracts and preclinical safety via compact CLI gates.
-
-Example skill path: `.agents/skills/cellgemma-gate/SKILL.md`
+Collected GitHub skill repository.
 
 ### [leo-cheung-itlger/rmbase-agent-skill](https://github.com/leo-cheung-itlger/rmbase-agent-skill)
 
@@ -965,6 +969,12 @@ Collected GitHub skill repository.
 ### [mehdi-abedini/kian-nano](https://github.com/mehdi-abedini/kian-nano)
 
 Collected GitHub skill repository.
+
+### [Membrsltd/forge](https://github.com/Membrsltd/forge)
+
+Run practical research and feasibility studies for product, invention, and startup ideas, then turn the findings into a clear build decision and implementation plan. Use when someone asks whether an idea is viable, wants evidence before building, needs competitor or market research, wants technical and business risks assessed, or wants a research brief converted into an MVP plan.
+
+Example skill path: `skills/feasibility-rnd/SKILL.md`
 
 ### [mianaz/biomed-skills](https://github.com/mianaz/biomed-skills)
 
@@ -1398,6 +1408,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [Sulv-yi/bohr-product-weekly-skills](https://github.com/Sulv-yi/bohr-product-weekly-skills)
+
+把一篇论文里的"带数字的结论"逐条钉回原文条件。适用于要引用某篇论文的数值、判断结论能否外推到自己的体系、或核对 AI 读后摘要是否可信。输出结论清单、证据底账与核对报告，指出哪些数字是条件被压缩、哪些是同量换了口径、哪些是作者主张无法核验。
+
+Example skill path: `aigh3874/skill/SKILL.md`
+
 ### [supaqwestil/scientific-editorial-skill](https://github.com/supaqwestil/scientific-editorial-skill)
 
 Collected GitHub skill repository.
@@ -1504,7 +1520,11 @@ Collected GitHub skill repository.
 
 ### [TJCSGAO/ppt-doctor-tj](https://github.com/TJCSGAO/ppt-doctor-tj)
 
-用同济土木课题组的红蓝原型或指定手改稿制作、增补和审查可编辑科研 PPTX。适用于工科国自然上会、博士答辩、开题、项目论证、学术交流与施工讲座，尤其适合含技术路线、出版级矢量公式、试验及数值对照的页面。
+Collected GitHub skill repository.
+
+### [TJCSGAO/tj-ppt-doctor](https://github.com/TJCSGAO/tj-ppt-doctor)
+
+按研究题目、论文或已有演示策划分镜，使用同济红蓝模板或指定母版制作、增补和检查可编辑中文科研 PPTX。适用于工科国自然上会、博士答辩、开题、项目论证、学术交流与施工讲座，尤其适合含技术路线、出版级矢量公式、试验及数值对照的页面。
 
 Example skill path: `SKILL.md`
 
