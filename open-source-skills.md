@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **442**
+Total repositories: **447**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -180,17 +180,19 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [benedictusrey/Figurista](https://github.com/benedictusrey/Figurista)
+
+Use when turning scientific or social-science data into publication figures, graphical abstracts, or methodological diagrams, or when auditing or polishing an existing figure for journal compliance.
+
+Example skill path: `skills/figurista/SKILL.md`
+
 ### [benthepythondev00/ncbi-gene-records-skill](https://github.com/benthepythondev00/ncbi-gene-records-skill)
 
-Search NCBI Gene with Entrez queries and return gene IDs with record URLs through the NCBI Gene Records Scraper Apify Actor. Use for gene lookup, gene symbol or organism searches, bioinformatics datasets and pipeline enrichment; optionally resolve symbols, names, organism, chromosome location and aliases from NCBI E-utilities.
-
-Example skill path: `skills/ncbi-gene-records/SKILL.md`
+Collected GitHub skill repository.
 
 ### [benthepythondev00/pride-proteomics-projects-scraper-skill](https://github.com/benthepythondev00/pride-proteomics-projects-scraper-skill)
 
-Query PRIDE Archive proteomics projects through the Pride Proteomics Projects Scraper Apify Actor. Returns one normalized JSON row per project with title, principal investigator, submitter, organism, software, instrument, sample part, experiment type and PTM fields. Use for proteomics project discovery, dataset cataloguing and bioinformatics research workflows.
-
-Example skill path: `skills/pride-proteomics-projects-scraper/SKILL.md`
+Collected GitHub skill repository.
 
 ### [bijanshdevops/scientific-agent-skills](https://github.com/bijanshdevops/scientific-agent-skills)
 
@@ -274,9 +276,7 @@ Collected GitHub skill repository.
 
 ### [cascamou/redpen-exam-tutor](https://github.com/cascamou/redpen-exam-tutor)
 
-Tutoría para exámenes universitarios de ciencias (Física, Matemáticas, Química, Circuitos y afines): resolver, corregir con rigor tipo tribunal, entrenar demostraciones, simulacros y plan de repaso. University science exam tutor: step-by-step solutions, strict grading of student attempts, proof training, mock exams and spaced review.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [celikgo/GlowSky](https://github.com/celikgo/GlowSky)
 
@@ -594,6 +594,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [gqy20/dsh-figure-workbench](https://github.com/gqy20/dsh-figure-workbench)
+
+交互改图工作台，逐行清洗、分组聚合和追溯科研图形。
+
+Example skill path: `skills/scientific-plotting/SKILL.md`
+
 ### [Grady10086/Prismatica](https://github.com/Grady10086/Prismatica)
 
 Collected GitHub skill repository.
@@ -640,9 +646,7 @@ Collected GitHub skill repository.
 
 ### [GYC-lnnu/hep-plot-style](https://github.com/GYC-lnnu/hep-plot-style)
 
-Make, restyle or review publication-quality figures in the style of high-energy-physics experiment papers (ATLAS, CMS, LHCb, ALICE, CERN/LHC, Belle II, BESIII) with matplotlib + mplhep, built at true print size for EPJC/PRD/Elsevier column widths. Use whenever the user asks to draw, plot, restyle, polish, fix or check a scientific figure for a paper, thesis or proceedings in particle physics, HEP, CERN or experiment-collaboration style, mentions ROOT-style or paper-quality or publication-quality plots, or needs ratio or pull panels, data/MC stacks, uncertainty bands, confidence-level contours, ML-score distributions, limit plots or Wilson-coefficient scan figures, even when no experiment is named. Also triggers on Chinese phrasing such as HEP风格, CERN风格, ATLAS风格, CMS风格, 实验组风格, Belle II风格, BESIII风格, 论文级绘图, 科研绘图, 配图, 出图, 画图, 重画这张图.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [haohao6666666/MCMICM-skill](https://github.com/haohao6666666/MCMICM-skill)
 
@@ -691,6 +695,12 @@ Collected GitHub skill repository.
 ### [HututuWorks/academic-figure](https://github.com/HututuWorks/academic-figure)
 
 Collected GitHub skill repository.
+
+### [iawnix/DrugSkills](https://github.com/iawnix/DrugSkills)
+
+Adapting CADD screening and AlphaFold/Boltz jobs to any compute environment (Local workstation, PBS Pro, Slurm, or SSH-remote HPC cluster) using declarative YAML ClusterProfiles and asynchronous job monitoring.
+
+Example skill path: `skills/cluster-dispatch/SKILL.md`
 
 ### [iblai/medical-healthcare-agents](https://github.com/iblai/medical-healthcare-agents)
 
@@ -819,6 +829,12 @@ Collected GitHub skill repository.
 ### [jvogan/proteus](https://github.com/jvogan/proteus)
 
 Collected GitHub skill repository.
+
+### [jvogan/stereofold](https://github.com/jvogan/stereofold)
+
+Open and control Stereofold molecular scenes in a WebXR headset browser from Claude Code. Use for a public PDB, local mmCIF, illustrated lesson, or an existing shared scene; supports Meta Quest launch, Vision Pro Safari handoff, and generic browser pairing.
+
+Example skill path: `plugin/claude-code/skills/stereofold-quest/SKILL.md`
 
 ### [K-Dense-AI/drug-discovery-agent-skills](https://github.com/K-Dense-AI/drug-discovery-agent-skills)
 
@@ -1038,9 +1054,7 @@ Collected GitHub skill repository.
 
 ### [muhammadhasyim/plotting-style-skill](https://github.com/muhammadhasyim/plotting-style-skill)
 
-Creates publication-grade scientific figures, multi-panel data layouts, Python-generated LaTeX/TikZ and hybrid architecture schematics, mathematical pedagogy diagrams, and 3D PyMOL protein/molecule illustrations in a clean journal aesthetic (distilled from the Boltz-2 enhanced TPS manuscript, 27-figure SI, and equivariant ML workflow figures). Use whenever the user invokes plotting-style-skill, or asks for publication figures, journal/arXiv/PRX/JACS/Cell/ICML plots, TikZ or hybrid TikZ+PyMOL+data diagrams, free-energy or model landscapes, conformational pathway panels, or PyMOL molecular structure figures with body-matched Computer Modern / CMU Serif typography, exact label-to-legend font-size ratios, inline mathematical symbols, muted botanical/ochre/slate palettes, and minimal whitespace redundancy.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [MuizZer07/Bio-STEWARD](https://github.com/MuizZer07/Bio-STEWARD)
 
@@ -1642,6 +1656,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [Xiasts/bohrium-scientific-agent-skills](https://github.com/Xiasts/bohrium-scientific-agent-skills)
+
+Layout-aware scientific PDF parsing skill with multi-column XY-cut reading-order reconstruction, running header/footer & vertical margin banner stripping, section/caption/footnote/equation/reference structuring, academic table extraction with heatmap false-grid filtering & PNG crop verification, anomaly/OCR fallback handling, and page/block provenance validation for /app/output/result.json.
+
+Example skill path: `skills/period1-literature-and-writing/01-literature-pdf-parser/SKILL.md`
+
 ### [xk2992865977-ui/agent-hub-starter](https://github.com/xk2992865977-ui/agent-hub-starter)
 
 Collected GitHub skill repository.
@@ -1760,9 +1780,7 @@ Collected GitHub skill repository.
 
 ### [Zinc-X/MolPrism](https://github.com/Zinc-X/MolPrism)
 
-Render publication and cover images from real PDB or mmCIF data, UCSF ChimeraX sessions or aligned molecular trajectories in Blender Cycles with Molecular Nodes. Use for 三维分子科研绘图、分子封面、材质与布光、陶瓷金属玻璃、半透明表面、 固定镜头对照、真实轨迹动画、转台与空间占据率渲染. For measuring or aligning ensembles use molecular-ensemble-visualization first.
-
-Example skill path: `skills/blender-molecular-publication/SKILL.md`
+Collected GitHub skill repository.
 
 ### [zinxj/uikit-expert-skill](https://github.com/zinxj/uikit-expert-skill)
 
@@ -1770,9 +1788,7 @@ Collected GitHub skill repository.
 
 ### [zjyHeart/paper-plot-style](https://github.com/zjyHeart/paper-plot-style)
 
-为科研论文和学位论文选配色、改绘或统一多幅图的风格。适用于 MATLAB、Octave、Matplotlib 的多面板组合图、正反扫点线图、分组分布、森林图、相图、热图，以及计算机科学/AI 领域的架构图、流程图、神经网络结构图与矢量微图标绘制。用户提到 CNS 图例、科研绘图模版、分学科选色、共享图例、四边框、加粗点线、架构图、流程图、神经网络或学术图标时使用。只讨论实验、整理文献或进行普通界面设计时无需调用。
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [zlsjtj/FigureCraft](https://github.com/zlsjtj/FigureCraft)
 

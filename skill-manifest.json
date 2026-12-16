@@ -1449,6 +1449,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "Xiasts/bohrium-scientific-agent-skills",
+    "cloneUrl": "https://github.com/Xiasts/bohrium-scientific-agent-skills.git",
+    "localPath": "open-source/Xiasts/bohrium-scientific-agent-skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Xiasts/bohrium-scientific-agent-skills",
+    "addedAt": "2026-12-16T22:06:11.191201Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "Xroft12/RedNet-Airin-skillbook-public",
     "cloneUrl": "https://github.com/Xroft12/RedNet-Airin-skillbook-public.git",
     "localPath": "open-source/Xroft12/RedNet-Airin-skillbook-public",
@@ -1707,6 +1716,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/baney75/GeneMachine",
     "addedAt": "2026-07-28T16:06:40.611373Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "benedictusrey/Figurista",
+    "cloneUrl": "https://github.com/benedictusrey/Figurista.git",
+    "localPath": "open-source/benedictusrey/Figurista",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/benedictusrey/Figurista",
+    "addedAt": "2026-12-16T22:06:00.510898Z",
     "addedBy": "github-actions"
   },
   {
@@ -2268,6 +2286,15 @@
     "addedBy": "huang-sh"
   },
   {
+    "fullName": "gqy20/dsh-figure-workbench",
+    "cloneUrl": "https://github.com/gqy20/dsh-figure-workbench.git",
+    "localPath": "open-source/gqy20/dsh-figure-workbench",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/gqy20/dsh-figure-workbench",
+    "addedAt": "2026-12-16T22:06:24.812256Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "guaikei/douyin-medical",
     "cloneUrl": "https://github.com/guaikei/douyin-medical.git",
     "localPath": "open-source/guaikei/douyin-medical",
@@ -2400,6 +2427,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/hujizhou35-cmd/MGA-Designer",
     "addedAt": "2026-11-04T20:43:36.566713Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "iawnix/DrugSkills",
+    "cloneUrl": "https://github.com/iawnix/DrugSkills.git",
+    "localPath": "open-source/iawnix/DrugSkills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/iawnix/DrugSkills",
+    "addedAt": "2026-12-16T22:07:03.909891Z",
     "addedBy": "github-actions"
   },
   {
@@ -2589,6 +2625,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/jvogan/proteus",
     "addedAt": "2026-04-28T16:08:43.032368Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "jvogan/stereofold",
+    "cloneUrl": "https://github.com/jvogan/stereofold.git",
+    "localPath": "open-source/jvogan/stereofold",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/jvogan/stereofold",
+    "addedAt": "2026-12-16T22:04:33.910954Z",
     "addedBy": "github-actions"
   },
   {
