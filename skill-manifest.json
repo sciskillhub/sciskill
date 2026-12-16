@@ -576,6 +576,15 @@
     "addedBy": "migration-script"
   },
   {
+    "fullName": "GYC-lnnu/hep-plot-style",
+    "cloneUrl": "https://github.com/GYC-lnnu/hep-plot-style.git",
+    "localPath": "open-source/GYC-lnnu/hep-plot-style",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/GYC-lnnu/hep-plot-style",
+    "addedAt": "2026-12-16T06:58:03.534054Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "GoogleCloudPlatform/LifeSciences",
     "cloneUrl": "https://github.com/GoogleCloudPlatform/LifeSciences.git",
     "localPath": "open-source/GoogleCloudPlatform/LifeSciences",
@@ -1512,6 +1521,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "Zinc-X/MolPrism",
+    "cloneUrl": "https://github.com/Zinc-X/MolPrism.git",
+    "localPath": "open-source/Zinc-X/MolPrism",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Zinc-X/MolPrism",
+    "addedAt": "2026-12-16T06:58:12.509262Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "Ztsdut/ml-architecture-diagram-skill",
     "cloneUrl": "https://github.com/Ztsdut/ml-architecture-diagram-skill.git",
     "localPath": "open-source/Ztsdut/ml-architecture-diagram-skill",
@@ -1692,6 +1710,24 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "benthepythondev00/ncbi-gene-records-skill",
+    "cloneUrl": "https://github.com/benthepythondev00/ncbi-gene-records-skill.git",
+    "localPath": "open-source/benthepythondev00/ncbi-gene-records-skill",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/benthepythondev00/ncbi-gene-records-skill",
+    "addedAt": "2026-12-16T06:55:49.398526Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "benthepythondev00/pride-proteomics-projects-scraper-skill",
+    "cloneUrl": "https://github.com/benthepythondev00/pride-proteomics-projects-scraper-skill.git",
+    "localPath": "open-source/benthepythondev00/pride-proteomics-projects-scraper-skill",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/benthepythondev00/pride-proteomics-projects-scraper-skill",
+    "addedAt": "2026-12-16T06:55:46.339833Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "bijanshdevops/scientific-agent-skills",
     "cloneUrl": "https://github.com/bijanshdevops/scientific-agent-skills.git",
     "localPath": "open-source/bijanshdevops/scientific-agent-skills",
@@ -1752,6 +1788,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/carrot-wangqian/plant-omics-research-skills",
     "addedAt": "2026-11-24T23:26:32.906762Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "cascamou/redpen-exam-tutor",
+    "cloneUrl": "https://github.com/cascamou/redpen-exam-tutor.git",
+    "localPath": "open-source/cascamou/redpen-exam-tutor",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/cascamou/redpen-exam-tutor",
+    "addedAt": "2026-12-16T06:55:41.780872Z",
     "addedBy": "github-actions"
   },
   {
@@ -2805,6 +2850,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/mtchuang1981/clin-data-nav",
     "addedAt": "2026-08-09T14:33:48.793487Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "muhammadhasyim/plotting-style-skill",
+    "cloneUrl": "https://github.com/muhammadhasyim/plotting-style-skill.git",
+    "localPath": "open-source/muhammadhasyim/plotting-style-skill",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/muhammadhasyim/plotting-style-skill",
+    "addedAt": "2026-12-16T06:58:00.731153Z",
     "addedBy": "github-actions"
   },
   {
@@ -3895,6 +3949,15 @@
     "upstreamUrl": "https://github.com/zinxj/uikit-expert-skill",
     "addedAt": "2026-04-11T17:13:45.681611Z",
     "addedBy": "migration-script"
+  },
+  {
+    "fullName": "zjyHeart/paper-plot-style",
+    "cloneUrl": "https://github.com/zjyHeart/paper-plot-style.git",
+    "localPath": "open-source/zjyHeart/paper-plot-style",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/zjyHeart/paper-plot-style",
+    "addedAt": "2026-12-16T06:57:58.513854Z",
+    "addedBy": "github-actions"
   },
   {
     "fullName": "zlsjtj/FigureCraft",
