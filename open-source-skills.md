@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **447**
+Total repositories: **449**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -168,6 +168,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [Barnabe-Zihan-Ding/figfet](https://github.com/Barnabe-Zihan-Ding/figfet)
+
+Choose, draw or review IEEE-style figures for analog, mixed-signal, power, RF and digital IC papers from plain-language requests, SPICE and Spectre netlists, CSV or TSV simulation records and manuscript claims. Use for schematics, imager readout, high-speed links, node waveforms, timing diagrams, ADC decisions, error-feedback SARs, LC oscillators, Gilbert mixers, bandgap references, level shifters, Class-AB OTAs, 6T SRAM, interleaved converters, PLLs, CMOS transmission gates, LDO feedback, converter phases, performance plots and editable grouped PowerPoint figures with vector PDF export. Extract or reflow individual panels at one- or two-column width.
+
+Example skill path: `skills/figfet/SKILL.md`
+
 ### [BaslerLab/SMRTk](https://github.com/BaslerLab/SMRTk)
 
 Collected GitHub skill repository.
@@ -182,9 +188,7 @@ Collected GitHub skill repository.
 
 ### [benedictusrey/Figurista](https://github.com/benedictusrey/Figurista)
 
-Use when turning scientific or social-science data into publication figures, graphical abstracts, or methodological diagrams, or when auditing or polishing an existing figure for journal compliance.
-
-Example skill path: `skills/figurista/SKILL.md`
+Collected GitHub skill repository.
 
 ### [benthepythondev00/ncbi-gene-records-skill](https://github.com/benthepythondev00/ncbi-gene-records-skill)
 
@@ -596,9 +600,7 @@ Collected GitHub skill repository.
 
 ### [gqy20/dsh-figure-workbench](https://github.com/gqy20/dsh-figure-workbench)
 
-交互改图工作台，逐行清洗、分组聚合和追溯科研图形。
-
-Example skill path: `skills/scientific-plotting/SKILL.md`
+Collected GitHub skill repository.
 
 ### [Grady10086/Prismatica](https://github.com/Grady10086/Prismatica)
 
@@ -698,9 +700,7 @@ Collected GitHub skill repository.
 
 ### [iawnix/DrugSkills](https://github.com/iawnix/DrugSkills)
 
-Adapting CADD screening and AlphaFold/Boltz jobs to any compute environment (Local workstation, PBS Pro, Slurm, or SSH-remote HPC cluster) using declarative YAML ClusterProfiles and asynchronous job monitoring.
-
-Example skill path: `skills/cluster-dispatch/SKILL.md`
+Collected GitHub skill repository.
 
 ### [iblai/medical-healthcare-agents](https://github.com/iblai/medical-healthcare-agents)
 
@@ -832,9 +832,7 @@ Collected GitHub skill repository.
 
 ### [jvogan/stereofold](https://github.com/jvogan/stereofold)
 
-Open and control Stereofold molecular scenes in a WebXR headset browser from Claude Code. Use for a public PDB, local mmCIF, illustrated lesson, or an existing shared scene; supports Meta Quest launch, Vision Pro Safari handoff, and generic browser pairing.
-
-Example skill path: `plugin/claude-code/skills/stereofold-quest/SKILL.md`
+Collected GitHub skill repository.
 
 ### [K-Dense-AI/drug-discovery-agent-skills](https://github.com/K-Dense-AI/drug-discovery-agent-skills)
 
@@ -851,6 +849,12 @@ Collected GitHub skill repository.
 ### [k-telux/OpticalModeler](https://github.com/k-telux/OpticalModeler)
 
 Collected GitHub skill repository.
+
+### [kaider22/clinical-research-sop](https://github.com/kaider22/clinical-research-sop)
+
+Bulk RNA-seq 差异表达基因分析与出版级火山图绘制。适用于临床医生与医学生处理转录组表达矩阵（TPM/FPKM/log2 标准化矩阵或原始表达表）、筛选上调/下调差异基因（DEGs）、计算 log2FC 与 Benjamini-Hochberg FDR 校正 P 值、绘制 300 DPI 火山图。触发词：Bulk RNA、转录组差异分析、火山图、DEGs、log2FC、差异基因筛选、RNA-seq 表达矩阵。
+
+Example skill path: `skills/med-bulk-rna-diff/SKILL.md`
 
 ### [kaider22/clinical-research-toolkit](https://github.com/kaider22/clinical-research-toolkit)
 
@@ -1658,9 +1662,7 @@ Collected GitHub skill repository.
 
 ### [Xiasts/bohrium-scientific-agent-skills](https://github.com/Xiasts/bohrium-scientific-agent-skills)
 
-Layout-aware scientific PDF parsing skill with multi-column XY-cut reading-order reconstruction, running header/footer & vertical margin banner stripping, section/caption/footnote/equation/reference structuring, academic table extraction with heatmap false-grid filtering & PNG crop verification, anomaly/OCR fallback handling, and page/block provenance validation for /app/output/result.json.
-
-Example skill path: `skills/period1-literature-and-writing/01-literature-pdf-parser/SKILL.md`
+Collected GitHub skill repository.
 
 ### [xk2992865977-ui/agent-hub-starter](https://github.com/xk2992865977-ui/agent-hub-starter)
 

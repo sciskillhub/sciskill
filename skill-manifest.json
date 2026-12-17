@@ -207,6 +207,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "Barnabe-Zihan-Ding/figfet",
+    "cloneUrl": "https://github.com/Barnabe-Zihan-Ding/figfet.git",
+    "localPath": "open-source/Barnabe-Zihan-Ding/figfet",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Barnabe-Zihan-Ding/figfet",
+    "addedAt": "2026-12-17T18:53:47.681281Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "BaslerLab/SMRTk",
     "cloneUrl": "https://github.com/BaslerLab/SMRTk.git",
     "localPath": "open-source/BaslerLab/SMRTk",
@@ -2643,6 +2652,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/k-telux/OpticalModeler",
     "addedAt": "2026-07-15T15:26:54.676826Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "kaider22/clinical-research-sop",
+    "cloneUrl": "https://github.com/kaider22/clinical-research-sop.git",
+    "localPath": "open-source/kaider22/clinical-research-sop",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/kaider22/clinical-research-sop",
+    "addedAt": "2026-12-17T18:54:51.070634Z",
     "addedBy": "github-actions"
   },
   {
