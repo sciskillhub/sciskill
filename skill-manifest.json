@@ -3699,6 +3699,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "unbreakableslash/matlab-paper-figures",
+    "cloneUrl": "https://github.com/unbreakableslash/matlab-paper-figures.git",
+    "localPath": "open-source/unbreakableslash/matlab-paper-figures",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/unbreakableslash/matlab-paper-figures",
+    "addedAt": "2026-12-18T18:41:15.489840Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "unexplained-familyephedraceae871/openclaw-skill",
     "cloneUrl": "https://github.com/unexplained-familyephedraceae871/openclaw-skill.git",
     "localPath": "open-source/unexplained-familyephedraceae871/openclaw-skill",
@@ -3798,6 +3807,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "wzh517880/origin-scientific-plotting",
+    "cloneUrl": "https://github.com/wzh517880/origin-scientific-plotting.git",
+    "localPath": "open-source/wzh517880/origin-scientific-plotting",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/wzh517880/origin-scientific-plotting",
+    "addedAt": "2026-12-18T18:41:13.810698Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "xck0903/science-figure-blender",
     "cloneUrl": "https://github.com/xck0903/science-figure-blender.git",
     "localPath": "open-source/xck0903/science-figure-blender",
@@ -3813,6 +3831,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/xcl2005/academic-paper-writing-skill",
     "addedAt": "2026-09-01T17:37:13.588838Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "xingchuan0/paper-figure-match",
+    "cloneUrl": "https://github.com/xingchuan0/paper-figure-match.git",
+    "localPath": "open-source/xingchuan0/paper-figure-match",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/xingchuan0/paper-figure-match",
+    "addedAt": "2026-12-18T18:41:18.179829Z",
     "addedBy": "github-actions"
   },
   {

@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **449**
+Total repositories: **452**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -170,9 +170,7 @@ Collected GitHub skill repository.
 
 ### [Barnabe-Zihan-Ding/figfet](https://github.com/Barnabe-Zihan-Ding/figfet)
 
-Choose, draw or review IEEE-style figures for analog, mixed-signal, power, RF and digital IC papers from plain-language requests, SPICE and Spectre netlists, CSV or TSV simulation records and manuscript claims. Use for schematics, imager readout, high-speed links, node waveforms, timing diagrams, ADC decisions, error-feedback SARs, LC oscillators, Gilbert mixers, bandgap references, level shifters, Class-AB OTAs, 6T SRAM, interleaved converters, PLLs, CMOS transmission gates, LDO feedback, converter phases, performance plots and editable grouped PowerPoint figures with vector PDF export. Extract or reflow individual panels at one- or two-column width.
-
-Example skill path: `skills/figfet/SKILL.md`
+Collected GitHub skill repository.
 
 ### [BaslerLab/SMRTk](https://github.com/BaslerLab/SMRTk)
 
@@ -852,9 +850,7 @@ Collected GitHub skill repository.
 
 ### [kaider22/clinical-research-sop](https://github.com/kaider22/clinical-research-sop)
 
-Bulk RNA-seq 差异表达基因分析与出版级火山图绘制。适用于临床医生与医学生处理转录组表达矩阵（TPM/FPKM/log2 标准化矩阵或原始表达表）、筛选上调/下调差异基因（DEGs）、计算 log2FC 与 Benjamini-Hochberg FDR 校正 P 值、绘制 300 DPI 火山图。触发词：Bulk RNA、转录组差异分析、火山图、DEGs、log2FC、差异基因筛选、RNA-seq 表达矩阵。
-
-Example skill path: `skills/med-bulk-rna-diff/SKILL.md`
+Collected GitHub skill repository.
 
 ### [kaider22/clinical-research-toolkit](https://github.com/kaider22/clinical-research-toolkit)
 
@@ -1584,6 +1580,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [unbreakableslash/matlab-paper-figures](https://github.com/unbreakableslash/matlab-paper-figures)
+
+Create, redesign, audit or explain scientific figures from data, especially MATLAB multi-panel plots, grouped estimates, uncertainty bars and publication-size PDF checks. 用于论文制图、图例和分图排版、密集曲线改图、图注与数据核对，也可单独解释怎样读图。
+
+Example skill path: `skills/matlab-paper-figures/SKILL.md`
+
 ### [unexplained-familyephedraceae871/openclaw-skill](https://github.com/unexplained-familyephedraceae871/openclaw-skill)
 
 Collected GitHub skill repository.
@@ -1648,6 +1650,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [wzh517880/origin-scientific-plotting](https://github.com/wzh517880/origin-scientific-plotting)
+
+整理实验数据、根据变量和研究目的选图、调用本机 Origin 绘制可编辑科研图、复用 OPJU 模板或统一批量导出 PNG 与 PDF。适用于用户要求用 Origin 作图、整理绘图坐标、复刻参考图、拟合实验数据并作图或批量美化科研图时。通用于不同学科和项目。
+
+Example skill path: `SKILL.md`
+
 ### [X-laboratory-678/xingraphx](https://github.com/X-laboratory-678/xingraphx)
 
 Collected GitHub skill repository.
@@ -1663,6 +1671,12 @@ Collected GitHub skill repository.
 ### [Xiasts/bohrium-scientific-agent-skills](https://github.com/Xiasts/bohrium-scientific-agent-skills)
 
 Collected GitHub skill repository.
+
+### [xingchuan0/paper-figure-match](https://github.com/xingchuan0/paper-figure-match)
+
+Draw or refine original research figures from a supplied paper, figure or style reference. Compare the source and drafts side by side at equal width, inspect differences and revise the artwork. 用于参考论文风格绘制、并排对照和迭代科研配图、框架图、流程图和多分图。
+
+Example skill path: `skills/paper-figure-match/SKILL.md`
 
 ### [xk2992865977-ui/agent-hub-starter](https://github.com/xk2992865977-ui/agent-hub-starter)
 
