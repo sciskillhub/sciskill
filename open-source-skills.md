@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **452**
+Total repositories: **457**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -23,6 +23,12 @@ Collected GitHub skill repository.
 ### [24111999/claude-skills](https://github.com/24111999/claude-skills)
 
 Collected GitHub skill repository.
+
+### [6jm233333/PaperArc](https://github.com/6jm233333/PaperArc)
+
+Develop a precise research question, evaluate novelty, connect contributions with evidence, and review a manuscript's scientific argument.
+
+Example skill path: `skills/paperarc-argument/SKILL.md`
 
 ### [871922384/jikeyan-agent-skills](https://github.com/871922384/jikeyan-agent-skills)
 
@@ -296,6 +302,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [CharlesGUIFDU/med-presenter-skill](https://github.com/CharlesGUIFDU/med-presenter-skill)
+
+创建、优化或重构临床与生物医学科研汇报 PPT（支持完整科研答辩、文献精读 Journal Club、课题组周报与国际会议发言）。内置双套 16:9 9 版式母版——默认极简宽画布版（refined）与经典左侧身份时间轴版（classic）自由切换；默认采用「英文结论式主标题 + 文献原图优先复用 + 紫色框重点圈注 + 图下深蓝居中出处 + 右侧中文要点暗红高亮 + 口语化中文逐字讲稿」双语科研风格，支持国际会议全英文模式与一键批量定制汇报人母版。
+
+Example skill path: `med-presenter-skill/SKILL.md`
+
 ### [Chen-kaige/science_skill](https://github.com/Chen-kaige/science_skill)
 
 Collected GitHub skill repository.
@@ -423,6 +435,12 @@ Collected GitHub skill repository.
 ### [dekan-aleksandr/biodiscovery-skills](https://github.com/dekan-aleksandr/biodiscovery-skills)
 
 Collected GitHub skill repository.
+
+### [dekunsun/academic-poster-antigravity](https://github.com/dekunsun/academic-poster-antigravity)
+
+Build a print-ready academic or conference poster from research material — a paper PDF, a LaTeX or Overleaf folder, a preprint, an abstract, or a research workspace (README, results files, figures) with no finished paper — as an editable HTML poster and an exact-size PDF, with source-traceable numerical findings and explicit reporting of unresolved evidence. Use when someone asks for a research or conference poster, wants a paper or project turned into a poster, wants a poster's layout or numbers checked, or wants a poster exported for print, even if they only say "海报" or "poster for my talk". Do not use for slides or slide decks, a single figure or chart, an event flyer or social-media graphic, a plain summary of a paper, or to fill in results that do not exist.
+
+Example skill path: `plugins/academic-poster/skills/academic-poster/SKILL.md`
 
 ### [dengrish/paper-architect](https://github.com/dengrish/paper-architect)
 
@@ -784,6 +802,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [JLSteenwyk/iris](https://github.com/JLSteenwyk/iris)
+
+Recommend a scientific visualization skill or a short sequence when someone asks which skill or workflow to use for a scientific figure, visual explanation, or figure audit. For a direct creation or revision request do the work in the appropriate skill.
+
+Example skill path: `skills/ask-viz/SKILL.md`
+
 ### [jmche/skills-hub](https://github.com/jmche/skills-hub)
 
 Collected GitHub skill repository.
@@ -991,6 +1015,12 @@ Collected GitHub skill repository.
 ### [mateooo24/timework-skill](https://github.com/mateooo24/timework-skill)
 
 Collected GitHub skill repository.
+
+### [mdmanurung/lucid-lab](https://github.com/mdmanurung/lucid-lab)
+
+Run computational analysis using the repository's registered datasets, conventions, and validation requirements. Use for clustering, PCA/UMAP, differential expression, survival or time-series models, statistical tests, sensitivity analysis, continuing prior analyses, or debugging unexpected analytical results. Do not use for merely previewing data, ingesting files, writing reports, brainstorming, repository setup, or unrelated code fixes.
+
+Example skill path: `mycelium/skills/analyze/SKILL.md`
 
 ### [mdmanurung/mycelium-extra](https://github.com/mdmanurung/mycelium-extra)
 
@@ -1582,9 +1612,7 @@ Collected GitHub skill repository.
 
 ### [unbreakableslash/matlab-paper-figures](https://github.com/unbreakableslash/matlab-paper-figures)
 
-Create, redesign, audit or explain scientific figures from data, especially MATLAB multi-panel plots, grouped estimates, uncertainty bars and publication-size PDF checks. 用于论文制图、图例和分图排版、密集曲线改图、图注与数据核对，也可单独解释怎样读图。
-
-Example skill path: `skills/matlab-paper-figures/SKILL.md`
+Collected GitHub skill repository.
 
 ### [unexplained-familyephedraceae871/openclaw-skill](https://github.com/unexplained-familyephedraceae871/openclaw-skill)
 
@@ -1652,9 +1680,7 @@ Collected GitHub skill repository.
 
 ### [wzh517880/origin-scientific-plotting](https://github.com/wzh517880/origin-scientific-plotting)
 
-整理实验数据、根据变量和研究目的选图、调用本机 Origin 绘制可编辑科研图、复用 OPJU 模板或统一批量导出 PNG 与 PDF。适用于用户要求用 Origin 作图、整理绘图坐标、复刻参考图、拟合实验数据并作图或批量美化科研图时。通用于不同学科和项目。
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [X-laboratory-678/xingraphx](https://github.com/X-laboratory-678/xingraphx)
 
@@ -1674,9 +1700,7 @@ Collected GitHub skill repository.
 
 ### [xingchuan0/paper-figure-match](https://github.com/xingchuan0/paper-figure-match)
 
-Draw or refine original research figures from a supplied paper, figure or style reference. Compare the source and drafts side by side at equal width, inspect differences and revise the artwork. 用于参考论文风格绘制、并排对照和迭代科研配图、框架图、流程图和多分图。
-
-Example skill path: `skills/paper-figure-match/SKILL.md`
+Collected GitHub skill repository.
 
 ### [xk2992865977-ui/agent-hub-starter](https://github.com/xk2992865977-ui/agent-hub-starter)
 

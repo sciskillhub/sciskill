@@ -45,6 +45,15 @@
     "addedBy": "migration-script"
   },
   {
+    "fullName": "6jm233333/PaperArc",
+    "cloneUrl": "https://github.com/6jm233333/PaperArc.git",
+    "localPath": "open-source/6jm233333/PaperArc",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/6jm233333/PaperArc",
+    "addedAt": "2026-12-19T18:07:16.190498Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "871922384/jikeyan-agent-skills",
     "cloneUrl": "https://github.com/871922384/jikeyan-agent-skills.git",
     "localPath": "open-source/871922384/jikeyan-agent-skills",
@@ -358,6 +367,15 @@
     "upstreamUrl": "https://github.com/Chandrikakt/earl",
     "addedAt": "2026-04-11T17:13:45.963515Z",
     "addedBy": "migration-script"
+  },
+  {
+    "fullName": "CharlesGUIFDU/med-presenter-skill",
+    "cloneUrl": "https://github.com/CharlesGUIFDU/med-presenter-skill.git",
+    "localPath": "open-source/CharlesGUIFDU/med-presenter-skill",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/CharlesGUIFDU/med-presenter-skill",
+    "addedAt": "2026-12-19T18:07:58.544710Z",
+    "addedBy": "github-actions"
   },
   {
     "fullName": "Chen-Po/research-slides-skill",
@@ -699,6 +717,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/ItsShreyamHere/warrant",
     "addedAt": "2026-11-14T18:58:18.027763Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "JLSteenwyk/iris",
+    "cloneUrl": "https://github.com/JLSteenwyk/iris.git",
+    "localPath": "open-source/JLSteenwyk/iris",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/JLSteenwyk/iris",
+    "addedAt": "2026-12-19T18:07:12.121143Z",
     "addedBy": "github-actions"
   },
   {
@@ -2034,6 +2061,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "dekunsun/academic-poster-antigravity",
+    "cloneUrl": "https://github.com/dekunsun/academic-poster-antigravity.git",
+    "localPath": "open-source/dekunsun/academic-poster-antigravity",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/dekunsun/academic-poster-antigravity",
+    "addedAt": "2026-12-19T18:05:07.166673Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "dengrish/paper-architect",
     "cloneUrl": "https://github.com/dengrish/paper-architect.git",
     "localPath": "open-source/dengrish/paper-architect",
@@ -2806,6 +2842,15 @@
     "upstreamUrl": "https://github.com/mateooo24/timework-skill",
     "addedAt": "2026-04-11T17:13:45.420769Z",
     "addedBy": "migration-script"
+  },
+  {
+    "fullName": "mdmanurung/lucid-lab",
+    "cloneUrl": "https://github.com/mdmanurung/lucid-lab.git",
+    "localPath": "open-source/mdmanurung/lucid-lab",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/mdmanurung/lucid-lab",
+    "addedAt": "2026-12-19T18:05:33.678903Z",
+    "addedBy": "github-actions"
   },
   {
     "fullName": "mdmanurung/mycelium-extra",
