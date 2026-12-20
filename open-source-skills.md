@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **457**
+Total repositories: **459**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -26,9 +26,7 @@ Collected GitHub skill repository.
 
 ### [6jm233333/PaperArc](https://github.com/6jm233333/PaperArc)
 
-Develop a precise research question, evaluate novelty, connect contributions with evidence, and review a manuscript's scientific argument.
-
-Example skill path: `skills/paperarc-argument/SKILL.md`
+Collected GitHub skill repository.
 
 ### [871922384/jikeyan-agent-skills](https://github.com/871922384/jikeyan-agent-skills)
 
@@ -304,9 +302,7 @@ Collected GitHub skill repository.
 
 ### [CharlesGUIFDU/med-presenter-skill](https://github.com/CharlesGUIFDU/med-presenter-skill)
 
-创建、优化或重构临床与生物医学科研汇报 PPT（支持完整科研答辩、文献精读 Journal Club、课题组周报与国际会议发言）。内置双套 16:9 9 版式母版——默认极简宽画布版（refined）与经典左侧身份时间轴版（classic）自由切换；默认采用「英文结论式主标题 + 文献原图优先复用 + 紫色框重点圈注 + 图下深蓝居中出处 + 右侧中文要点暗红高亮 + 口语化中文逐字讲稿」双语科研风格，支持国际会议全英文模式与一键批量定制汇报人母版。
-
-Example skill path: `med-presenter-skill/SKILL.md`
+Collected GitHub skill repository.
 
 ### [Chen-kaige/science_skill](https://github.com/Chen-kaige/science_skill)
 
@@ -438,9 +434,7 @@ Collected GitHub skill repository.
 
 ### [dekunsun/academic-poster-antigravity](https://github.com/dekunsun/academic-poster-antigravity)
 
-Build a print-ready academic or conference poster from research material — a paper PDF, a LaTeX or Overleaf folder, a preprint, an abstract, or a research workspace (README, results files, figures) with no finished paper — as an editable HTML poster and an exact-size PDF, with source-traceable numerical findings and explicit reporting of unresolved evidence. Use when someone asks for a research or conference poster, wants a paper or project turned into a poster, wants a poster's layout or numbers checked, or wants a poster exported for print, even if they only say "海报" or "poster for my talk". Do not use for slides or slide decks, a single figure or chart, an event flyer or social-media graphic, a plain summary of a paper, or to fill in results that do not exist.
-
-Example skill path: `plugins/academic-poster/skills/academic-poster/SKILL.md`
+Collected GitHub skill repository.
 
 ### [dengrish/paper-architect](https://github.com/dengrish/paper-architect)
 
@@ -585,6 +579,12 @@ Collected GitHub skill repository.
 ### [FOURTEEN1416/academic-agent-toolkit](https://github.com/FOURTEEN1416/academic-agent-toolkit)
 
 Collected GitHub skill repository.
+
+### [FqWan24/lab-paper-figure](https://github.com/FqWan24/lab-paper-figure)
+
+从技术报告、论文草稿或方法描述设计机器学习论文的 Intro 动机图、Figure 1、方法框架图和局部机制图，交付可编辑 PowerPoint。适用于按作者样图校准配色和字重、重新匹配并目视复核 20 篇框架图、仅凭文字盲画、改进核心技术的视觉表达、比较原图与重绘版、拆取 PPT 对象或检查缩印效果。
+
+Example skill path: `lab-paper-figure/SKILL.md`
 
 ### [FreedomIntelligence/OpenClaw-Medical-Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills)
 
@@ -804,9 +804,7 @@ Collected GitHub skill repository.
 
 ### [JLSteenwyk/iris](https://github.com/JLSteenwyk/iris)
 
-Recommend a scientific visualization skill or a short sequence when someone asks which skill or workflow to use for a scientific figure, visual explanation, or figure audit. For a direct creation or revision request do the work in the appropriate skill.
-
-Example skill path: `skills/ask-viz/SKILL.md`
+Collected GitHub skill repository.
 
 ### [jmche/skills-hub](https://github.com/jmche/skills-hub)
 
@@ -948,6 +946,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [LBD-Literature-Based-Discovery/conjecture-lab](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab)
+
+Install, query, and run LBD Research's Conjecture Lab via CLI or zero-dependency stdio MCP server to audit Anthropic's 270 Claude Conjectures, run VIA-align reverse-backbone structural red-team controls, scan DNA sequences with Voss FFT and LZMA compression novelty, inspect cross-section resonance blind spots, or claim, execute, verify, and submit a SHA-256 micro-task receipt PR for permanent CRediT / ORCID authorship.
+
+Example skill path: `skills/conjecture-lab/SKILL.md`
+
 ### [LeanoA/cellgemma-gate](https://github.com/LeanoA/cellgemma-gate)
 
 Collected GitHub skill repository.
@@ -1018,9 +1022,7 @@ Collected GitHub skill repository.
 
 ### [mdmanurung/lucid-lab](https://github.com/mdmanurung/lucid-lab)
 
-Run computational analysis using the repository's registered datasets, conventions, and validation requirements. Use for clustering, PCA/UMAP, differential expression, survival or time-series models, statistical tests, sensitivity analysis, continuing prior analyses, or debugging unexpected analytical results. Do not use for merely previewing data, ingesting files, writing reports, brainstorming, repository setup, or unrelated code fixes.
-
-Example skill path: `mycelium/skills/analyze/SKILL.md`
+Collected GitHub skill repository.
 
 ### [mdmanurung/mycelium-extra](https://github.com/mdmanurung/mycelium-extra)
 

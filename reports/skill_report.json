@@ -26,10 +26,27 @@
   "query_failure_count": 0,
   "repo_error_count": 0,
   "error_report": "reports/skill_errors.json",
-  "repo_count": 533,
+  "repo_count": 535,
   "results": [
     {
       "repo": "tomtomme/Science-AI-Charts",
+      "matched_domain_topics": [
+        "science"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "science",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
+    },
+    {
+      "repo": "cesifoti/jaigp",
       "matched_domain_topics": [
         "science"
       ],
@@ -700,23 +717,6 @@
       "status": "no_valid_skill"
     },
     {
-      "repo": "cesifoti/jaigp",
-      "matched_domain_topics": [
-        "science"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "science",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "no_valid_skill"
-    },
-    {
       "repo": "K-Dense-AI/scientific-agents",
       "matched_domain_topics": [
         "science"
@@ -1040,6 +1040,44 @@
       "status": "no_valid_skill"
     },
     {
+      "repo": "jonfunk21/co-scientist",
+      "matched_domain_topics": [
+        "science"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "science",
+          "qualifier_topic": "agent-skills"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/jonfunk21/co-scientist",
+      "matches": []
+    },
+    {
+      "repo": "aipoch/open-science",
+      "matched_domain_topics": [
+        "science"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "science",
+          "qualifier_topic": "agent-skills"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/aipoch/open-science",
+      "matches": []
+    },
+    {
       "repo": "nihaoWX/svg_grid",
       "matched_domain_topics": [
         "science"
@@ -1078,25 +1116,6 @@
       "matches": []
     },
     {
-      "repo": "aipoch/open-science",
-      "matched_domain_topics": [
-        "science"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "science",
-          "qualifier_topic": "agent-skills"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/aipoch/open-science",
-      "matches": []
-    },
-    {
       "repo": "dekunsun/academic-poster-antigravity",
       "matched_domain_topics": [
         "science"
@@ -1111,15 +1130,9 @@
         }
       ],
       "matched_topics": [],
-      "status": "added",
-      "clone_url": "https://github.com/dekunsun/academic-poster-antigravity.git",
-      "chosen_skill_path": "plugins/academic-poster/skills/academic-poster/SKILL.md",
-      "front_matter": {
-        "name": "academic-poster",
-        "description": "Build a print-ready academic or conference poster from research material — a paper PDF, a LaTeX or Overleaf folder, a preprint, an abstract, or a research workspace (README, results files, figures) with no finished paper — as an editable HTML poster and an exact-size PDF, with source-traceable numerical findings and explicit reporting of unresolved evidence. Use when someone asks for a research or conference poster, wants a paper or project turned into a poster, wants a poster's layout or numbers checked, or wants a poster exported for print, even if they only say \"海报\" or \"poster for my talk\". Do not use for slides or slide decks, a single figure or chart, an event flyer or social-media graphic, a plain summary of a paper, or to fill in results that do not exist."
-      },
-      "html_url": "https://github.com/dekunsun/academic-poster-antigravity",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/dekunsun/academic-poster-antigravity"
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/dekunsun/academic-poster-antigravity",
+      "matches": []
     },
     {
       "repo": "cascamou/redpen-exam-tutor",
@@ -1176,25 +1189,6 @@
       "matched_topics": [],
       "status": "already_added",
       "target_path": "/home/runner/work/sciskill/sciskill/open-source/HiteSit/real-scientist-skills",
-      "matches": []
-    },
-    {
-      "repo": "jonfunk21/co-scientist",
-      "matched_domain_topics": [
-        "science"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "science",
-          "qualifier_topic": "agent-skills"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/jonfunk21/co-scientist",
       "matches": []
     },
     {
@@ -1315,6 +1309,258 @@
       "matches": []
     },
     {
+      "repo": "runpapers/runpapers",
+      "matched_domain_topics": [
+        "bioinformatics",
+        "single-cell"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills",
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        },
+        {
+          "domain_topic": "single-cell",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "single-cell",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/runpapers/runpapers",
+      "matches": []
+    },
+    {
+      "repo": "KalarisLabs/research-agent-skills",
+      "matched_domain_topics": [
+        "bioinformatics"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills",
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/KalarisLabs/research-agent-skills",
+      "matches": []
+    },
+    {
+      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
+      "matched_domain_topics": [
+        "bioinformatics"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "added",
+      "clone_url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab.git",
+      "chosen_skill_path": "skills/conjecture-lab/SKILL.md",
+      "front_matter": {
+        "name": "conjecture-lab",
+        "description": "Install, query, and run LBD Research's Conjecture Lab via CLI or zero-dependency stdio MCP server to audit Anthropic's 270 Claude Conjectures, run VIA-align reverse-backbone structural red-team controls, scan DNA sequences with Voss FFT and LZMA compression novelty, inspect cross-section resonance blind spots, or claim, execute, verify, and submit a SHA-256 micro-task receipt PR for permanent CRediT / ORCID authorship."
+      },
+      "html_url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/LBD-Literature-Based-Discovery/conjecture-lab"
+    },
+    {
+      "repo": "robert-mcdermott/solvio",
+      "matched_domain_topics": [
+        "bioinformatics"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
+    },
+    {
+      "repo": "MichaLie/life-science-benchmarks",
+      "matched_domain_topics": [
+        "bioinformatics",
+        "single-cell"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        },
+        {
+          "domain_topic": "single-cell",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
+    },
+    {
+      "repo": "jmche/skills-hub",
+      "matched_domain_topics": [
+        "bioinformatics"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills",
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/jmche/skills-hub",
+      "matches": []
+    },
+    {
+      "repo": "GeneralSubhra/GenomixAI",
+      "matched_domain_topics": [
+        "bioinformatics",
+        "computational-biology",
+        "genomics"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        },
+        {
+          "domain_topic": "computational-biology",
+          "qualifier_topic": "ai-agents"
+        },
+        {
+          "domain_topic": "genomics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
+    },
+    {
+      "repo": "fmschulz/omics-skills",
+      "matched_domain_topics": [
+        "bioinformatics",
+        "computational-biology",
+        "genomics"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills",
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        },
+        {
+          "domain_topic": "computational-biology",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "computational-biology",
+          "qualifier_topic": "ai-agents"
+        },
+        {
+          "domain_topic": "genomics",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "genomics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/fmschulz/omics-skills",
+      "matches": []
+    },
+    {
+      "repo": "cyanheads/interpro-mcp-server",
+      "matched_domain_topics": [
+        "bioinformatics"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/cyanheads/interpro-mcp-server",
+      "matches": []
+    },
+    {
+      "repo": "mdmanurung/lucid-lab",
+      "matched_domain_topics": [
+        "bioinformatics"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "bioinformatics",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/mdmanurung/lucid-lab",
+      "matches": []
+    },
+    {
       "repo": "BioTender-max/awesome-bio-agent-skills",
       "matched_domain_topics": [
         "bioinformatics",
@@ -1381,30 +1627,6 @@
       "matched_topics": [],
       "status": "already_added",
       "target_path": "/home/runner/work/sciskill/sciskill/open-source/BioTender-max/awesome-bio-agent-skills",
-      "matches": []
-    },
-    {
-      "repo": "KalarisLabs/research-agent-skills",
-      "matched_domain_topics": [
-        "bioinformatics"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills",
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/KalarisLabs/research-agent-skills",
       "matches": []
     },
     {
@@ -1492,80 +1714,6 @@
       "matched_topics": [],
       "status": "already_added",
       "target_path": "/home/runner/work/sciskill/sciskill/open-source/waldronlab/agent-protocol-standard",
-      "matches": []
-    },
-    {
-      "repo": "robert-mcdermott/solvio",
-      "matched_domain_topics": [
-        "bioinformatics"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "no_valid_skill"
-    },
-    {
-      "repo": "jmche/skills-hub",
-      "matched_domain_topics": [
-        "bioinformatics"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills",
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/jmche/skills-hub",
-      "matches": []
-    },
-    {
-      "repo": "runpapers/runpapers",
-      "matched_domain_topics": [
-        "bioinformatics",
-        "single-cell"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills",
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        },
-        {
-          "domain_topic": "single-cell",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "single-cell",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/runpapers/runpapers",
       "matches": []
     },
     {
@@ -2265,31 +2413,6 @@
       "matches": []
     },
     {
-      "repo": "mdmanurung/lucid-lab",
-      "matched_domain_topics": [
-        "bioinformatics"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "added",
-      "clone_url": "https://github.com/mdmanurung/lucid-lab.git",
-      "chosen_skill_path": "mycelium/skills/analyze/SKILL.md",
-      "front_matter": {
-        "name": "analyze",
-        "description": "Run computational analysis using the repository's registered datasets, conventions, and validation requirements. Use for clustering, PCA/UMAP, differential expression, survival or time-series models, statistical tests, sensitivity analysis, continuing prior analyses, or debugging unexpected analytical results. Do not use for merely previewing data, ingesting files, writing reports, brainstorming, repository setup, or unrelated code fixes."
-      },
-      "html_url": "https://github.com/mdmanurung/lucid-lab",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/mdmanurung/lucid-lab"
-    },
-    {
       "repo": "NIAGADS/open-access-service",
       "matched_domain_topics": [
         "bioinformatics",
@@ -2505,55 +2628,6 @@
       "status": "no_valid_skill"
     },
     {
-      "repo": "GeneralSubhra/variant-analysis-evo2",
-      "matched_domain_topics": [
-        "bioinformatics",
-        "computational-biology",
-        "genomics"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        },
-        {
-          "domain_topic": "computational-biology",
-          "qualifier_topic": "ai-agents"
-        },
-        {
-          "domain_topic": "genomics",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "no_valid_skill"
-    },
-    {
-      "repo": "MichaLie/life-science-benchmarks",
-      "matched_domain_topics": [
-        "bioinformatics",
-        "single-cell"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        },
-        {
-          "domain_topic": "single-cell",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "no_valid_skill"
-    },
-    {
       "repo": "doujiaozh/OncoCure",
       "matched_domain_topics": [
         "bioinformatics",
@@ -2711,25 +2785,6 @@
       "status": "no_valid_skill"
     },
     {
-      "repo": "cyanheads/interpro-mcp-server",
-      "matched_domain_topics": [
-        "bioinformatics"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/cyanheads/interpro-mcp-server",
-      "matches": []
-    },
-    {
       "repo": "liubarryteb12/geo-mining-suite",
       "matched_domain_topics": [
         "bioinformatics",
@@ -2883,48 +2938,6 @@
       ],
       "matched_topics": [],
       "status": "no_valid_skill"
-    },
-    {
-      "repo": "fmschulz/omics-skills",
-      "matched_domain_topics": [
-        "bioinformatics",
-        "computational-biology",
-        "genomics"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills",
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
-        },
-        {
-          "domain_topic": "computational-biology",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "computational-biology",
-          "qualifier_topic": "ai-agents"
-        },
-        {
-          "domain_topic": "genomics",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "genomics",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/fmschulz/omics-skills",
-      "matches": []
     },
     {
       "repo": "IskakovDamir/nci60-mcp",
@@ -3677,22 +3690,32 @@
       "matches": []
     },
     {
-      "repo": "RobinaMirbahar/antigravity-science-plugin-cookbook",
+      "repo": "dolmeda-DBM/bioskills",
       "matched_domain_topics": [
-        "bioinformatics"
+        "bioinformatics",
+        "computational-biology",
+        "single-cell"
       ],
       "matched_qualifier_topics": [
-        "ai-agents"
+        "agent-skills"
       ],
       "matched_topic_pairs": [
         {
           "domain_topic": "bioinformatics",
-          "qualifier_topic": "ai-agents"
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "computational-biology",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "single-cell",
+          "qualifier_topic": "agent-skills"
         }
       ],
       "matched_topics": [],
       "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/RobinaMirbahar/antigravity-science-plugin-cookbook",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/dolmeda-DBM/bioskills",
       "matches": []
     },
     {
@@ -3727,35 +3750,6 @@
       "matched_topics": [],
       "status": "already_added",
       "target_path": "/home/runner/work/sciskill/sciskill/open-source/ghchinoy/cellgemma",
-      "matches": []
-    },
-    {
-      "repo": "dolmeda-DBM/bioskills",
-      "matched_domain_topics": [
-        "bioinformatics",
-        "computational-biology",
-        "single-cell"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "bioinformatics",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "computational-biology",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "single-cell",
-          "qualifier_topic": "agent-skills"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/dolmeda-DBM/bioskills",
       "matches": []
     },
     {
@@ -6322,6 +6316,23 @@
       "status": "no_valid_skill"
     },
     {
+      "repo": "relaxInStyle/incomplete-human",
+      "matched_domain_topics": [
+        "computational-biology"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "computational-biology",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
+    },
+    {
       "repo": "rpinho/ai-biology",
       "matched_domain_topics": [
         "computational-biology",
@@ -6968,6 +6979,49 @@
       "matches": []
     },
     {
+      "repo": "yizheng-hub/scientific-manuscript-writing-skill",
+      "matched_domain_topics": [
+        "scientific-visualization"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills",
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "scientific-visualization",
+          "qualifier_topic": "agent-skills"
+        },
+        {
+          "domain_topic": "scientific-visualization",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/yizheng-hub/scientific-manuscript-writing-skill",
+      "matches": []
+    },
+    {
+      "repo": "daydayup-xq/cns-skills",
+      "matched_domain_topics": [
+        "scientific-visualization"
+      ],
+      "matched_qualifier_topics": [
+        "ai-agents"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "scientific-visualization",
+          "qualifier_topic": "ai-agents"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/daydayup-xq/cns-skills",
+      "matches": []
+    },
+    {
       "repo": "drthyang/nebula3d",
       "matched_domain_topics": [
         "scientific-visualization"
@@ -7123,25 +7177,6 @@
       "matched_topics": [],
       "status": "already_added",
       "target_path": "/home/runner/work/sciskill/sciskill/open-source/xuzhougeng/ScientificFigureLibrary",
-      "matches": []
-    },
-    {
-      "repo": "daydayup-xq/cns-skills",
-      "matched_domain_topics": [
-        "scientific-visualization"
-      ],
-      "matched_qualifier_topics": [
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "scientific-visualization",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/daydayup-xq/cns-skills",
       "matches": []
     },
     {
@@ -7349,30 +7384,6 @@
       ],
       "matched_topics": [],
       "status": "no_valid_skill"
-    },
-    {
-      "repo": "yizheng-hub/scientific-manuscript-writing-skill",
-      "matched_domain_topics": [
-        "scientific-visualization"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills",
-        "ai-agents"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "scientific-visualization",
-          "qualifier_topic": "agent-skills"
-        },
-        {
-          "domain_topic": "scientific-visualization",
-          "qualifier_topic": "ai-agents"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/yizheng-hub/scientific-manuscript-writing-skill",
-      "matches": []
     },
     {
       "repo": "sskaye/forgegraph",
@@ -7608,6 +7619,103 @@
       "status": "no_valid_skill"
     },
     {
+      "repo": "JLSteenwyk/iris",
+      "matched_domain_topics": [
+        "scientific-visualization"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "scientific-visualization",
+          "qualifier_topic": "agent-skills"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/JLSteenwyk/iris",
+      "matches": []
+    },
+    {
+      "repo": "FqWan24/lab-paper-figure",
+      "matched_domain_topics": [
+        "scientific-visualization"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "scientific-visualization",
+          "qualifier_topic": "agent-skills"
+        }
+      ],
+      "matched_topics": [],
+      "status": "added",
+      "clone_url": "https://github.com/FqWan24/lab-paper-figure.git",
+      "chosen_skill_path": "lab-paper-figure/SKILL.md",
+      "front_matter": {
+        "name": "lab-paper-figure",
+        "description": "从技术报告、论文草稿或方法描述设计机器学习论文的 Intro 动机图、Figure 1、方法框架图和局部机制图，交付可编辑 PowerPoint。适用于按作者样图校准配色和字重、重新匹配并目视复核 20 篇框架图、仅凭文字盲画、改进核心技术的视觉表达、比较原图与重绘版、拆取 PPT 对象或检查缩印效果。"
+      },
+      "html_url": "https://github.com/FqWan24/lab-paper-figure",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/FqWan24/lab-paper-figure"
+    },
+    {
+      "repo": "langxin11/maniplot",
+      "matched_domain_topics": [
+        "scientific-visualization"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "scientific-visualization",
+          "qualifier_topic": "agent-skills"
+        }
+      ],
+      "matched_topics": [],
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/langxin11/maniplot",
+      "matches": []
+    },
+    {
+      "repo": "lyz9273/sci-web-figure",
+      "matched_domain_topics": [
+        "scientific-visualization"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "scientific-visualization",
+          "qualifier_topic": "agent-skills"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
+    },
+    {
+      "repo": "pork-pay/awesome-ai-figure-skills",
+      "matched_domain_topics": [
+        "scientific-visualization"
+      ],
+      "matched_qualifier_topics": [
+        "agent-skills"
+      ],
+      "matched_topic_pairs": [
+        {
+          "domain_topic": "scientific-visualization",
+          "qualifier_topic": "agent-skills"
+        }
+      ],
+      "matched_topics": [],
+      "status": "no_valid_skill"
+    },
+    {
       "repo": "Sulv-yi/bohr-product-weekly-skills",
       "matched_domain_topics": [
         "scientific-visualization"
@@ -7627,31 +7735,6 @@
       "matches": []
     },
     {
-      "repo": "JLSteenwyk/iris",
-      "matched_domain_topics": [
-        "scientific-visualization"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "scientific-visualization",
-          "qualifier_topic": "agent-skills"
-        }
-      ],
-      "matched_topics": [],
-      "status": "added",
-      "clone_url": "https://github.com/JLSteenwyk/iris.git",
-      "chosen_skill_path": "skills/ask-viz/SKILL.md",
-      "front_matter": {
-        "name": "ask-viz",
-        "description": "Recommend a scientific visualization skill or a short sequence when someone asks which skill or workflow to use for a scientific figure, visual explanation, or figure audit. For a direct creation or revision request do the work in the appropriate skill."
-      },
-      "html_url": "https://github.com/JLSteenwyk/iris",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/JLSteenwyk/iris"
-    },
-    {
       "repo": "6jm233333/PaperArc",
       "matched_domain_topics": [
         "scientific-visualization"
@@ -7666,15 +7749,9 @@
         }
       ],
       "matched_topics": [],
-      "status": "added",
-      "clone_url": "https://github.com/6jm233333/PaperArc.git",
-      "chosen_skill_path": "skills/paperarc-argument/SKILL.md",
-      "front_matter": {
-        "name": "paperarc-argument",
-        "description": "Develop a precise research question, evaluate novelty, connect contributions with evidence, and review a manuscript's scientific argument."
-      },
-      "html_url": "https://github.com/6jm233333/PaperArc",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/6jm233333/PaperArc"
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/6jm233333/PaperArc",
+      "matches": []
     },
     {
       "repo": "LY2260879/scientific-illustrator-agent",
@@ -7713,23 +7790,6 @@
       "status": "already_added",
       "target_path": "/home/runner/work/sciskill/sciskill/open-source/yrjmdqmmx/Tuyan",
       "matches": []
-    },
-    {
-      "repo": "pork-pay/awesome-ai-figure-skills",
-      "matched_domain_topics": [
-        "scientific-visualization"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "scientific-visualization",
-          "qualifier_topic": "agent-skills"
-        }
-      ],
-      "matched_topics": [],
-      "status": "no_valid_skill"
     },
     {
       "repo": "wzh517880/origin-scientific-plotting",
@@ -8015,25 +8075,6 @@
       "matches": []
     },
     {
-      "repo": "langxin11/maniplot",
-      "matched_domain_topics": [
-        "scientific-visualization"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "scientific-visualization",
-          "qualifier_topic": "agent-skills"
-        }
-      ],
-      "matched_topics": [],
-      "status": "already_added",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/langxin11/maniplot",
-      "matches": []
-    },
-    {
       "repo": "KumarNavish/MechanismFigures",
       "matched_domain_topics": [
         "scientific-visualization"
@@ -8184,23 +8225,6 @@
       "status": "already_added",
       "target_path": "/home/runner/work/sciskill/sciskill/open-source/whiteMo0623/MethodDraw",
       "matches": []
-    },
-    {
-      "repo": "lyz9273/sci-web-figure",
-      "matched_domain_topics": [
-        "scientific-visualization"
-      ],
-      "matched_qualifier_topics": [
-        "agent-skills"
-      ],
-      "matched_topic_pairs": [
-        {
-          "domain_topic": "scientific-visualization",
-          "qualifier_topic": "agent-skills"
-        }
-      ],
-      "matched_topics": [],
-      "status": "no_valid_skill"
     },
     {
       "repo": "Adobiz/scifig-master",
@@ -10099,15 +10123,9 @@
         }
       ],
       "matched_topics": [],
-      "status": "added",
-      "clone_url": "https://github.com/CharlesGUIFDU/med-presenter-skill.git",
-      "chosen_skill_path": "med-presenter-skill/SKILL.md",
-      "front_matter": {
-        "name": "med-presenter-skill",
-        "description": "创建、优化或重构临床与生物医学科研汇报 PPT（支持完整科研答辩、文献精读 Journal Club、课题组周报与国际会议发言）。内置双套 16:9 9 版式母版——默认极简宽画布版（refined）与经典左侧身份时间轴版（classic）自由切换；默认采用「英文结论式主标题 + 文献原图优先复用 + 紫色框重点圈注 + 图下深蓝居中出处 + 右侧中文要点暗红高亮 + 口语化中文逐字讲稿」双语科研风格，支持国际会议全英文模式与一键批量定制汇报人母版。"
-      },
-      "html_url": "https://github.com/CharlesGUIFDU/med-presenter-skill",
-      "target_path": "/home/runner/work/sciskill/sciskill/open-source/CharlesGUIFDU/med-presenter-skill"
+      "status": "already_added",
+      "target_path": "/home/runner/work/sciskill/sciskill/open-source/CharlesGUIFDU/med-presenter-skill",
+      "matches": []
     },
     {
       "repo": "kaider22/clinical-research-sop",

@@ -576,6 +576,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "FqWan24/lab-paper-figure",
+    "cloneUrl": "https://github.com/FqWan24/lab-paper-figure.git",
+    "localPath": "open-source/FqWan24/lab-paper-figure",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/FqWan24/lab-paper-figure",
+    "addedAt": "2026-12-20T18:11:13.767066Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "FreedomIntelligence/OpenClaw-Medical-Skills",
     "cloneUrl": "https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills.git",
     "localPath": "open-source/FreedomIntelligence/OpenClaw-Medical-Skills",
@@ -888,6 +897,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/KumarNavish/MechanismFigures",
     "addedAt": "2026-10-07T19:45:32.164715Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "LBD-Literature-Based-Discovery/conjecture-lab",
+    "cloneUrl": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab.git",
+    "localPath": "open-source/LBD-Literature-Based-Discovery/conjecture-lab",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab",
+    "addedAt": "2026-12-20T18:09:25.906681Z",
     "addedBy": "github-actions"
   },
   {
