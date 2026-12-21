@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **459**
+Total repositories: **462**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -582,9 +582,7 @@ Collected GitHub skill repository.
 
 ### [FqWan24/lab-paper-figure](https://github.com/FqWan24/lab-paper-figure)
 
-从技术报告、论文草稿或方法描述设计机器学习论文的 Intro 动机图、Figure 1、方法框架图和局部机制图，交付可编辑 PowerPoint。适用于按作者样图校准配色和字重、重新匹配并目视复核 20 篇框架图、仅凭文字盲画、改进核心技术的视觉表达、比较原图与重绘版、拆取 PPT 对象或检查缩印效果。
-
-Example skill path: `lab-paper-figure/SKILL.md`
+Collected GitHub skill repository.
 
 ### [FreedomIntelligence/OpenClaw-Medical-Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills)
 
@@ -948,9 +946,7 @@ Collected GitHub skill repository.
 
 ### [LBD-Literature-Based-Discovery/conjecture-lab](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab)
 
-Install, query, and run LBD Research's Conjecture Lab via CLI or zero-dependency stdio MCP server to audit Anthropic's 270 Claude Conjectures, run VIA-align reverse-backbone structural red-team controls, scan DNA sequences with Voss FFT and LZMA compression novelty, inspect cross-section resonance blind spots, or claim, execute, verify, and submit a SHA-256 micro-task receipt PR for permanent CRediT / ORCID authorship.
-
-Example skill path: `skills/conjecture-lab/SKILL.md`
+Collected GitHub skill repository.
 
 ### [LeanoA/cellgemma-gate](https://github.com/LeanoA/cellgemma-gate)
 
@@ -979,6 +975,12 @@ Collected GitHub skill repository.
 ### [LiX-Works/Origin_MCP-Skill_for_Scientific-Plots](https://github.com/LiX-Works/Origin_MCP-Skill_for_Scientific-Plots)
 
 Collected GitHub skill repository.
+
+### [llCCII/FigureLab](https://github.com/llCCII/FigureLab)
+
+Plot dense scientific data with FigureLab and preflight Matplotlib PNG/SVG exports. 科研绘图、曲线局部放大、网络邻域聚焦、投稿前图片检查。
+
+Example skill path: `SKILL.md`
 
 ### [Lling0000/nature-skills](https://github.com/Lling0000/nature-skills)
 
@@ -1664,6 +1666,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [wjixiang/autonomics](https://github.com/wjixiang/autonomics)
+
+Hugging Face Hub CLI (`hf`) for downloading, uploading, and managing models, datasets, spaces, buckets, repos, papers, jobs, and more on the Hugging Face Hub. Use when: handling authentication; managing local cache; managing Hugging Face Buckets; running or scheduling jobs on Hugging Face infrastructure; managing Hugging Face repos; discussions and pull requests; browsing models, datasets and spaces; reading, searching, or browsing academic papers; managing collections; querying datasets; configuring spaces; setting up webhooks; or deploying and managing HF Inference Endpoints. Make sure to use this skill whenever the user mentions 'hf', 'huggingface', 'Hugging Face', 'huggingface-cli', or 'hugging face cli', or wants to do anything related to the Hugging Face ecosystem and to AI and ML in general. Also use for cloud storage needs like training checkpoints, data pipelines, or agent traces. Use even if the user doesn't explicitly ask for a CLI command. Replaces the deprecated `huggingface-cli`.
+
+Example skill path: `.agents/skills/hf-cli/SKILL.md`
+
 ### [wjulien888-tech/research-figure-skill](https://github.com/wjulien888-tech/research-figure-skill)
 
 Collected GitHub skill repository.
@@ -1843,3 +1851,9 @@ Collected GitHub skill repository.
 ### [Ztsdut/ml-architecture-diagram-skill](https://github.com/Ztsdut/ml-architecture-diagram-skill)
 
 Collected GitHub skill repository.
+
+### [zwbao/lifemesh](https://github.com/zwbao/lifemesh)
+
+处理用户主动要求 LifeMesh 识别新表格、复用设备或检测规则、解释共同验证或在 DSH 创造模式试验读取器的任务。只处理公开结构和合成样例。
+
+Example skill path: `.dsh/skills/lifemesh-adapt/SKILL.md`

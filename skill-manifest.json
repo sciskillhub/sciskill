@@ -2817,6 +2817,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "llCCII/FigureLab",
+    "cloneUrl": "https://github.com/llCCII/FigureLab.git",
+    "localPath": "open-source/llCCII/FigureLab",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/llCCII/FigureLab",
+    "addedAt": "2026-12-21T22:01:02.438695Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "m4bwav/science-study-evaluator",
     "cloneUrl": "https://github.com/m4bwav/science-study-evaluator.git",
     "localPath": "open-source/m4bwav/science-study-evaluator",
@@ -3843,6 +3852,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "wjixiang/autonomics",
+    "cloneUrl": "https://github.com/wjixiang/autonomics.git",
+    "localPath": "open-source/wjixiang/autonomics",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/wjixiang/autonomics",
+    "addedAt": "2026-12-21T21:58:48.174097Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "wjulien888-tech/research-figure-skill",
     "cloneUrl": "https://github.com/wjulien888-tech/research-figure-skill.git",
     "localPath": "open-source/wjulien888-tech/research-figure-skill",
@@ -4129,5 +4147,14 @@
     "upstreamUrl": "https://github.com/zongtingwei/Bioclaw_Skills_Hub",
     "addedAt": "2026-04-15T15:51:52.365Z",
     "addedBy": "huang-sh"
+  },
+  {
+    "fullName": "zwbao/lifemesh",
+    "cloneUrl": "https://github.com/zwbao/lifemesh.git",
+    "localPath": "open-source/zwbao/lifemesh",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/zwbao/lifemesh",
+    "addedAt": "2026-12-21T21:58:51.707034Z",
+    "addedBy": "github-actions"
   }
 ]
