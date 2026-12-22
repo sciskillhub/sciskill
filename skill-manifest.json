@@ -171,6 +171,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "Ariel-Shemesh/fabius",
+    "cloneUrl": "https://github.com/Ariel-Shemesh/fabius.git",
+    "localPath": "open-source/Ariel-Shemesh/fabius",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Ariel-Shemesh/fabius",
+    "addedAt": "2026-12-22T20:12:00.498278Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "ArielShemesh1999/fabius",
     "cloneUrl": "https://github.com/ArielShemesh1999/fabius.git",
     "localPath": "open-source/ArielShemesh1999/fabius",
@@ -549,6 +558,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "Estel-lab/sci-kit",
+    "cloneUrl": "https://github.com/Estel-lab/sci-kit.git",
+    "localPath": "open-source/Estel-lab/sci-kit",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Estel-lab/sci-kit",
+    "addedAt": "2026-12-22T20:14:41.137467Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "FOURTEEN1416/academic-agent-toolkit",
     "cloneUrl": "https://github.com/FOURTEEN1416/academic-agent-toolkit.git",
     "localPath": "open-source/FOURTEEN1416/academic-agent-toolkit",
@@ -891,6 +909,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "KitsaCommunity/kitsa-mcp-server",
+    "cloneUrl": "https://github.com/KitsaCommunity/kitsa-mcp-server.git",
+    "localPath": "open-source/KitsaCommunity/kitsa-mcp-server",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/KitsaCommunity/kitsa-mcp-server",
+    "addedAt": "2026-12-22T20:15:42.195270Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "KumarNavish/MechanismFigures",
     "cloneUrl": "https://github.com/KumarNavish/MechanismFigures.git",
     "localPath": "open-source/KumarNavish/MechanismFigures",
@@ -1044,6 +1071,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "Motelume/research-paper-skills",
+    "cloneUrl": "https://github.com/Motelume/research-paper-skills.git",
+    "localPath": "open-source/Motelume/research-paper-skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Motelume/research-paper-skills",
+    "addedAt": "2026-12-22T20:14:37.911873Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "MuizZer07/Bio-STEWARD",
     "cloneUrl": "https://github.com/MuizZer07/Bio-STEWARD.git",
     "localPath": "open-source/MuizZer07/Bio-STEWARD",
@@ -1096,6 +1132,15 @@
     "upstreamUrl": "https://github.com/Nonsteroidevangel872/research-writing-skill",
     "addedAt": "2026-04-11T17:13:46.592486Z",
     "addedBy": "migration-script"
+  },
+  {
+    "fullName": "Nzjye1/ye1-case-research-topics",
+    "cloneUrl": "https://github.com/Nzjye1/ye1-case-research-topics.git",
+    "localPath": "open-source/Nzjye1/ye1-case-research-topics",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Nzjye1/ye1-case-research-topics",
+    "addedAt": "2026-12-22T20:15:43.808587Z",
+    "addedBy": "github-actions"
   },
   {
     "fullName": "OpenRaiser/NanoResearch",
@@ -1239,6 +1284,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/SID-6921/biomedical-research-skill",
     "addedAt": "2026-09-01T17:37:37.485165Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "SII-penguins/paper-writing-taste",
+    "cloneUrl": "https://github.com/SII-penguins/paper-writing-taste.git",
+    "localPath": "open-source/SII-penguins/paper-writing-taste",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/SII-penguins/paper-writing-taste",
+    "addedAt": "2026-12-22T20:14:42.610487Z",
     "addedBy": "github-actions"
   },
   {
@@ -1599,6 +1653,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/Ztsdut/ml-architecture-diagram-skill",
     "addedAt": "2026-08-12T14:56:32.817379Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "aalandbartelt-cyber/mary-ppt-studio",
+    "cloneUrl": "https://github.com/aalandbartelt-cyber/mary-ppt-studio.git",
+    "localPath": "open-source/aalandbartelt-cyber/mary-ppt-studio",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/aalandbartelt-cyber/mary-ppt-studio",
+    "addedAt": "2026-12-22T20:14:45.353814Z",
     "addedBy": "github-actions"
   },
   {
@@ -2331,6 +2394,15 @@
     "addedBy": "migration-script"
   },
   {
+    "fullName": "genomoncology/biomcp",
+    "cloneUrl": "https://github.com/genomoncology/biomcp.git",
+    "localPath": "open-source/genomoncology/biomcp",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/genomoncology/biomcp",
+    "addedAt": "2026-12-22T20:12:30.069600Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "ghchinoy/cellgemma",
     "cloneUrl": "https://github.com/ghchinoy/cellgemma.git",
     "localPath": "open-source/ghchinoy/cellgemma",
@@ -2770,6 +2842,15 @@
     "upstreamUrl": "https://github.com/kimimgo/viznoir",
     "addedAt": "2026-04-11T17:13:46.307143Z",
     "addedBy": "migration-script"
+  },
+  {
+    "fullName": "kken123kk123-spec/film-forge",
+    "cloneUrl": "https://github.com/kken123kk123-spec/film-forge.git",
+    "localPath": "open-source/kken123kk123-spec/film-forge",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/kken123kk123-spec/film-forge",
+    "addedAt": "2026-12-22T20:14:46.998317Z",
+    "addedBy": "github-actions"
   },
   {
     "fullName": "langxin11/maniplot",
@@ -3327,6 +3408,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/qchiujunhao/labcoat",
     "addedAt": "2026-06-28T15:17:36.635249Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "qianrong0709/AIDD-Skills",
+    "cloneUrl": "https://github.com/qianrong0709/AIDD-Skills.git",
+    "localPath": "open-source/qianrong0709/AIDD-Skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/qianrong0709/AIDD-Skills",
+    "addedAt": "2026-12-22T20:15:31.979823Z",
     "addedBy": "github-actions"
   },
   {
