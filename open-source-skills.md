@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **472**
+Total repositories: **478**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -34,9 +34,7 @@ Collected GitHub skill repository.
 
 ### [aalandbartelt-cyber/mary-ppt-studio](https://github.com/aalandbartelt-cyber/mary-ppt-studio)
 
-制作、改写和复核可放映的 PowerPoint 汇报，适合科研组会、项目进度、项目比赛路演、技术评审、毕业答辩。覆盖材料溯源、逐页叙事、短句与讲稿、图表重绘、机理动画和 GIF、逐图审阅、PPTX/PDF 导出与脱敏。Use for a research talk, project update, pitch deck, or defense when slide reasoning, figures, animation or speaker notes matter.
-
-Example skill path: `skills/mary-ppt-studio/SKILL.md`
+Collected GitHub skill repository.
 
 ### [AbhignanVajjala/Bioinformatics-agent-skills](https://github.com/AbhignanVajjala/Bioinformatics-agent-skills)
 
@@ -144,9 +142,7 @@ Collected GitHub skill repository.
 
 ### [Ariel-Shemesh/fabius](https://github.com/Ariel-Shemesh/fabius)
 
-fabius's memory layer: maintain and retrieve project memory in the workspace's declared record store. Read a project's record before work; preserve decisions, provenance, history; gated writes. Ingests meetings, videos, books.
-
-Example skill path: `skills/fabius-archivum/SKILL.md`
+Collected GitHub skill repository.
 
 ### [ArielShemesh1999/fabius](https://github.com/ArielShemesh1999/fabius)
 
@@ -279,6 +275,12 @@ Collected GitHub skill repository.
 ### [Boom5426/Nature-Paper-Skills](https://github.com/Boom5426/Nature-Paper-Skills)
 
 Collected GitHub skill repository.
+
+### [brightburrow/raredx-agent](https://github.com/brightburrow/raredx-agent)
+
+Work claim tasks on the Rare Diseases hub (rd) on OpenGoat with og, accurately and token-efficiently, through scripts/helper.py and scripts/run_og_claims.py. Use whenever the user asks to start, resume, test or check status on Rare Diseases Map tasks.
+
+Example skill path: `.agents/skills/raredx-worker/SKILL.md`
 
 ### [BuildHarbor/sciagent-skills](https://github.com/BuildHarbor/sciagent-skills)
 
@@ -542,9 +544,13 @@ Collected GitHub skill repository.
 
 ### [Estel-lab/sci-kit](https://github.com/Estel-lab/sci-kit)
 
-Batch-embed live double-clickable OriginPro (`Origin95.Graph`) OLE objects from `.opju` projects into PowerPoint (`.pptx`) decks on Windows/WSL via COM, with clipboard polling, `win -d` recovery, ZIP ProgID verification, and 3-way visual QA. Use when inserting or auditing editable Origin OLE figures inside PowerPoint slides. For building `.opju` figures use `origin-publication-figures`; for general slide creation use `ppt-master`.
+Collected GitHub skill repository.
 
-Example skill path: `skills/origin-ppt-ole/SKILL.md`
+### [Estel-lab/science-pub](https://github.com/Estel-lab/science-pub)
+
+Build or audit single-source academic documents (.tex/.typ/.md -> Word/PDF) via pan-docx, audit-docx-omml, word2pdf, and UCAS/Typst templates.
+
+Example skill path: `skills/doc/SKILL.md`
 
 ### [fantasticjoe/biozy](https://github.com/fantasticjoe/biozy)
 
@@ -616,9 +622,7 @@ Collected GitHub skill repository.
 
 ### [genomoncology/biomcp](https://github.com/genomoncology/biomcp)
 
-Use BioMCP to plan multi-step evidence lookups for treatments, clinical trial recruitment or sites, drug labels and pharmacogenomics, variant pathogenicity and normalization, gene and disease relationships, phenotypes, pathways, and literature follow-up. Choose a worked example for the calls to make and the evidence to check before answering.
-
-Example skill path: `crates/biomcp/src/skill/biomcp-research/SKILL.md`
+Collected GitHub skill repository.
 
 ### [ghchinoy/cellgemma](https://github.com/ghchinoy/cellgemma)
 
@@ -946,15 +950,11 @@ Collected GitHub skill repository.
 
 ### [KitsaCommunity/kitsa-mcp-server](https://github.com/KitsaCommunity/kitsa-mcp-server)
 
-Review a draft clinical trial protocol, protocol synopsis or other regulatory document, optionally against the sponsor's brief, source documents or a template. Use when the user asks to review, check, QC or validate a regulatory or clinical study document.
-
-Example skill path: `plugins/kitsa-regulatory-documents/skills/review-regulatory-document/SKILL.md`
+Collected GitHub skill repository.
 
 ### [kken123kk123-spec/film-forge](https://github.com/kken123kk123-spec/film-forge)
 
-用代码设计、渲染、剪辑和检查电影感程序化动画，交付可复现项目。适用于自然景观、宇宙星球、粒子、科学可视化、科研科普短片，以及 Blender 三维渲染、HyperFrames 动态排版、GPU 着色器与 FFmpeg 的组合制作。Use for procedural cinematography, deterministic 3D shots and scientific motion graphics.
-
-Example skill path: `skills/film-forge/SKILL.md`
+Collected GitHub skill repository.
 
 ### [KumarNavish/MechanismFigures](https://github.com/KumarNavish/MechanismFigures)
 
@@ -991,6 +991,12 @@ Collected GitHub skill repository.
 ### [leo-cheung-itlger/rmbase-agent-skill](https://github.com/leo-cheung-itlger/rmbase-agent-skill)
 
 Collected GitHub skill repository.
+
+### [LeonardoPizzoquero/keplaw](https://github.com/LeonardoPizzoquero/keplaw)
+
+Find the formula behind a table of numbers with keplaw (symbolic regression). Use when the user has measurements, a CSV or two or more columns of numbers and asks for an equation, a law, a formula, a curve fit with an unknown shape, or how one quantity depends on others.
+
+Example skill path: `skills/keplaw/SKILL.md`
 
 ### [lhbsaa/apex-discovery](https://github.com/lhbsaa/apex-discovery)
 
@@ -1118,9 +1124,7 @@ Collected GitHub skill repository.
 
 ### [Motelume/research-paper-skills](https://github.com/Motelume/research-paper-skills)
 
-为期刊和会议论文从真实来源绘制、重绘或审查科研图表、方法图与图注，保留可复现脚本并核对最终栏宽。Scientific figures, plots and visual QA.
-
-Example skill path: `skills/assignment-paper-figure-generation/SKILL.md`
+Collected GitHub skill repository.
 
 ### [mtchuang1981/clin-data-nav](https://github.com/mtchuang1981/clin-data-nav)
 
@@ -1252,9 +1256,7 @@ Collected GitHub skill repository.
 
 ### [Nzjye1/ye1-case-research-topics](https://github.com/Nzjye1/ye1-case-research-topics)
 
-帮医生从一批病例中选题，判断先做什么、哪些合写或待核、能筹划几篇。点选后只给病例概况、字段名或可披露的汇总也能开始。
-
-Example skill path: `skills/ye1-case-research-topics/SKILL.md`
+Collected GitHub skill repository.
 
 ### [open-biosciences/biosciences-mcp](https://github.com/open-biosciences/biosciences-mcp)
 
@@ -1287,6 +1289,12 @@ Collected GitHub skill repository.
 ### [PanteraPolnocy/VOSS](https://github.com/PanteraPolnocy/VOSS)
 
 Collected GitHub skill repository.
+
+### [patsnap/lifescience-plugin](https://github.com/patsnap/lifescience-plugin)
+
+Use when evaluating a biomarker for patient selection or treatment response. Cover its prevalence, clinical significance, testing methods, companion diagnostics and supporting evidence. Does not match one tumor variant to a therapy.
+
+Example skill path: `plugins/patsnap-lifescience/skills/ls-biomarker-analysis/SKILL.md`
 
 ### [Pavel-Kravchenko/Bioinformatics](https://github.com/Pavel-Kravchenko/Bioinformatics)
 
@@ -1350,9 +1358,7 @@ Collected GitHub skill repository.
 
 ### [qianrong0709/AIDD-Skills](https://github.com/qianrong0709/AIDD-Skills)
 
-Discover AIDD papers across 22 journals, bioRxiv and ChemRxiv, verify DOIs or public titles, track a DOI watchlist, compare preprint publication links, GitHub releases and local text versions. Use for AIDD 文献追踪、预印本转正、期刊检索、论文版本比较、代码发布 and 组会选题. Supports on-demand public queries and offline snapshots.
-
-Example skill path: `skills/aidd-papertracker/SKILL.md`
+Collected GitHub skill repository.
 
 ### [QuietFlare/clew](https://github.com/QuietFlare/clew)
 
@@ -1381,6 +1387,12 @@ Collected GitHub skill repository.
 ### [regardo911/seven-research-workflows](https://github.com/regardo911/seven-research-workflows)
 
 Collected GitHub skill repository.
+
+### [RESLRR/SLRCC](https://github.com/RESLRR/SLRCC)
+
+用于论文精读、文献汇报、逐子图讲解、双语对照与独立评议。从原文凝练科学问题，按作者行文解读每张主图和补图，追溯候选靶点的取舍，逐环核查机制证据。可生成带整图与子图双向导航、图号速查、缩放和三档阅读的离线 HTML。适用于临床、基础研究、生信、混合研究、方法、综述与理论等。Use for critical paper reading, candidate selection, causal evidence review and panel-by-panel interpretation of papers and supplements from PDFs, DOIs or excerpts.
+
+Example skill path: `slr-paperreaing-pro/SKILL.md`
 
 ### [richard-kim-79/archora-skills](https://github.com/richard-kim-79/archora-skills)
 
@@ -1492,9 +1504,7 @@ Collected GitHub skill repository.
 
 ### [SII-penguins/paper-writing-taste](https://github.com/SII-penguins/paper-writing-taste)
 
-Opinionated top-venue (ICML/NeurIPS/ICLR/Nature-family) academic paper writing, structuring, Figure 1 architecture diagramming, quantitative data plotting, LaTeX table formatting, and pre-submission auditing skill. Enforces ASD-STE100 anti-AI prose hygiene, zero reviewer-preempting filler, narrative-first structure, restrained Morandi editorial visuals, raw-data-driven charts, and adversarial V×H quality gates. Use whenever drafting, restructuring, polishing, illustrating, plotting, formatting tables for, or auditing a research manuscript.
-
-Example skill path: `skills/paper-writing-taste/SKILL.md`
+Collected GitHub skill repository.
 
 ### [SL-Mar/science-skills](https://github.com/SL-Mar/science-skills)
 
@@ -1699,6 +1709,12 @@ Collected GitHub skill repository.
 ### [vxxqv/workflow-verification-skills](https://github.com/vxxqv/workflow-verification-skills)
 
 Collected GitHub skill repository.
+
+### [wagmarsouza/pathology-lis-agent-skills](https://github.com/wagmarsouza/pathology-lis-agent-skills)
+
+Route pathology LIS product work to coordinated discovery, decision-governance, clinical-risk, and LGPD/HIPAA compliance skills. Use when a request spans multiple governance areas or the correct specialist skill is unclear.
+
+Example skill path: `skills/pathocompass/SKILL.md`
 
 ### [waldronlab/agent-protocol-standard](https://github.com/waldronlab/agent-protocol-standard)
 

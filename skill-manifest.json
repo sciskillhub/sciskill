@@ -567,6 +567,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "Estel-lab/science-pub",
+    "cloneUrl": "https://github.com/Estel-lab/science-pub.git",
+    "localPath": "open-source/Estel-lab/science-pub",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Estel-lab/science-pub",
+    "addedAt": "2026-12-23T19:51:32.162099Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "FOURTEEN1416/academic-agent-toolkit",
     "cloneUrl": "https://github.com/FOURTEEN1416/academic-agent-toolkit.git",
     "localPath": "open-source/FOURTEEN1416/academic-agent-toolkit",
@@ -999,6 +1008,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "LeonardoPizzoquero/keplaw",
+    "cloneUrl": "https://github.com/LeonardoPizzoquero/keplaw.git",
+    "localPath": "open-source/LeonardoPizzoquero/keplaw",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/LeonardoPizzoquero/keplaw",
+    "addedAt": "2026-12-23T19:48:40.952831Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "LiX-Works/Origin_MCP-Skill_for_Scientific-Plots",
     "cloneUrl": "https://github.com/LiX-Works/Origin_MCP-Skill_for_Scientific-Plots.git",
     "localPath": "open-source/LiX-Works/Origin_MCP-Skill_for_Scientific-Plots",
@@ -1239,6 +1257,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/QuietFlare/clew",
     "addedAt": "2026-10-06T19:19:59.975777Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "RESLRR/SLRCC",
+    "cloneUrl": "https://github.com/RESLRR/SLRCC.git",
+    "localPath": "open-source/RESLRR/SLRCC",
+    "defaultBranch": "pro",
+    "upstreamUrl": "https://github.com/RESLRR/SLRCC",
+    "addedAt": "2026-12-23T19:50:07.862981Z",
     "addedBy": "github-actions"
   },
   {
@@ -1915,6 +1942,15 @@
     "upstreamUrl": "https://github.com/bloody2634/claud-skills",
     "addedAt": "2026-04-11T17:13:45.852071Z",
     "addedBy": "migration-script"
+  },
+  {
+    "fullName": "brightburrow/raredx-agent",
+    "cloneUrl": "https://github.com/brightburrow/raredx-agent.git",
+    "localPath": "open-source/brightburrow/raredx-agent",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/brightburrow/raredx-agent",
+    "addedAt": "2026-12-23T19:51:45.493064Z",
+    "addedBy": "github-actions"
   },
   {
     "fullName": "carrot-wangqian/plant-omics-research-skills",
@@ -3321,6 +3357,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "patsnap/lifescience-plugin",
+    "cloneUrl": "https://github.com/patsnap/lifescience-plugin.git",
+    "localPath": "open-source/patsnap/lifescience-plugin",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/patsnap/lifescience-plugin",
+    "addedAt": "2026-12-23T19:49:17.124768Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "pengqianhan/codex-paper-figure-skill",
     "cloneUrl": "https://github.com/pengqianhan/codex-paper-figure-skill.git",
     "localPath": "open-source/pengqianhan/codex-paper-figure-skill",
@@ -3894,6 +3939,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/vxxqv/workflow-verification-skills",
     "addedAt": "2026-12-01T04:28:39.729924Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "wagmarsouza/pathology-lis-agent-skills",
+    "cloneUrl": "https://github.com/wagmarsouza/pathology-lis-agent-skills.git",
+    "localPath": "open-source/wagmarsouza/pathology-lis-agent-skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/wagmarsouza/pathology-lis-agent-skills",
+    "addedAt": "2026-12-23T19:52:33.107064Z",
     "addedBy": "github-actions"
   },
   {
