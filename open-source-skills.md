@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **478**
+Total repositories: **484**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -63,6 +63,12 @@ Collected GitHub skill repository.
 ### [Agents365-ai/target-prioritization](https://github.com/Agents365-ai/target-prioritization)
 
 Collected GitHub skill repository.
+
+### [AGIShare/Research-Agent-Skills](https://github.com/AGIShare/Research-Agent-Skills)
+
+Decompose changes in energy CO2 using additive LMDI for two periods. 用加法 LMDI 分解经济规模、能耗强度和能源碳强度的影响。
+
+Example skill path: `skills/carbon-lmdi/SKILL.md`
 
 ### [aicell-lab/bioengine](https://github.com/aicell-lab/bioengine)
 
@@ -200,6 +206,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [benthepythondev00/chembl-molecules-scraper-skill](https://github.com/benthepythondev00/chembl-molecules-scraper-skill)
+
+Search ChEMBL compounds by preferred name or ChEMBL ID through the ChEMBL Molecules Scraper Apify Actor and return structured rows with ChEMBL ID, preferred name, molecule type, development phase, first approval year, molecular formula, molecular weight, ALogP, canonical SMILES, InChI key and source URL. Use for drug-discovery research, cheminformatics catalogues, compound property lookups, repurposing screens, medicinal chemistry datasets and ChEMBL exports.
+
+Example skill path: `skills/chembl-molecules-scraper/SKILL.md`
+
 ### [benthepythondev00/ncbi-gene-records-skill](https://github.com/benthepythondev00/ncbi-gene-records-skill)
 
 Collected GitHub skill repository.
@@ -278,9 +290,7 @@ Collected GitHub skill repository.
 
 ### [brightburrow/raredx-agent](https://github.com/brightburrow/raredx-agent)
 
-Work claim tasks on the Rare Diseases hub (rd) on OpenGoat with og, accurately and token-efficiently, through scripts/helper.py and scripts/run_og_claims.py. Use whenever the user asks to start, resume, test or check status on Rare Diseases Map tasks.
-
-Example skill path: `.agents/skills/raredx-worker/SKILL.md`
+Collected GitHub skill repository.
 
 ### [BuildHarbor/sciagent-skills](https://github.com/BuildHarbor/sciagent-skills)
 
@@ -382,13 +392,31 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [cyanheads/human-protein-atlas-mcp-server](https://github.com/cyanheads/human-protein-atlas-mcp-server)
+
+Scaffold an MCP App tool + UI resource pair. Use when the user asks to add a tool with interactive UI, create an MCP App, or build a visual/interactive tool.
+
+Example skill path: `framework-skills/add-app-tool/SKILL.md`
+
 ### [cyanheads/interpro-mcp-server](https://github.com/cyanheads/interpro-mcp-server)
 
 Collected GitHub skill repository.
 
+### [cyanheads/ncbi-geo-mcp-server](https://github.com/cyanheads/ncbi-geo-mcp-server)
+
+Scaffold an MCP App tool + UI resource pair. Use when the user asks to add a tool with interactive UI, create an MCP App, or build a visual/interactive tool.
+
+Example skill path: `framework-skills/add-app-tool/SKILL.md`
+
 ### [cyanheads/pubmed-mcp-server](https://github.com/cyanheads/pubmed-mcp-server)
 
 Collected GitHub skill repository.
+
+### [czechiuu/gds-process-3d](https://github.com/czechiuu/gds-process-3d)
+
+Build editable 3D models and fabrication figures from GDS/GDSII layouts, layer maps and process records with KLayout and Blender. Use for layer-by-layer fabrication, assembly, release, exploded views and operating-state illustrations. Audit geometry and flag missing process evidence before modeling. Excludes mask sign-off and electrical simulation.
+
+Example skill path: `SKILL.md`
 
 ### [d-oit/web-doc-resolver](https://github.com/d-oit/web-doc-resolver)
 
@@ -522,6 +550,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [DxMaroAi/cartoon-explainer-skills](https://github.com/DxMaroAi/cartoon-explainer-skills)
+
+Lock the look of a flat 2D cartoon medical explainer before drawing anything — two-world palette, ink weight, flat cel fills, no gradients. Use when starting a cartoon video, when scenes drift apart in colour, or when the art reads as clip art instead of a drawn cartoon.
+
+Example skill path: `skills/art-direction/SKILL.md`
+
 ### [eamag/papers2dataset](https://github.com/eamag/papers2dataset)
 
 Collected GitHub skill repository.
@@ -548,9 +582,7 @@ Collected GitHub skill repository.
 
 ### [Estel-lab/science-pub](https://github.com/Estel-lab/science-pub)
 
-Build or audit single-source academic documents (.tex/.typ/.md -> Word/PDF) via pan-docx, audit-docx-omml, word2pdf, and UCAS/Typst templates.
-
-Example skill path: `skills/doc/SKILL.md`
+Collected GitHub skill repository.
 
 ### [fantasticjoe/biozy](https://github.com/fantasticjoe/biozy)
 
@@ -994,9 +1026,7 @@ Collected GitHub skill repository.
 
 ### [LeonardoPizzoquero/keplaw](https://github.com/LeonardoPizzoquero/keplaw)
 
-Find the formula behind a table of numbers with keplaw (symbolic regression). Use when the user has measurements, a CSV or two or more columns of numbers and asks for an equation, a law, a formula, a curve fit with an unknown shape, or how one quantity depends on others.
-
-Example skill path: `skills/keplaw/SKILL.md`
+Collected GitHub skill repository.
 
 ### [lhbsaa/apex-discovery](https://github.com/lhbsaa/apex-discovery)
 
@@ -1292,9 +1322,7 @@ Collected GitHub skill repository.
 
 ### [patsnap/lifescience-plugin](https://github.com/patsnap/lifescience-plugin)
 
-Use when evaluating a biomarker for patient selection or treatment response. Cover its prevalence, clinical significance, testing methods, companion diagnostics and supporting evidence. Does not match one tumor variant to a therapy.
-
-Example skill path: `plugins/patsnap-lifescience/skills/ls-biomarker-analysis/SKILL.md`
+Collected GitHub skill repository.
 
 ### [Pavel-Kravchenko/Bioinformatics](https://github.com/Pavel-Kravchenko/Bioinformatics)
 
@@ -1390,9 +1418,7 @@ Collected GitHub skill repository.
 
 ### [RESLRR/SLRCC](https://github.com/RESLRR/SLRCC)
 
-用于论文精读、文献汇报、逐子图讲解、双语对照与独立评议。从原文凝练科学问题，按作者行文解读每张主图和补图，追溯候选靶点的取舍，逐环核查机制证据。可生成带整图与子图双向导航、图号速查、缩放和三档阅读的离线 HTML。适用于临床、基础研究、生信、混合研究、方法、综述与理论等。Use for critical paper reading, candidate selection, causal evidence review and panel-by-panel interpretation of papers and supplements from PDFs, DOIs or excerpts.
-
-Example skill path: `slr-paperreaing-pro/SKILL.md`
+Collected GitHub skill repository.
 
 ### [richard-kim-79/archora-skills](https://github.com/richard-kim-79/archora-skills)
 
@@ -1712,9 +1738,7 @@ Collected GitHub skill repository.
 
 ### [wagmarsouza/pathology-lis-agent-skills](https://github.com/wagmarsouza/pathology-lis-agent-skills)
 
-Route pathology LIS product work to coordinated discovery, decision-governance, clinical-risk, and LGPD/HIPAA compliance skills. Use when a request spans multiple governance areas or the correct specialist skill is unclear.
-
-Example skill path: `skills/pathocompass/SKILL.md`
+Collected GitHub skill repository.
 
 ### [waldronlab/agent-protocol-standard](https://github.com/waldronlab/agent-protocol-standard)
 

@@ -63,6 +63,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "AGIShare/Research-Agent-Skills",
+    "cloneUrl": "https://github.com/AGIShare/Research-Agent-Skills.git",
+    "localPath": "open-source/AGIShare/Research-Agent-Skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/AGIShare/Research-Agent-Skills",
+    "addedAt": "2026-12-24T19:50:55.259565Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "ALMAZENY1/order-hub",
     "cloneUrl": "https://github.com/ALMAZENY1/order-hub.git",
     "localPath": "open-source/ALMAZENY1/order-hub",
@@ -529,6 +538,15 @@
     "upstreamUrl": "https://github.com/DrugClaw/DrugClaw",
     "addedAt": "2026-04-11T17:13:46.168990Z",
     "addedBy": "migration-script"
+  },
+  {
+    "fullName": "DxMaroAi/cartoon-explainer-skills",
+    "cloneUrl": "https://github.com/DxMaroAi/cartoon-explainer-skills.git",
+    "localPath": "open-source/DxMaroAi/cartoon-explainer-skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/DxMaroAi/cartoon-explainer-skills",
+    "addedAt": "2026-12-24T19:52:11.293840Z",
+    "addedBy": "github-actions"
   },
   {
     "fullName": "EcstaticMurdockal/draw-research-figures",
@@ -1872,6 +1890,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "benthepythondev00/chembl-molecules-scraper-skill",
+    "cloneUrl": "https://github.com/benthepythondev00/chembl-molecules-scraper-skill.git",
+    "localPath": "open-source/benthepythondev00/chembl-molecules-scraper-skill",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/benthepythondev00/chembl-molecules-scraper-skill",
+    "addedAt": "2026-12-24T19:48:47.835969Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "benthepythondev00/ncbi-gene-records-skill",
     "cloneUrl": "https://github.com/benthepythondev00/ncbi-gene-records-skill.git",
     "localPath": "open-source/benthepythondev00/ncbi-gene-records-skill",
@@ -2079,6 +2106,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "cyanheads/human-protein-atlas-mcp-server",
+    "cloneUrl": "https://github.com/cyanheads/human-protein-atlas-mcp-server.git",
+    "localPath": "open-source/cyanheads/human-protein-atlas-mcp-server",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/cyanheads/human-protein-atlas-mcp-server",
+    "addedAt": "2026-12-24T19:48:28.010230Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "cyanheads/interpro-mcp-server",
     "cloneUrl": "https://github.com/cyanheads/interpro-mcp-server.git",
     "localPath": "open-source/cyanheads/interpro-mcp-server",
@@ -2088,12 +2124,30 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "cyanheads/ncbi-geo-mcp-server",
+    "cloneUrl": "https://github.com/cyanheads/ncbi-geo-mcp-server.git",
+    "localPath": "open-source/cyanheads/ncbi-geo-mcp-server",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/cyanheads/ncbi-geo-mcp-server",
+    "addedAt": "2026-12-24T19:48:44.131657Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "cyanheads/pubmed-mcp-server",
     "cloneUrl": "https://github.com/cyanheads/pubmed-mcp-server.git",
     "localPath": "open-source/cyanheads/pubmed-mcp-server",
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/cyanheads/pubmed-mcp-server",
     "addedAt": "2026-04-14T15:13:52.737913Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "czechiuu/gds-process-3d",
+    "cloneUrl": "https://github.com/czechiuu/gds-process-3d.git",
+    "localPath": "open-source/czechiuu/gds-process-3d",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/czechiuu/gds-process-3d",
+    "addedAt": "2026-12-24T19:50:48.608565Z",
     "addedBy": "github-actions"
   },
   {
