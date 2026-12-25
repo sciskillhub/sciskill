@@ -369,6 +369,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "CHROYON/amplicon-marketplace",
+    "cloneUrl": "https://github.com/CHROYON/amplicon-marketplace.git",
+    "localPath": "open-source/CHROYON/amplicon-marketplace",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/CHROYON/amplicon-marketplace",
+    "addedAt": "2026-12-25T19:35:38.548620Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "CalebChen941028/provenance-lab",
     "cloneUrl": "https://github.com/CalebChen941028/provenance-lab.git",
     "localPath": "open-source/CalebChen941028/provenance-lab",
@@ -783,6 +792,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "JWM0203/PaperFigureStudio",
+    "cloneUrl": "https://github.com/JWM0203/PaperFigureStudio.git",
+    "localPath": "open-source/JWM0203/PaperFigureStudio",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/JWM0203/PaperFigureStudio",
+    "addedAt": "2026-12-25T19:36:42.952294Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "Jason-0409-G/vivarium",
     "cloneUrl": "https://github.com/Jason-0409-G/vivarium.git",
     "localPath": "open-source/Jason-0409-G/vivarium",
@@ -978,6 +996,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/LY2260879/scientific-illustrator-agent",
     "addedAt": "2026-12-10T04:56:18.332871Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "LY2260879/scientific-python-style",
+    "cloneUrl": "https://github.com/LY2260879/scientific-python-style.git",
+    "localPath": "open-source/LY2260879/scientific-python-style",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/LY2260879/scientific-python-style",
+    "addedAt": "2026-12-25T19:36:50.604972Z",
     "addedBy": "github-actions"
   },
   {
@@ -1881,6 +1908,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "beacon-of-science/lucid-pptx",
+    "cloneUrl": "https://github.com/beacon-of-science/lucid-pptx.git",
+    "localPath": "open-source/beacon-of-science/lucid-pptx",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/beacon-of-science/lucid-pptx",
+    "addedAt": "2026-12-25T19:36:44.280940Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "benedictusrey/Figurista",
     "cloneUrl": "https://github.com/benedictusrey/Figurista.git",
     "localPath": "open-source/benedictusrey/Figurista",
@@ -1896,6 +1932,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/benthepythondev00/chembl-molecules-scraper-skill",
     "addedAt": "2026-12-24T19:48:47.835969Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "benthepythondev00/ncbi-clinvar-variants-skill",
+    "cloneUrl": "https://github.com/benthepythondev00/ncbi-clinvar-variants-skill.git",
+    "localPath": "open-source/benthepythondev00/ncbi-clinvar-variants-skill",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/benthepythondev00/ncbi-clinvar-variants-skill",
+    "addedAt": "2026-12-25T19:34:53.304416Z",
     "addedBy": "github-actions"
   },
   {
@@ -2934,6 +2979,15 @@
     "addedBy": "migration-script"
   },
   {
+    "fullName": "kingpin111-mephisto/paper-figure-aesthetics",
+    "cloneUrl": "https://github.com/kingpin111-mephisto/paper-figure-aesthetics.git",
+    "localPath": "open-source/kingpin111-mephisto/paper-figure-aesthetics",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/kingpin111-mephisto/paper-figure-aesthetics",
+    "addedAt": "2026-12-25T19:36:48.485656Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "kken123kk123-spec/film-forge",
     "cloneUrl": "https://github.com/kken123kk123-spec/film-forge.git",
     "localPath": "open-source/kken123kk123-spec/film-forge",
@@ -3573,6 +3627,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "ricardolopezreyero/noticias-agentes",
+    "cloneUrl": "https://github.com/ricardolopezreyero/noticias-agentes.git",
+    "localPath": "open-source/ricardolopezreyero/noticias-agentes",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/ricardolopezreyero/noticias-agentes",
+    "addedAt": "2026-12-25T19:34:27.303792Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "richard-kim-79/archora-skills",
     "cloneUrl": "https://github.com/richard-kim-79/archora-skills.git",
     "localPath": "open-source/richard-kim-79/archora-skills",
@@ -4050,6 +4113,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "wind127/academic-figures",
+    "cloneUrl": "https://github.com/wind127/academic-figures.git",
+    "localPath": "open-source/wind127/academic-figures",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/wind127/academic-figures",
+    "addedAt": "2026-12-25T19:36:45.656402Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "wjixiang/autonomics",
     "cloneUrl": "https://github.com/wjixiang/autonomics.git",
     "localPath": "open-source/wjixiang/autonomics",
@@ -4128,6 +4200,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/xk2992865977-ui/agent-hub-starter",
     "addedAt": "2026-12-11T06:57:57.745342Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "xk2992865977-ui/savebay",
+    "cloneUrl": "https://github.com/xk2992865977-ui/savebay.git",
+    "localPath": "open-source/xk2992865977-ui/savebay",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/xk2992865977-ui/savebay",
+    "addedAt": "2026-12-25T19:34:57.711660Z",
     "addedBy": "github-actions"
   },
   {
@@ -4230,6 +4311,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "yuling-wu/neuro-ai-figure-throughline",
+    "cloneUrl": "https://github.com/yuling-wu/neuro-ai-figure-throughline.git",
+    "localPath": "open-source/yuling-wu/neuro-ai-figure-throughline",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/yuling-wu/neuro-ai-figure-throughline",
+    "addedAt": "2026-12-25T19:36:47.053269Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "zacklecon/claude-skills",
     "cloneUrl": "https://github.com/zacklecon/claude-skills.git",
     "localPath": "open-source/zacklecon/claude-skills",
@@ -4272,6 +4362,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/zeikar/tangent",
     "addedAt": "2026-10-04T17:59:43.082371Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "zhangshiyangB7/research-slide-skills",
+    "cloneUrl": "https://github.com/zhangshiyangB7/research-slide-skills.git",
+    "localPath": "open-source/zhangshiyangB7/research-slide-skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/zhangshiyangB7/research-slide-skills",
+    "addedAt": "2026-12-25T19:36:52.503138Z",
     "addedBy": "github-actions"
   },
   {
