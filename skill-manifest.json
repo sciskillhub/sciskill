@@ -3096,6 +3096,15 @@
     "addedBy": "migration-script"
   },
   {
+    "fullName": "mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-",
+    "cloneUrl": "https://github.com/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-.git",
+    "localPath": "open-source/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-",
+    "addedAt": "2026-12-26T18:49:19.245174Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "mdmanurung/lucid-lab",
     "cloneUrl": "https://github.com/mdmanurung/lucid-lab.git",
     "localPath": "open-source/mdmanurung/lucid-lab",
@@ -3543,6 +3552,24 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/pswider/tula",
     "addedAt": "2026-05-10T14:52:04.498502Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "pubbias/dsh-pubbias",
+    "cloneUrl": "https://github.com/pubbias/dsh-pubbias.git",
+    "localPath": "open-source/pubbias/dsh-pubbias",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/pubbias/dsh-pubbias",
+    "addedAt": "2026-12-26T18:50:08.655217Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "pubbias/pubbias-agent-starter",
+    "cloneUrl": "https://github.com/pubbias/pubbias-agent-starter.git",
+    "localPath": "open-source/pubbias/pubbias-agent-starter",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/pubbias/pubbias-agent-starter",
+    "addedAt": "2026-12-26T18:39:43.110132Z",
     "addedBy": "github-actions"
   },
   {

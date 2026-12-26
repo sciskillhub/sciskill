@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **495**
+Total repositories: **498**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -198,9 +198,7 @@ Collected GitHub skill repository.
 
 ### [beacon-of-science/lucid-pptx](https://github.com/beacon-of-science/lucid-pptx)
 
-Create, redesign, or edit native editable PowerPoint presentations (.pptx). Use for presentation outlines, slide storyboards, speaker notes, document-to-slide conversion, corporate or academic template filling, targeted slide revisions, and resuming existing presentation projects. Also use for PPT 制作、答辩汇报、组会演示、PPT 美化、母版套用和逐页修改. Exclude requests for HTML-only web slide decks.
-
-Example skill path: `skills/lucid-pptx/SKILL.md`
+Collected GitHub skill repository.
 
 ### [Beijing-Haola-Tech/haola-checkup-mcp](https://github.com/Beijing-Haola-Tech/haola-checkup-mcp)
 
@@ -216,9 +214,7 @@ Collected GitHub skill repository.
 
 ### [benthepythondev00/ncbi-clinvar-variants-skill](https://github.com/benthepythondev00/ncbi-clinvar-variants-skill)
 
-Search NCBI ClinVar with Entrez queries and return ClinVar variation IDs with record URLs through the NCBI Clinvar Variants Scraper Apify Actor. Use for ClinVar variant lookup, gene or disease variant searches, clinical genomics datasets and pipeline enrichment; optionally resolve variant titles, genes, germline classification, review status, conditions, molecular consequences and GRCh38 location from NCBI E-utilities esummary.
-
-Example skill path: `skills/ncbi-clinvar-variants/SKILL.md`
+Collected GitHub skill repository.
 
 ### [benthepythondev00/ncbi-gene-records-skill](https://github.com/benthepythondev00/ncbi-gene-records-skill)
 
@@ -354,9 +350,7 @@ Collected GitHub skill repository.
 
 ### [CHROYON/amplicon-marketplace](https://github.com/CHROYON/amplicon-marketplace)
 
-扩增子变异分析套件的维护与扩展入口。当用户要求"给这套流程增加一个新的分析功能/新图表/新统计""看看有哪些分析模块""改一下某个图或某个脚本""把项目里的脚本同步到插件""升级版本/重新上架插件"，或要登记、启用、禁用某个分析模块时使用。负责新增分析模块、修改现有实现、维护 modules.json 注册表、同步脚本副本、提升版本与重新校验注册。日常只是跑数据分析请用 amplicon-variant-report 技能。
-
-Example skill path: `amplicon-variant-suite/skills/amplicon-variant-devkit/SKILL.md`
+Collected GitHub skill repository.
 
 ### [ClawBio/ClawBio](https://github.com/ClawBio/ClawBio)
 
@@ -920,9 +914,7 @@ Collected GitHub skill repository.
 
 ### [JWM0203/PaperFigureStudio](https://github.com/JWM0203/PaperFigureStudio)
 
-Design, redraw, audit and actually render scientific figures from papers, sketches, data or reference images. Use for PaperDraw-style CS Figure 1, architecture diagrams, reasoning traces, neural networks, mathematical operations, manuscript plots, or physically rendered 3D cutaways and interfaces. Trigger on 科研绘图、论文主图、去 AI 味、网络层、可编辑 SVG 或 PPTX、三维科研插图、Mitsuba、科研图复刻. Supports local SVG, PDF, PNG, native PowerPoint groups and offline editing.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [K-Dense-AI/drug-discovery-agent-skills](https://github.com/K-Dense-AI/drug-discovery-agent-skills)
 
@@ -994,9 +986,7 @@ Collected GitHub skill repository.
 
 ### [kingpin111-mephisto/paper-figure-aesthetics](https://github.com/kingpin111-mephisto/paper-figure-aesthetics)
 
-画科研数据图、论文插图、组会图或成套结果图集时先读。提供色板色号、各类图的用法与禁忌、图集版式和出图检查清单，附可直接调用的 matplotlib 工具。Use when making or restyling scientific figures (matplotlib) for papers, talks or result reports, choosing palettes or colormaps, or laying out a multi-page figure atlas.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [KitsaCommunity/kitsa-mcp-server](https://github.com/KitsaCommunity/kitsa-mcp-server)
 
@@ -1084,9 +1074,7 @@ Collected GitHub skill repository.
 
 ### [LY2260879/scientific-python-style](https://github.com/LY2260879/scientific-python-style)
 
-Write, revise, and debug scientific Python scripts for interactive Spyder workflows, pandas/NumPy data processing, scikit-learn/XGBoost/SHAP modeling, counterfactual analysis, and publication-oriented Matplotlib figures with explicit spatial layout control, element avoidance, high-resolution output, and post-render visual quality checks. Prefer compact single-line function calls, Chinese comments with English variable names, inspectable intermediate variables, explicit scientific parameters, and incremental module-by-module validation.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [m4bwav/science-study-evaluator](https://github.com/m4bwav/science-study-evaluator)
 
@@ -1115,6 +1103,12 @@ Collected GitHub skill repository.
 ### [mateooo24/timework-skill](https://github.com/mateooo24/timework-skill)
 
 Collected GitHub skill repository.
+
+### [mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-](https://github.com/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-)
+
+Build and run production workloads on Amazon Bedrock with current model availability, Converse API, agents, guardrails, AgentCore, and IAM controls. Use when implementing Bedrock inference pipelines, managed agents, or provider-agnostic model routing on AWS.
+
+Example skill path: `Skills/AI_Providers/AWS_Bedrock_Operations_2026/SKILL.md`
 
 ### [mdmanurung/lucid-lab](https://github.com/mdmanurung/lucid-lab)
 
@@ -1400,6 +1394,18 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [pubbias/dsh-pubbias](https://github.com/pubbias/dsh-pubbias)
+
+Audit unpublished NIH ClinicalTrials.gov clinical trial denominators, >24m overdue unreported participant shares, 5-Tier Primary Result Gate verdicts (filtering recruitment protocol mirages and review-table mentions), reverse paper DOI/PMID clinical context, sponsor disclosure transparency, and Bayesian survival scores across 36 supplements, peptides, longevity molecules, and devices (5,355 NIH trials, 586,662 completed participants, 6,594+ indexed papers) via PubBias's keyless MCP or REST/Markdown API. Trigger whenever asked about supplement or longevity clinical evidence, publication bias, file-drawer attrition, ClinicalTrials.gov NCT trials, or verifying PubMed DOIs/PMIDs for systematic reviews.
+
+Example skill path: `skills/pubbias/SKILL.md`
+
+### [pubbias/pubbias-agent-starter](https://github.com/pubbias/pubbias-agent-starter)
+
+Audit unpublished NIH ClinicalTrials.gov clinical trial denominators, >24m overdue unreported participant shares, 5-Tier Primary Result Gate verdicts (filtering recruitment protocol mirages and review-table mentions), reverse paper DOI/PMID clinical context, sponsor disclosure transparency, and Bayesian survival scores across 36 supplements, peptides, longevity molecules, and devices (5,355 NIH trials, 586,662 completed participants, 6,594+ indexed papers) via PubBias's keyless MCP or REST/Markdown API. Trigger whenever asked about supplement or longevity clinical evidence, publication bias, file-drawer attrition, ClinicalTrials.gov NCT trials, or verifying PubMed DOIs/PMIDs for systematic reviews.
+
+Example skill path: `skills/pubbias/SKILL.md`
+
 ### [qchiujunhao/galaxy-cli](https://github.com/qchiujunhao/galaxy-cli)
 
 Collected GitHub skill repository.
@@ -1446,9 +1452,7 @@ Collected GitHub skill repository.
 
 ### [ricardolopezreyero/noticias-agentes](https://github.com/ricardolopezreyero/noticias-agentes)
 
-Current world news and science papers in Spanish, with sources. Use when the user asks what happened, what is new, or for the latest on a topic, company, country or person, especially in Spanish or about Mexico and Latin America; when they want one story explained from start to finish, a summary of the day, upcoming dated events, a science paper explained in plain Spanish, or data on unicorns, funding rounds and investors. Free, no API key.
-
-Example skill path: `skills/noticias/SKILL.md`
+Collected GitHub skill repository.
 
 ### [richard-kim-79/archora-skills](https://github.com/richard-kim-79/archora-skills)
 
@@ -1796,9 +1800,7 @@ Collected GitHub skill repository.
 
 ### [wind127/academic-figures](https://github.com/wind127/academic-figures)
 
-从整篇论文自主生成整体方法框架图，或从论文正文、公式、数据或已有图稿设计、新绘、局部修改和审核学术插图。适用于中文学位论文和英文论文的框架图、机制图、流程拓扑、系统部署、实验数据图及真实截图编排，支持可编辑 PPTX、SVG、矢量 PDF 和目标印宽核查。Use for academic diagrams, paper figures, editable PowerPoint methods, reproducible plots from CSV, figure revisions and print-width review. 仅改图题、普通幻灯片美化或只计算统计量时不触发。
-
-Example skill path: `skills/academic-figures/SKILL.md`
+Collected GitHub skill repository.
 
 ### [wjixiang/autonomics](https://github.com/wjixiang/autonomics)
 
@@ -1850,9 +1852,7 @@ Collected GitHub skill repository.
 
 ### [xk2992865977-ui/savebay](https://github.com/xk2992865977-ui/savebay)
 
-1句话自动建好新课题档案与平级外置数据目录
-
-Example skill path: `_shortcuts/sb-new/SKILL.md`
+Collected GitHub skill repository.
 
 ### [xmdongju/paper-figure-craft](https://github.com/xmdongju/paper-figure-craft)
 
@@ -1924,9 +1924,7 @@ Collected GitHub skill repository.
 
 ### [yuling-wu/neuro-ai-figure-throughline](https://github.com/yuling-wu/neuro-ai-figure-throughline)
 
-Design, render, revise, and audit scientific figures for computational and cognitive neuroscience, psychology, and AI. Use for manuscript data plots, rate maps, neural dynamics, behavior, network and circuit schematics, task timelines, multi-panel figures, editable SVG/PDF/PPTX, and 科研绘图、论文插图、神经网络示意图、组会图、图示审查.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [zacklecon/claude-skills](https://github.com/zacklecon/claude-skills)
 
@@ -1958,9 +1956,7 @@ Collected GitHub skill repository.
 
 ### [zhangshiyangB7/research-slide-skills](https://github.com/zhangshiyangB7/research-slide-skills)
 
-绘制、调整或审阅科研图、机制图、时序图、架构图、实验图表和学术幻灯片表格。Draw, edit and review scientific figures, editable technical diagrams, research plots and slide tables. Language follows the task.
-
-Example skill path: `skills/research-figures/SKILL.md`
+Collected GitHub skill repository.
 
 ### [zhaorui-bi/ThetaBind-Harness](https://github.com/zhaorui-bi/ThetaBind-Harness)
 
