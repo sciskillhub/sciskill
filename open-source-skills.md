@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **498**
+Total repositories: **505**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -168,6 +168,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [ask-alter/originzero](https://github.com/ask-alter/originzero)
+
+从实验数据批量绘制科研图，按期刊预设输出 PDF、TIFF 和 PNG，支持 Windows Origin 可编辑 OPJU 工程与 Matplotlib。用于 Origin 作图、力学、电化学、谱学、统计图、拟合及投稿图件检查。
+
+Example skill path: `SKILL.md`
+
 ### [AstroReality-Li/bioinformatics-analysis-preflight](https://github.com/AstroReality-Li/bioinformatics-analysis-preflight)
 
 Collected GitHub skill repository.
@@ -179,6 +185,12 @@ Collected GitHub skill repository.
 ### [Azhi-ss/academic-figure-skills](https://github.com/Azhi-ss/academic-figure-skills)
 
 Collected GitHub skill repository.
+
+### [azusa-dom/zoyaplot](https://github.com/azusa-dom/zoyaplot)
+
+Design compact scientific figures and editable tables with the author. Review content and style together at manuscript width and wait for explicit approval. Use for compact-paper, 紧凑科研图表、多面板重排、论文表格、消融与补充长表。按研究问题与证据关系选择版式。
+
+Example skill path: `skills/compact-paper/SKILL.md`
 
 ### [baney75/GeneMachine](https://github.com/baney75/GeneMachine)
 
@@ -520,6 +532,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [dopacare/dopa-skills](https://github.com/dopacare/dopa-skills)
+
+Connect software and AI agents to the Dopa clinic platform API. Use when authenticating with Dopa, checking scopes, calling endpoints, handling errors or rate limits, or designing a Dopa integration.
+
+Example skill path: `skills/dopa-api-integration/SKILL.md`
+
 ### [droftgamer-wq/researcher-skill](https://github.com/droftgamer-wq/researcher-skill)
 
 Collected GitHub skill repository.
@@ -800,6 +818,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [ipto-ai/RL-studio](https://github.com/ipto-ai/RL-studio)
+
+Build a local contextual bandit sandbox from approved labeled CSV or JSONL, verify a DMT delivery and evaluate a policy.
+
+Example skill path: `skills/rl-studio/SKILL.md`
+
 ### [irrrricardo/fig-cos](https://github.com/irrrricardo/fig-cos)
 
 Collected GitHub skill repository.
@@ -823,6 +847,12 @@ Collected GitHub skill repository.
 ### [Jason-0409-G/vivarium](https://github.com/Jason-0409-G/vivarium)
 
 Collected GitHub skill repository.
+
+### [Jason-Mar1/paper-sketch-flow](https://github.com/Jason-Mar1/paper-sketch-flow)
+
+根据论文、公式、代码或已有框架图绘制和改进科研手绘流程图、模型架构图、YOLOv5 结构图、算法示意图。适合“流程图 AI 味重”“把公式画出来”“重画论文方法图”“做成可编辑矢量图”或对比重画前后的两张图、制作离线滑动对比页、按主线与配色审图。支持中文与英文、分组 SVG、在 PowerPoint 里手动修改 SVG、Draw.io、PDF 和 PNG，可用 Blender 辅助展示编码层和掩码密度。
+
+Example skill path: `SKILL.md`
 
 ### [javidmardanov/paper-banana-skill](https://github.com/javidmardanov/paper-banana-skill)
 
@@ -1106,9 +1136,7 @@ Collected GitHub skill repository.
 
 ### [mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-](https://github.com/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-)
 
-Build and run production workloads on Amazon Bedrock with current model availability, Converse API, agents, guardrails, AgentCore, and IAM controls. Use when implementing Bedrock inference pipelines, managed agents, or provider-agnostic model routing on AWS.
-
-Example skill path: `Skills/AI_Providers/AWS_Bedrock_Operations_2026/SKILL.md`
+Collected GitHub skill repository.
 
 ### [mdmanurung/lucid-lab](https://github.com/mdmanurung/lucid-lab)
 
@@ -1396,15 +1424,11 @@ Collected GitHub skill repository.
 
 ### [pubbias/dsh-pubbias](https://github.com/pubbias/dsh-pubbias)
 
-Audit unpublished NIH ClinicalTrials.gov clinical trial denominators, >24m overdue unreported participant shares, 5-Tier Primary Result Gate verdicts (filtering recruitment protocol mirages and review-table mentions), reverse paper DOI/PMID clinical context, sponsor disclosure transparency, and Bayesian survival scores across 36 supplements, peptides, longevity molecules, and devices (5,355 NIH trials, 586,662 completed participants, 6,594+ indexed papers) via PubBias's keyless MCP or REST/Markdown API. Trigger whenever asked about supplement or longevity clinical evidence, publication bias, file-drawer attrition, ClinicalTrials.gov NCT trials, or verifying PubMed DOIs/PMIDs for systematic reviews.
-
-Example skill path: `skills/pubbias/SKILL.md`
+Collected GitHub skill repository.
 
 ### [pubbias/pubbias-agent-starter](https://github.com/pubbias/pubbias-agent-starter)
 
-Audit unpublished NIH ClinicalTrials.gov clinical trial denominators, >24m overdue unreported participant shares, 5-Tier Primary Result Gate verdicts (filtering recruitment protocol mirages and review-table mentions), reverse paper DOI/PMID clinical context, sponsor disclosure transparency, and Bayesian survival scores across 36 supplements, peptides, longevity molecules, and devices (5,355 NIH trials, 586,662 completed participants, 6,594+ indexed papers) via PubBias's keyless MCP or REST/Markdown API. Trigger whenever asked about supplement or longevity clinical evidence, publication bias, file-drawer attrition, ClinicalTrials.gov NCT trials, or verifying PubMed DOIs/PMIDs for systematic reviews.
-
-Example skill path: `skills/pubbias/SKILL.md`
+Collected GitHub skill repository.
 
 ### [qchiujunhao/galaxy-cli](https://github.com/qchiujunhao/galaxy-cli)
 
@@ -1889,6 +1913,18 @@ Collected GitHub skill repository.
 ### [yeyuan98/bioresearcher-skills](https://github.com/yeyuan98/bioresearcher-skills)
 
 Collected GitHub skill repository.
+
+### [yg20061104-sudo/atmos-grid-maps](https://github.com/yg20061104-sudo/atmos-grid-maps)
+
+绘制和核查大气与气候格点地图（atmospheric and climate spatial maps）。适用于规则经纬网格上的 NetCDF、xarray、ERA5、CMIP 数据，生成空间分布、基准距平（anomaly）和观测—模式偏差（bias）图及可追溯绘图规格。
+
+Example skill path: `SKILL.md`
+
+### [yg20061104-sudo/atmos-nonmap-charts](https://github.com/yg20061104-sudo/atmos-nonmap-charts)
+
+检索、选型、核查与规范化绘制大气与气候科学顶刊非地图定量科研图表，覆盖 17 个学科分支、7 大图族、22 类图型和 103 个已核实案例。
+
+Example skill path: `SKILL.md`
 
 ### [yigityildiz0/scientific-agent-skills](https://github.com/yigityildiz0/scientific-agent-skills)
 

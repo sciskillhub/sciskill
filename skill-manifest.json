@@ -810,6 +810,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "Jason-Mar1/paper-sketch-flow",
+    "cloneUrl": "https://github.com/Jason-Mar1/paper-sketch-flow.git",
+    "localPath": "open-source/Jason-Mar1/paper-sketch-flow",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Jason-Mar1/paper-sketch-flow",
+    "addedAt": "2026-12-27T18:46:22.446927Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "JeongHyunsung/papercinema",
     "cloneUrl": "https://github.com/JeongHyunsung/papercinema.git",
     "localPath": "open-source/JeongHyunsung/papercinema",
@@ -1890,12 +1899,30 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "ask-alter/originzero",
+    "cloneUrl": "https://github.com/ask-alter/originzero.git",
+    "localPath": "open-source/ask-alter/originzero",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/ask-alter/originzero",
+    "addedAt": "2026-12-27T18:46:16.575353Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "awslabs/hcls-agent-skills",
     "cloneUrl": "https://github.com/awslabs/hcls-agent-skills.git",
     "localPath": "open-source/awslabs/hcls-agent-skills",
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/awslabs/hcls-agent-skills",
     "addedAt": "2026-06-25T16:25:11.023255Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "azusa-dom/zoyaplot",
+    "cloneUrl": "https://github.com/azusa-dom/zoyaplot.git",
+    "localPath": "open-source/azusa-dom/zoyaplot",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/azusa-dom/zoyaplot",
+    "addedAt": "2026-12-27T18:46:19.151827Z",
     "addedBy": "github-actions"
   },
   {
@@ -2349,6 +2376,15 @@
     "addedBy": "migration-script"
   },
   {
+    "fullName": "dopacare/dopa-skills",
+    "cloneUrl": "https://github.com/dopacare/dopa-skills.git",
+    "localPath": "open-source/dopacare/dopa-skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/dopacare/dopa-skills",
+    "addedAt": "2026-12-27T18:47:30.393712Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "droftgamer-wq/researcher-skill",
     "cloneUrl": "https://github.com/droftgamer-wq/researcher-skill.git",
     "localPath": "open-source/droftgamer-wq/researcher-skill",
@@ -2742,6 +2778,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/int2t05/science-skills",
     "addedAt": "2026-12-08T03:22:12.117523Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "ipto-ai/RL-studio",
+    "cloneUrl": "https://github.com/ipto-ai/RL-studio.git",
+    "localPath": "open-source/ipto-ai/RL-studio",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/ipto-ai/RL-studio",
+    "addedAt": "2026-12-27T18:48:12.376865Z",
     "addedBy": "github-actions"
   },
   {
@@ -4299,6 +4344,24 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/yeyuan98/bioresearcher-skills",
     "addedAt": "2026-09-04T17:25:25.659245Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "yg20061104-sudo/atmos-grid-maps",
+    "cloneUrl": "https://github.com/yg20061104-sudo/atmos-grid-maps.git",
+    "localPath": "open-source/yg20061104-sudo/atmos-grid-maps",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/yg20061104-sudo/atmos-grid-maps",
+    "addedAt": "2026-12-27T18:46:24.593427Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "yg20061104-sudo/atmos-nonmap-charts",
+    "cloneUrl": "https://github.com/yg20061104-sudo/atmos-nonmap-charts.git",
+    "localPath": "open-source/yg20061104-sudo/atmos-nonmap-charts",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/yg20061104-sudo/atmos-nonmap-charts",
+    "addedAt": "2026-12-27T18:46:26.661025Z",
     "addedBy": "github-actions"
   },
   {
