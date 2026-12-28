@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **505**
+Total repositories: **517**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -23,6 +23,12 @@ Collected GitHub skill repository.
 ### [24111999/claude-skills](https://github.com/24111999/claude-skills)
 
 Collected GitHub skill repository.
+
+### [532025497/sports-sci-figures](https://github.com/532025497/sports-sci-figures)
+
+Create English sports and exercise science figures from verified aggregate results. Use for 体育科研绘图, 公共调查数据可视化, 蓝橙配色, 渐变柱状图, 分组柱图, 地区散点图, 灰度校样, grouped bars, aggregate scatter, dose curves, heatmaps, centile bands, survival curves with risk tables, 100% stacked bars, paired dot plots, histograms, editable SVG, vector PDF or 600 dpi TIFF. Supports plotting and artwork checks only.
+
+Example skill path: `SKILL.md`
 
 ### [6jm233333/PaperArc](https://github.com/6jm233333/PaperArc)
 
@@ -100,6 +106,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [allthingsgenome/weave](https://github.com/allthingsgenome/weave)
+
+Guidance for the Weave seq2function DNA/RNA sequence-to-function task pack, covering the predict.py contract, +/-inf and multi-target metrics, allelic delta and RC consistency axes, split leakage audits, and sealed OOD suites.
+
+Example skill path: `skills/weave-seq2function/SKILL.md`
+
 ### [ALMAZENY1/order-hub](https://github.com/ALMAZENY1/order-hub)
 
 Collected GitHub skill repository.
@@ -170,9 +182,7 @@ Collected GitHub skill repository.
 
 ### [ask-alter/originzero](https://github.com/ask-alter/originzero)
 
-从实验数据批量绘制科研图，按期刊预设输出 PDF、TIFF 和 PNG，支持 Windows Origin 可编辑 OPJU 工程与 Matplotlib。用于 Origin 作图、力学、电化学、谱学、统计图、拟合及投稿图件检查。
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [AstroReality-Li/bioinformatics-analysis-preflight](https://github.com/AstroReality-Li/bioinformatics-analysis-preflight)
 
@@ -188,9 +198,7 @@ Collected GitHub skill repository.
 
 ### [azusa-dom/zoyaplot](https://github.com/azusa-dom/zoyaplot)
 
-Design compact scientific figures and editable tables with the author. Review content and style together at manuscript width and wait for explicit approval. Use for compact-paper, 紧凑科研图表、多面板重排、论文表格、消融与补充长表。按研究问题与证据关系选择版式。
-
-Example skill path: `skills/compact-paper/SKILL.md`
+Collected GitHub skill repository.
 
 ### [baney75/GeneMachine](https://github.com/baney75/GeneMachine)
 
@@ -484,6 +492,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [ddunun/taste-amplifier](https://github.com/ddunun/taste-amplifier)
+
+主要面向生物医学科研，也欢迎其他领域的研究者试用。适合从一张图、一篇论文或一条初步观察开始，查文献和公开数据，画稀疏世界模型，做因果与反事实推演，比较不同假说。研究者决定方向。需要换个角度时可以尝试思维 Jump，也可单独核对证据、准备组会、审稿或练习独立判断。
+
+Example skill path: `skills/taste-amplifier/SKILL.md`
+
 ### [dekan-aleksandr/biodiscovery-skills](https://github.com/dekan-aleksandr/biodiscovery-skills)
 
 Collected GitHub skill repository.
@@ -534,9 +548,7 @@ Collected GitHub skill repository.
 
 ### [dopacare/dopa-skills](https://github.com/dopacare/dopa-skills)
 
-Connect software and AI agents to the Dopa clinic platform API. Use when authenticating with Dopa, checking scopes, calling endpoints, handling errors or rate limits, or designing a Dopa integration.
-
-Example skill path: `skills/dopa-api-integration/SKILL.md`
+Collected GitHub skill repository.
 
 ### [droftgamer-wq/researcher-skill](https://github.com/droftgamer-wq/researcher-skill)
 
@@ -820,9 +832,7 @@ Collected GitHub skill repository.
 
 ### [ipto-ai/RL-studio](https://github.com/ipto-ai/RL-studio)
 
-Build a local contextual bandit sandbox from approved labeled CSV or JSONL, verify a DMT delivery and evaluate a policy.
-
-Example skill path: `skills/rl-studio/SKILL.md`
+Collected GitHub skill repository.
 
 ### [irrrricardo/fig-cos](https://github.com/irrrricardo/fig-cos)
 
@@ -850,9 +860,7 @@ Collected GitHub skill repository.
 
 ### [Jason-Mar1/paper-sketch-flow](https://github.com/Jason-Mar1/paper-sketch-flow)
 
-根据论文、公式、代码或已有框架图绘制和改进科研手绘流程图、模型架构图、YOLOv5 结构图、算法示意图。适合“流程图 AI 味重”“把公式画出来”“重画论文方法图”“做成可编辑矢量图”或对比重画前后的两张图、制作离线滑动对比页、按主线与配色审图。支持中文与英文、分组 SVG、在 PowerPoint 里手动修改 SVG、Draw.io、PDF 和 PNG，可用 Blender 辅助展示编码层和掩码密度。
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [javidmardanov/paper-banana-skill](https://github.com/javidmardanov/paper-banana-skill)
 
@@ -1066,6 +1074,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [let778750-cpu/research-max](https://github.com/let778750-cpu/research-max)
+
+有实际资源取舍、需保护早期探索、局部验证持续扩张却难改判断或同类失败反复发生时使用。日常修改免填成本表。 Also for resource trade-offs, repeated-failure diagnosis, stop-loss decisions, and protecting early exploration; routine edits need no forms.
+
+Example skill path: `effort-guard/SKILL.md`
+
 ### [lhbsaa/apex-discovery](https://github.com/lhbsaa/apex-discovery)
 
 Collected GitHub skill repository.
@@ -1097,6 +1111,30 @@ Collected GitHub skill repository.
 ### [Lord1Egypt/scientific-agent-toolkit](https://github.com/Lord1Egypt/scientific-agent-toolkit)
 
 Collected GitHub skill repository.
+
+### [LORDOOLAA/lord-research-bio](https://github.com/LORDOOLAA/lord-research-bio)
+
+Estimates intracellular metabolic fluxes from steady-state carbon-13 isotope-tracing measurements using validated atom maps, mfapy isotope simulation, constrained multistart fitting, and flux-profile diagnostics. Use for 13C-MFA, carbon tracing, mass isotopomer distributions (MDVs/MIDs), positional isotopomers, parallel tracer experiments, and determining whether labeling data constrain a pathway flux. Distinguishes measured-label inference from COBRA flux balance analysis and flags experiments requiring nonstationary MFA.
+
+Example skill path: `skills/13c-metabolic-flux/SKILL.md`
+
+### [LORDOOLAA/lord-research-chemistry](https://github.com/LORDOOLAA/lord-research-chemistry)
+
+Synthesize the single strongest EVIDENCE-BOUND reviewer case to reject a paper, built ONLY from the evidence ledger (claims.json) + the other auditors' confirmed findings — never free-floating LLM critique. Two fresh cross-model codex threads: an attack writes the ~200-word rejection paragraph (every accusation tagged to an existing claim_id/finding_id), a defense decomposes it and rules each point against the anchored evidence. MEMO-ONLY: emits adversarial-case-builder.memo.md (fed to the adjudicator via --memo) and carries NO verdict weight — tools/adjudicate_findings.py lists it in ZERO_WEIGHT_SKILLS and caps it at info. Honest-null allowed (the paper may survive). Run LAST. Detect-only. Adapted from ARIS kill-argument. Triggers: "adversarial case", "strongest objection", "rejection memo", "kill argument", "最强拒稿点".
+
+Example skill path: `skills/adversarial-case-builder/SKILL.md`
+
+### [LORDOOLAA/lord-research-medicine](https://github.com/LORDOOLAA/lord-research-medicine)
+
+Synthesize the single strongest EVIDENCE-BOUND reviewer case to reject a paper, built ONLY from the evidence ledger (claims.json) + the other auditors' confirmed findings — never free-floating LLM critique. Two fresh cross-model codex threads: an attack writes the ~200-word rejection paragraph (every accusation tagged to an existing claim_id/finding_id), a defense decomposes it and rules each point against the anchored evidence. MEMO-ONLY: emits adversarial-case-builder.memo.md (fed to the adjudicator via --memo) and carries NO verdict weight — tools/adjudicate_findings.py lists it in ZERO_WEIGHT_SKILLS and caps it at info. Honest-null allowed (the paper may survive). Run LAST. Detect-only. Adapted from ARIS kill-argument. Triggers: "adversarial case", "strongest objection", "rejection memo", "kill argument", "最强拒稿点".
+
+Example skill path: `skills/adversarial-case-builder/SKILL.md`
+
+### [LORDOOLAA/lord-research-skills](https://github.com/LORDOOLAA/lord-research-skills)
+
+Synthesize the single strongest EVIDENCE-BOUND reviewer case to reject a paper, built ONLY from the evidence ledger (claims.json) + the other auditors' confirmed findings — never free-floating LLM critique. Two fresh cross-model codex threads: an attack writes the ~200-word rejection paragraph (every accusation tagged to an existing claim_id/finding_id), a defense decomposes it and rules each point against the anchored evidence. MEMO-ONLY: emits adversarial-case-builder.memo.md (fed to the adjudicator via --memo) and carries NO verdict weight — tools/adjudicate_findings.py lists it in ZERO_WEIGHT_SKILLS and caps it at info. Honest-null allowed (the paper may survive). Run LAST. Detect-only. Adapted from ARIS kill-argument. Triggers: "adversarial case", "strongest objection", "rejection memo", "kill argument", "最强拒稿点".
+
+Example skill path: `skills/adversarial-case-builder/SKILL.md`
 
 ### [LY2260879/scientific-illustrator-agent](https://github.com/LY2260879/scientific-illustrator-agent)
 
@@ -1916,15 +1954,11 @@ Collected GitHub skill repository.
 
 ### [yg20061104-sudo/atmos-grid-maps](https://github.com/yg20061104-sudo/atmos-grid-maps)
 
-绘制和核查大气与气候格点地图（atmospheric and climate spatial maps）。适用于规则经纬网格上的 NetCDF、xarray、ERA5、CMIP 数据，生成空间分布、基准距平（anomaly）和观测—模式偏差（bias）图及可追溯绘图规格。
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [yg20061104-sudo/atmos-nonmap-charts](https://github.com/yg20061104-sudo/atmos-nonmap-charts)
 
-检索、选型、核查与规范化绘制大气与气候科学顶刊非地图定量科研图表，覆盖 17 个学科分支、7 大图族、22 类图型和 103 个已核实案例。
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [yigityildiz0/scientific-agent-skills](https://github.com/yigityildiz0/scientific-agent-skills)
 
@@ -1954,6 +1988,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [YueQiandesedianzi/FigMeet](https://github.com/YueQiandesedianzi/FigMeet)
+
+使用 FigMeet 生成可编辑的科研组会汇报 PPT（.pptx）。按 brief.yaml 规范整理内容并渲染为 16:9 幻灯片，支持导入/配置模板（Tkinter 向导）、单页局部修改（--slide）与轻量历史快照（--history-dir）。当用户需要组会/进展/开题/综述汇报 PPT 时使用；仅统一现有 PPT 的字体配色等视觉样式（不涉及内容编排）时不用。
+
+Example skill path: `SKILL.md`
+
 ### [YuliaNuzhnenko/bioinformatics-agent-skills](https://github.com/YuliaNuzhnenko/bioinformatics-agent-skills)
 
 Collected GitHub skill repository.
@@ -1961,6 +2001,24 @@ Collected GitHub skill repository.
 ### [yuling-wu/neuro-ai-figure-throughline](https://github.com/yuling-wu/neuro-ai-figure-throughline)
 
 Collected GitHub skill repository.
+
+### [yybscjh123/bio-idea](https://github.com/yybscjh123/bio-idea)
+
+中文生物医学科研助手。用于科研选题、跨学科创意、项目风险与决策树、医学证据缺口、竞争假说与判别预测、头脑风暴和方案比较、AI 研究方法设计、论文查新与撞题分析。支持 Anthropic 科研问题选择、Idea Spark、Scoop Check 等七个内置模块，联合检索论文与 GEO 数据，核验 DOI、引用和开放全文。适合癌症、衰老、单细胞、空间组学、遗传互作、AI4Bio 和虚拟细胞。普通非科研检索、纯代码或润色任务无需触发。
+
+Example skill path: `SKILL.md`
+
+### [yybscjh123/figure-atlas](https://github.com/yybscjh123/figure-atlas)
+
+Design, revise and audit editable scientific figures from manuscripts, data and visual references. Use for 科研绘图、论文组图、国自然机制图、单细胞与空间组学、模型架构图、Graphical Abstract、R/Python plots, comparing layouts, matching a supplied example, or finding and inspecting scientific figure references.
+
+Example skill path: `SKILL.md`
+
+### [yybscjh123/teach-with-motion](https://github.com/yybscjh123/teach-with-motion)
+
+和生物信息学教师在对话中共创原创互动微课。适用于教师提出授课命题、上传 PPT、教材、论文图、数据库截图或分析结果，希望把生信难点讲成几分钟的动态演示，以及继续选故事、试美术、修改分镜、批准制作或排练。以 The Apple Paradox 与 The Vanishing Signal 为镜头参照，设计两到三个教学高潮。教师确认完整导演稿后才制作可手控的离线 HTML。普通生信答疑、科研分析或通用排版不触发。
+
+Example skill path: `SKILL.md`
 
 ### [zacklecon/claude-skills](https://github.com/zacklecon/claude-skills)
 

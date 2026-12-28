@@ -45,6 +45,15 @@
     "addedBy": "migration-script"
   },
   {
+    "fullName": "532025497/sports-sci-figures",
+    "cloneUrl": "https://github.com/532025497/sports-sci-figures.git",
+    "localPath": "open-source/532025497/sports-sci-figures",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/532025497/sports-sci-figures",
+    "addedAt": "2026-12-28T23:45:04.013931Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "6jm233333/PaperArc",
     "cloneUrl": "https://github.com/6jm233333/PaperArc.git",
     "localPath": "open-source/6jm233333/PaperArc",
@@ -999,6 +1008,42 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "LORDOOLAA/lord-research-bio",
+    "cloneUrl": "https://github.com/LORDOOLAA/lord-research-bio.git",
+    "localPath": "open-source/LORDOOLAA/lord-research-bio",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/LORDOOLAA/lord-research-bio",
+    "addedAt": "2026-12-28T23:43:44.376316Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "LORDOOLAA/lord-research-chemistry",
+    "cloneUrl": "https://github.com/LORDOOLAA/lord-research-chemistry.git",
+    "localPath": "open-source/LORDOOLAA/lord-research-chemistry",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/LORDOOLAA/lord-research-chemistry",
+    "addedAt": "2026-12-28T23:47:07.485324Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "LORDOOLAA/lord-research-medicine",
+    "cloneUrl": "https://github.com/LORDOOLAA/lord-research-medicine.git",
+    "localPath": "open-source/LORDOOLAA/lord-research-medicine",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/LORDOOLAA/lord-research-medicine",
+    "addedAt": "2026-12-28T23:48:38.765557Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "LORDOOLAA/lord-research-skills",
+    "cloneUrl": "https://github.com/LORDOOLAA/lord-research-skills.git",
+    "localPath": "open-source/LORDOOLAA/lord-research-skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/LORDOOLAA/lord-research-skills",
+    "addedAt": "2026-12-28T23:41:07.544451Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "LY2260879/scientific-illustrator-agent",
     "cloneUrl": "https://github.com/LY2260879/scientific-illustrator-agent.git",
     "localPath": "open-source/LY2260879/scientific-illustrator-agent",
@@ -1692,6 +1737,15 @@
     "addedBy": "codex-container-test"
   },
   {
+    "fullName": "YueQiandesedianzi/FigMeet",
+    "cloneUrl": "https://github.com/YueQiandesedianzi/FigMeet.git",
+    "localPath": "open-source/YueQiandesedianzi/FigMeet",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/YueQiandesedianzi/FigMeet",
+    "addedAt": "2026-12-28T23:45:09.993957Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "YuliaNuzhnenko/bioinformatics-agent-skills",
     "cloneUrl": "https://github.com/YuliaNuzhnenko/bioinformatics-agent-skills.git",
     "localPath": "open-source/YuliaNuzhnenko/bioinformatics-agent-skills",
@@ -1806,6 +1860,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/alexblogoodf/glyfiq-mcp",
     "addedAt": "2026-11-10T20:46:44.383464Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "allthingsgenome/weave",
+    "cloneUrl": "https://github.com/allthingsgenome/weave.git",
+    "localPath": "open-source/allthingsgenome/weave",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/allthingsgenome/weave",
+    "addedAt": "2026-12-28T23:44:01.087611Z",
     "addedBy": "github-actions"
   },
   {
@@ -2292,6 +2355,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/ddpoe/workflow-canvas",
     "addedAt": "2026-11-08T18:40:45.015742Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "ddunun/taste-amplifier",
+    "cloneUrl": "https://github.com/ddunun/taste-amplifier.git",
+    "localPath": "open-source/ddunun/taste-amplifier",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/ddunun/taste-amplifier",
+    "addedAt": "2026-12-28T23:42:04.291001Z",
     "addedBy": "github-actions"
   },
   {
@@ -3057,6 +3129,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/leo-cheung-itlger/rmbase-agent-skill",
     "addedAt": "2026-09-24T18:11:53.105107Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "let778750-cpu/research-max",
+    "cloneUrl": "https://github.com/let778750-cpu/research-max.git",
+    "localPath": "open-source/let778750-cpu/research-max",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/let778750-cpu/research-max",
+    "addedAt": "2026-12-28T23:44:50.640892Z",
     "addedBy": "github-actions"
   },
   {
@@ -4407,6 +4488,33 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/yuling-wu/neuro-ai-figure-throughline",
     "addedAt": "2026-12-25T19:36:47.053269Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "yybscjh123/bio-idea",
+    "cloneUrl": "https://github.com/yybscjh123/bio-idea.git",
+    "localPath": "open-source/yybscjh123/bio-idea",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/yybscjh123/bio-idea",
+    "addedAt": "2026-12-28T23:42:02.785946Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "yybscjh123/figure-atlas",
+    "cloneUrl": "https://github.com/yybscjh123/figure-atlas.git",
+    "localPath": "open-source/yybscjh123/figure-atlas",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/yybscjh123/figure-atlas",
+    "addedAt": "2026-12-28T23:45:05.759877Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "yybscjh123/teach-with-motion",
+    "cloneUrl": "https://github.com/yybscjh123/teach-with-motion.git",
+    "localPath": "open-source/yybscjh123/teach-with-motion",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/yybscjh123/teach-with-motion",
+    "addedAt": "2026-12-28T23:42:01.431219Z",
     "addedBy": "github-actions"
   },
   {
