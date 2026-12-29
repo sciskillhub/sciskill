@@ -720,6 +720,15 @@
     "addedBy": "migration-script"
   },
   {
+    "fullName": "Heinzt305/editable-scientific-diagrams",
+    "cloneUrl": "https://github.com/Heinzt305/editable-scientific-diagrams.git",
+    "localPath": "open-source/Heinzt305/editable-scientific-diagrams",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Heinzt305/editable-scientific-diagrams",
+    "addedAt": "2026-12-29T21:07:10.470975Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "HinaShirosaki/Hikari",
     "cloneUrl": "https://github.com/HinaShirosaki/Hikari.git",
     "localPath": "open-source/HinaShirosaki/Hikari",
@@ -3150,6 +3159,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "lio-snp/SciVisRecipe",
+    "cloneUrl": "https://github.com/lio-snp/SciVisRecipe.git",
+    "localPath": "open-source/lio-snp/SciVisRecipe",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/lio-snp/SciVisRecipe",
+    "addedAt": "2026-12-29T21:07:12.347274Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "lionelee/scifig",
     "cloneUrl": "https://github.com/lionelee/scifig.git",
     "localPath": "open-source/lionelee/scifig",
@@ -3978,6 +3996,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "sushuqiong/deep-explainer-skill",
+    "cloneUrl": "https://github.com/sushuqiong/deep-explainer-skill.git",
+    "localPath": "open-source/sushuqiong/deep-explainer-skill",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/sushuqiong/deep-explainer-skill",
+    "addedAt": "2026-12-29T21:05:47.195602Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "talharaziq/bioinformatics-agent-skills",
     "cloneUrl": "https://github.com/talharaziq/bioinformatics-agent-skills.git",
     "localPath": "open-source/talharaziq/bioinformatics-agent-skills",
@@ -4311,6 +4338,24 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "wycjyfsy888-stack/OptiVis-Toolkit",
+    "cloneUrl": "https://github.com/wycjyfsy888-stack/OptiVis-Toolkit.git",
+    "localPath": "open-source/wycjyfsy888-stack/OptiVis-Toolkit",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/wycjyfsy888-stack/OptiVis-Toolkit",
+    "addedAt": "2026-12-29T21:07:13.984513Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "wycjyfsy888-stack/figgate",
+    "cloneUrl": "https://github.com/wycjyfsy888-stack/figgate.git",
+    "localPath": "open-source/wycjyfsy888-stack/figgate",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/wycjyfsy888-stack/figgate",
+    "addedAt": "2026-12-29T21:07:15.612813Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "wzh517880/origin-scientific-plotting",
     "cloneUrl": "https://github.com/wzh517880/origin-scientific-plotting.git",
     "localPath": "open-source/wzh517880/origin-scientific-plotting",
@@ -4560,6 +4605,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/zeikar/tangent",
     "addedAt": "2026-10-04T17:59:43.082371Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "zengrui13a-png/bpc-bioinfo",
+    "cloneUrl": "https://github.com/zengrui13a-png/bpc-bioinfo.git",
+    "localPath": "open-source/zengrui13a-png/bpc-bioinfo",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/zengrui13a-png/bpc-bioinfo",
+    "addedAt": "2026-12-29T21:05:48.839266Z",
     "addedBy": "github-actions"
   },
   {
