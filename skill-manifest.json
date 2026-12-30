@@ -441,6 +441,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "Chunde/af3-msa-curation",
+    "cloneUrl": "https://github.com/Chunde/af3-msa-curation.git",
+    "localPath": "open-source/Chunde/af3-msa-curation",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Chunde/af3-msa-curation",
+    "addedAt": "2026-12-30T23:54:34.799667Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "ClawBio/ClawBio",
     "cloneUrl": "https://github.com/ClawBio/ClawBio.git",
     "localPath": "open-source/ClawBio/ClawBio",
@@ -1764,6 +1773,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "ZJC320/hidog-skill",
+    "cloneUrl": "https://github.com/ZJC320/hidog-skill.git",
+    "localPath": "open-source/ZJC320/hidog-skill",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/ZJC320/hidog-skill",
+    "addedAt": "2026-12-30T23:54:33.016330Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "Zchary1106/figurecraft",
     "cloneUrl": "https://github.com/Zchary1106/figurecraft.git",
     "localPath": "open-source/Zchary1106/figurecraft",
@@ -1897,6 +1915,15 @@
     "upstreamUrl": "https://github.com/ankitgupta9525/VMware-Monitor",
     "addedAt": "2026-04-11T17:13:45.527796Z",
     "addedBy": "migration-script"
+  },
+  {
+    "fullName": "anning777/jlu-academic-ppt",
+    "cloneUrl": "https://github.com/anning777/jlu-academic-ppt.git",
+    "localPath": "open-source/anning777/jlu-academic-ppt",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/anning777/jlu-academic-ppt",
+    "addedAt": "2026-12-30T23:56:07.667987Z",
+    "addedBy": "github-actions"
   },
   {
     "fullName": "anonymous-temp/EviMed-Science",
@@ -2175,6 +2202,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/chinsudraewn0010-pixel/scientific-editorial-skill",
     "addedAt": "2026-10-16T17:52:41.906453Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "cjj66696/scientific-figure-skills",
+    "cloneUrl": "https://github.com/cjj66696/scientific-figure-skills.git",
+    "localPath": "open-source/cjj66696/scientific-figure-skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/cjj66696/scientific-figure-skills",
+    "addedAt": "2026-12-30T23:56:05.840125Z",
     "addedBy": "github-actions"
   },
   {
@@ -3618,6 +3654,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "panGG-1105/ascend-studio",
+    "cloneUrl": "https://github.com/panGG-1105/ascend-studio.git",
+    "localPath": "open-source/panGG-1105/ascend-studio",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/panGG-1105/ascend-studio",
+    "addedAt": "2026-12-30T23:55:48.232856Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "patsnap/lifescience-plugin",
     "cloneUrl": "https://github.com/patsnap/lifescience-plugin.git",
     "localPath": "open-source/patsnap/lifescience-plugin",
@@ -4200,6 +4245,15 @@
     "defaultBranch": "master",
     "upstreamUrl": "https://github.com/u9401066/med-paper-assistant",
     "addedAt": "2026-08-17T15:15:05.828709Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "udondan/doctolib",
+    "cloneUrl": "https://github.com/udondan/doctolib.git",
+    "localPath": "open-source/udondan/doctolib",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/udondan/doctolib",
+    "addedAt": "2026-12-30T23:57:08.085119Z",
     "addedBy": "github-actions"
   },
   {

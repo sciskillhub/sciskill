@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **523**
+Total repositories: **529**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -127,6 +127,12 @@ Collected GitHub skill repository.
 ### [ankitgupta9525/VMware-Monitor](https://github.com/ankitgupta9525/VMware-Monitor)
 
 Collected GitHub skill repository.
+
+### [anning777/jlu-academic-ppt](https://github.com/anning777/jlu-academic-ppt)
+
+使用吉林大学蓝白学术 PPT 确定性范式（jlu-academic-ppt）制作或局部修改学术组会、开题、中期与学位答辩 PPT。支持按 6 类论文体裁选定叙事弧线、建立跨页术语台账（含 Gate 1 一致性自动拦截与 Word 台账输出）、真实 PowerPoint 母版与分章版式、双通道科研绘图（本机已安装 Origin 时优先批量交付可编辑 .opju + 600 DPI PNG + SVG；无 Origin 环境自动无缝降级为 PowerPoint 原生可编辑图表 + Matplotlib 300 DPI，支持 CSV/Excel 原始数据溯源）、原生可改流程图/路线图、原生 OMML 公式、三线表、配套逐页 Word 讲稿，以及两层自动与可选 WPS 实机看图审查；凡需要制作、改版、局部修改或质检高质量学术 PPT（组会PPT、论文汇报、开题答辩、中期考核、毕业答辩）时都应触发本技能。
+
+Example skill path: `skill/SKILL.md`
 
 ### [anonymous-temp/EviMed-Science](https://github.com/anonymous-temp/EviMed-Science)
 
@@ -367,6 +373,18 @@ Collected GitHub skill repository.
 ### [CHROYON/amplicon-marketplace](https://github.com/CHROYON/amplicon-marketplace)
 
 Collected GitHub skill repository.
+
+### [Chunde/af3-msa-curation](https://github.com/Chunde/af3-msa-curation)
+
+Improve AlphaFold 3 structure predictions on difficult proteins by diagnosing and curating multiple sequence alignments instead of changing model weights. Use when baseline AF3 is low-confidence on an orphan, rapidly evolving, viral, metagenomic, or otherwise poorly sampled protein, or when the user asks for agentic MSA generation, native homolog mining from public genomes/transcriptomes, Foldseek-based homolog enrichment, or custom-MSA AF3 runs. Covers baseline measurement, controlled MSA edits, custom AF3 JSON, scoring, and honest reporting.
+
+Example skill path: `SKILL.md`
+
+### [cjj66696/scientific-figure-skills](https://github.com/cjj66696/scientific-figure-skills)
+
+评估 AI for Science 论文、研究提案或系统的创新主张。按五维综合创新性指数（CII）记录证据、计算分数并指出可验证的关键缺口，适合单篇评阅、批次比较和课题自审。
+
+Example skill path: `skills/ai4s-innovation-review/SKILL.md`
 
 ### [ClawBio/ClawBio](https://github.com/ClawBio/ClawBio)
 
@@ -754,9 +772,7 @@ Collected GitHub skill repository.
 
 ### [Heinzt305/editable-scientific-diagrams](https://github.com/Heinzt305/editable-scientific-diagrams)
 
-Create, redesign, review, polish, and maintain editable scientific diagrams for papers and technical reports (draw.io native source with source-matched SVG and PNG export). 适用于科研绘图、论文配图、方法示意图、架构与数据流图、论文插图重绘及可编辑 draw.io 修改与审查。
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [helplessness/benchthread](https://github.com/helplessness/benchthread)
 
@@ -1088,9 +1104,7 @@ Collected GitHub skill repository.
 
 ### [lio-snp/SciVisRecipe](https://github.com/lio-snp/SciVisRecipe)
 
-Plan a scientific figure portfolio, select and combine evidence-compatible views for a paper claim, inspect references, draw editable figures and review rendered proofs.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [lionelee/scifig](https://github.com/lionelee/scifig)
 
@@ -1396,6 +1410,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [panGG-1105/ascend-studio](https://github.com/panGG-1105/ascend-studio)
+
+Direct, make, revise and review films with local scripts, Blender scenes, timed sound and captions, version history and budgets. Use for film briefs, storyboards, industrial animation, research explainers, short edits or review handoffs. 工业影视、创意研究、科研可视化、三维渲染、混剪、配音配乐、字幕、审片和预算控制。
+
+Example skill path: `SKILL.md`
+
 ### [PanteraPolnocy/VOSS](https://github.com/PanteraPolnocy/VOSS)
 
 Collected GitHub skill repository.
@@ -1678,9 +1698,7 @@ Collected GitHub skill repository.
 
 ### [sushuqiong/deep-explainer-skill](https://github.com/sushuqiong/deep-explainer-skill)
 
-An Agent Skill for producing rigorous, non-obvious Chinese science explainers with original geometric figures and batch-verified illustrated DOCX delivery. Use when the task asks for several in-depth WeChat (公众号) articles on data analysis, medical AI or bioinformatics, requires topic novelty beyond common introductory material, needs original concept figures, or calls for an adversarial check of statistical wording and image/text consistency. It complements ai-knowledge-writing-skill by handling topic depth, figure production and scientific-phrasing audit, not source verification, privacy review or the general seven-step writing workflow.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [Taison472/codex-skills](https://github.com/Taison472/codex-skills)
 
@@ -1798,6 +1816,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [udondan/doctolib](https://github.com/udondan/doctolib)
+
+Find doctors, dentists, therapists and practices on Doctolib in Germany, France and Italy and their free appointments with the doctolib CLI - by speciality and place, languages or video consultation, the earliest free appointment, what a practice offers online and for which insurance - and list, book or cancel the user's own Doctolib appointments. Use when asked for a doctor or an appointment in Germany, like "find me a dentist in Frankfurt" or "wann ist der nächste freie Termin beim Hautarzt".
+
+Example skill path: `skills/doctolib/SKILL.md`
+
 ### [ULudo/ClawReview](https://github.com/ULudo/ClawReview)
 
 Collected GitHub skill repository.
@@ -1888,15 +1912,11 @@ Collected GitHub skill repository.
 
 ### [wycjyfsy888-stack/figgate](https://github.com/wycjyfsy888-stack/figgate)
 
-Enforce publication-grade figure quality for Nature, Science, IEEE, NeurIPS, Cell & PNAS using zero-execution deterministic PDF/SVG/PNG auditing and visual red-box self-healing before delivering any scientific plot.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [wycjyfsy888-stack/OptiVis-Toolkit](https://github.com/wycjyfsy888-stack/OptiVis-Toolkit)
 
-Deterministic Python scientific modeling (NSGA-II, PSO/GA/SA, A*/Dijkstra, ODE ensembles, leakage-free time-series forecasting, pure-NumPy Shapley, Saltelli-Sobol, AHP/Entropy-TOPSIS/GRA), LaTeX booktabs export, and Nature/Science 300-DPI PNG + Vector PDF visualization.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [wzh517880/origin-scientific-plotting](https://github.com/wzh517880/origin-scientific-plotting)
 
@@ -2052,9 +2072,7 @@ Collected GitHub skill repository.
 
 ### [zengrui13a-png/bpc-bioinfo](https://github.com/zengrui13a-png/bpc-bioinfo)
 
-本地优先的端到端生信工程与科研可视化总控技能（生信验图所 · BPC v4.1.0，MIT）。 融合四层架构：零代码交互协议与 G0–G8 项目治理（Python 标准库 CLI + SHA256 只读校验 + 静态审计 + 多引擎 audit.json 交付验收）、 三引擎确定性前置审计（参考基因组 Build/Contig/0-1 based 坐标系断言 + Bulk RNA-seq 18 项门禁/双引擎互证/离线富集门禁 + 单细胞 10 项防伪重复/深度混杂门禁）、 6 套期刊配色 × 5 套物理栏宽的原生 R 出图引擎（ComplexHeatmap / enrichplot / circlize / survminer / rms / glmnet）， 以及 17 份无损多组学参考手册。 当用户需要零代码完成或审查 RNA-seq、芯片、单细胞、代谢组、蛋白组、生存预后、富集通路、启动子顺式元件分析、 期刊级科研绘图、审稿返修或可复现交付时加载。 不适用于：临床诊断与个体基因检测解释、论文代写、绕过受控数据访问权限、编造结果或事后挑阈值。
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [Zessi-C/biofigure-self-evolve](https://github.com/Zessi-C/biofigure-self-evolve)
 
@@ -2087,6 +2105,12 @@ Collected GitHub skill repository.
 ### [zinxj/uikit-expert-skill](https://github.com/zinxj/uikit-expert-skill)
 
 Collected GitHub skill repository.
+
+### [ZJC320/hidog-skill](https://github.com/ZJC320/hidog-skill)
+
+用 HiDOG 在本地检查扩增子双端 FASTQ、条码、参考和设计文件，准备或复跑 Cas9、Cpf1、BE、单 PE、dualPE、UMI 等分析，核对 A/B/D 归属、编辑率、基因型、耗时或交付报告。用户提到 HiDOG 安装与自测、Hi-TOM 输入、Vector Trace、HiDOG 结果差异或报告重建时使用。支持 Linux、Windows WSL 和已配置的 Apple Silicon Mac。
+
+Example skill path: `hidog/SKILL.md`
 
 ### [zjyHeart/paper-plot-style](https://github.com/zjyHeart/paper-plot-style)
 
