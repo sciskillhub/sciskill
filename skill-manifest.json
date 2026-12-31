@@ -648,6 +648,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "Flash2m/plotbeak",
+    "cloneUrl": "https://github.com/Flash2m/plotbeak.git",
+    "localPath": "open-source/Flash2m/plotbeak",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Flash2m/plotbeak",
+    "addedAt": "2026-12-31T20:50:39.163714Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "FqWan24/lab-paper-figure",
     "cloneUrl": "https://github.com/FqWan24/lab-paper-figure.git",
     "localPath": "open-source/FqWan24/lab-paper-figure",
@@ -996,6 +1005,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/KitsaCommunity/kitsa-mcp-server",
     "addedAt": "2026-12-22T20:15:42.195270Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "Kralie/Literature-Review-Skill",
+    "cloneUrl": "https://github.com/Kralie/Literature-Review-Skill.git",
+    "localPath": "open-source/Kralie/Literature-Review-Skill",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Kralie/Literature-Review-Skill",
+    "addedAt": "2026-12-31T20:48:30.806466Z",
     "addedBy": "github-actions"
   },
   {
@@ -1404,6 +1422,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "Rongji-Sun/sciplot-flow-skill",
+    "cloneUrl": "https://github.com/Rongji-Sun/sciplot-flow-skill.git",
+    "localPath": "open-source/Rongji-Sun/sciplot-flow-skill",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Rongji-Sun/sciplot-flow-skill",
+    "addedAt": "2026-12-31T20:49:06.848113Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "Runchuan-BU/BioClaw",
     "cloneUrl": "https://github.com/Runchuan-BU/BioClaw.git",
     "localPath": "open-source/Runchuan-BU/BioClaw",
@@ -1536,6 +1563,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/Sepanta-Yalameha/SIMBIOLOGY-MCP",
     "addedAt": "2026-07-17T15:12:15.640576Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "Sheldon-Du/follow-biotech",
+    "cloneUrl": "https://github.com/Sheldon-Du/follow-biotech.git",
+    "localPath": "open-source/Sheldon-Du/follow-biotech",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/Sheldon-Du/follow-biotech",
+    "addedAt": "2026-12-31T20:51:19.936765Z",
     "addedBy": "github-actions"
   },
   {
