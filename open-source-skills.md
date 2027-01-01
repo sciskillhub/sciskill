@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **533**
+Total repositories: **537**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -646,9 +646,7 @@ Collected GitHub skill repository.
 
 ### [Flash2m/plotbeak](https://github.com/Flash2m/plotbeak)
 
-用 PlotBeak（啄图）生成或续改能离线调色、改轴、移动元素并保存的科研图、定量图表和矢量示意图。支持按图层组合新图种。
-
-Example skill path: `editable-figure/SKILL.md`
+Collected GitHub skill repository.
 
 ### [fluxsci/flux](https://github.com/fluxsci/flux)
 
@@ -1052,9 +1050,7 @@ Collected GitHub skill repository.
 
 ### [Kralie/Literature-Review-Skill](https://github.com/Kralie/Literature-Review-Skill)
 
-Plan, execute, and audit evidence-led literature reviews, research background chapters, critical reading notes, and cross-disciplinary evidence syntheses. Use when the user wants a literature search plus critical appraisal, a review organized by research questions, or a defensible synthesis of existing papers; not for a simple citation lookup or ordinary prose proofreading.
-
-Example skill path: `literature-review/SKILL.md`
+Collected GitHub skill repository.
 
 ### [KumarNavish/MechanismFigures](https://github.com/KumarNavish/MechanismFigures)
 
@@ -1176,6 +1172,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [malabz/easymsa-mcp](https://github.com/malabz/easymsa-mcp)
+
+Use when aligning homologous DNA, RNA or protein FASTA (.fa/.fasta/.faa/.aln) sequences, running SuperMUSCLE, MAFFT, MUSCLE, HAlign, FMAlign2, minipoa or ReAlign-N, working with viral, organellar or rRNA cohorts, or performing alignment QC and coordinate slicing. 用于多序列比对（MSA）、核酸或蛋白质序列比对、比对精修、质量检查与区间切片。
+
+Example skill path: `skills/multiple-sequence-alignment/SKILL.md`
+
 ### [MarbuelB/AI-Forge-Research-Edition](https://github.com/MarbuelB/AI-Forge-Research-Edition)
 
 Collected GitHub skill repository.
@@ -1255,6 +1257,12 @@ Collected GitHub skill repository.
 ### [Motelume/research-paper-skills](https://github.com/Motelume/research-paper-skills)
 
 Collected GitHub skill repository.
+
+### [mpiai/af3-msa-curation](https://github.com/mpiai/af3-msa-curation)
+
+Improve AlphaFold 3 structure predictions on difficult proteins by diagnosing and curating multiple sequence alignments instead of changing model weights. Use when baseline AF3 is low-confidence on an orphan, rapidly evolving, viral, metagenomic, or otherwise poorly sampled protein, or when the user asks for agentic MSA generation, native homolog mining from public genomes/transcriptomes, Foldseek-based homolog enrichment, or custom-MSA AF3 runs. Covers baseline measurement, controlled MSA edits, custom AF3 JSON, scoring, and honest reporting.
+
+Example skill path: `SKILL.md`
 
 ### [mtchuang1981/clin-data-nav](https://github.com/mtchuang1981/clin-data-nav)
 
@@ -1550,9 +1558,7 @@ Collected GitHub skill repository.
 
 ### [Rongji-Sun/sciplot-flow-skill](https://github.com/Rongji-Sun/sciplot-flow-skill)
 
-科研发表级作图总控技能 (v1.0.0)。定位为“常规实验小表一站式出图 + 复杂单细胞/多组学下游发表级重绘引擎”。内置确定性 CLI (`sciplot_cli.py`) 与独立 Base-R 体检脚本 (`inspect_rds.R`)，免去模型每次手写读表/体检/环境探测/会话管理代码；原生支持常规表、Bulk RNA-seq、Seurat v5/v4 (`.rds`/`.RData`/`.rda`)、`.h5ad`、已导出的轻量化单细胞套装 (`exported_scrna_bundle`)、代谢组/脂质组、蛋白质组/修饰组、微生物组及临床生存/森林图/ML 评测；采用 `grill-me` 弹窗分轮对齐（`ask_user_question`，未装插件时自动降级为多轮文字确认）；可选联动任意路径安装的 AgentFigureGallery（支持完整 16,341 张图库、简易图库、`LIVING_STYLE_GUIDE.md` 与 `feedback` 闭环；未安装图库时亦支持直接上传期刊参考截图或使用内置顶刊色板独立运行），严格执行多图型独立出图、印刷级视觉自检与科研核查归档。
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [ruiwuniu/My-Academic-Skills](https://github.com/ruiwuniu/My-Academic-Skills)
 
@@ -1636,9 +1642,7 @@ Collected GitHub skill repository.
 
 ### [Sheldon-Du/follow-biotech](https://github.com/Sheldon-Du/follow-biotech)
 
-Curated frontier biomedicine, drug discovery, AI+Bio, and clinical translation digest - monitors medicinal chemists, physician-scientists, top journals, biotech newsletters, podcasts, lab YouTube channels, and BioTwitter experts (global + Chinese). Use when the user wants biotech/pharma/biomedicine insights or invokes /biotech. Zero dependencies and zero API keys required for RSS, journal, podcast, and YouTube sources.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [Shroomfaerie/veriglow-agent-map-skill](https://github.com/Shroomfaerie/veriglow-agent-map-skill)
 
@@ -1699,6 +1703,12 @@ Collected GitHub skill repository.
 ### [starvingarc/BRIDGE](https://github.com/starvingarc/BRIDGE)
 
 Collected GitHub skill repository.
+
+### [suanova/dsh-medicine](https://github.com/suanova/dsh-medicine)
+
+使用 AlphaFold2（经 ColabFold 封装）从氨基酸序列预测蛋白质单体与复合物的三维结构。 适用于单体折叠、蛋白-蛋白复合物建模、设计序列的自洽性验证（pLDDT / pTM / ipTM / PAE）。 要求 GPU；不含配体与核酸建模（此类任务改用 boltz / chai1 / openfold3）。
+
+Example skill path: `skills/alphafold2/SKILL.md`
 
 ### [Sulv-yi/bohr-product-weekly-skills](https://github.com/Sulv-yi/bohr-product-weekly-skills)
 
@@ -1859,6 +1869,12 @@ Collected GitHub skill repository.
 ### [Vajraaaang/bio-agent-harness](https://github.com/Vajraaaang/bio-agent-harness)
 
 Collected GitHub skill repository.
+
+### [vdshyyy/academic-workbench-skills](https://github.com/vdshyyy/academic-workbench-skills)
+
+数学建模的代码实现阶段：把模型说明落成可运行的 Python 或 MATLAB 代码，跑出真实结果表格、原始/过程/结果三类候选图和总体建模流程图，输出带随机种子与哈希的复现清单。不含选题与论文写作。Invoke when 用户要写求解代码、跑数模程序、出结果图和表，或说「编程手」「把模型实现出来」。
+
+Example skill path: `skills/math-coder/SKILL.md`
 
 ### [VILA-Lab/FigMirror](https://github.com/VILA-Lab/FigMirror)
 

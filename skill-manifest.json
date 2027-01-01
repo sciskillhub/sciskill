@@ -3303,6 +3303,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "malabz/easymsa-mcp",
+    "cloneUrl": "https://github.com/malabz/easymsa-mcp.git",
+    "localPath": "open-source/malabz/easymsa-mcp",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/malabz/easymsa-mcp",
+    "addedAt": "2027-01-01T21:11:56.373658Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "mateooo24/timework-skill",
     "cloneUrl": "https://github.com/mateooo24/timework-skill.git",
     "localPath": "open-source/mateooo24/timework-skill",
@@ -3426,6 +3435,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/mobashirrahman/agentic-scientist",
     "addedAt": "2026-11-27T22:32:34.703092Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "mpiai/af3-msa-curation",
+    "cloneUrl": "https://github.com/mpiai/af3-msa-curation.git",
+    "localPath": "open-source/mpiai/af3-msa-curation",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/mpiai/af3-msa-curation",
+    "addedAt": "2027-01-01T21:12:08.659999Z",
     "addedBy": "github-actions"
   },
   {
@@ -4068,6 +4086,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "suanova/dsh-medicine",
+    "cloneUrl": "https://github.com/suanova/dsh-medicine.git",
+    "localPath": "open-source/suanova/dsh-medicine",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/suanova/dsh-medicine",
+    "addedAt": "2027-01-01T21:12:07.020362Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "supaqwestil/scientific-editorial-skill",
     "cloneUrl": "https://github.com/supaqwestil/scientific-editorial-skill.git",
     "localPath": "open-source/supaqwestil/scientific-editorial-skill",
@@ -4309,6 +4336,15 @@
     "upstreamUrl": "https://github.com/unexplained-familyephedraceae871/openclaw-skill",
     "addedAt": "2026-04-11T17:13:46.388699Z",
     "addedBy": "migration-script"
+  },
+  {
+    "fullName": "vdshyyy/academic-workbench-skills",
+    "cloneUrl": "https://github.com/vdshyyy/academic-workbench-skills.git",
+    "localPath": "open-source/vdshyyy/academic-workbench-skills",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/vdshyyy/academic-workbench-skills",
+    "addedAt": "2027-01-01T21:13:20.953750Z",
+    "addedBy": "github-actions"
   },
   {
     "fullName": "vsff6/bioagent-genomics",
