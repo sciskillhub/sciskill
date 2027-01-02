@@ -1116,6 +1116,15 @@
     "addedBy": "github-actions"
   },
   {
+    "fullName": "LancetStudio/bio-vector-kit",
+    "cloneUrl": "https://github.com/LancetStudio/bio-vector-kit.git",
+    "localPath": "open-source/LancetStudio/bio-vector-kit",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/LancetStudio/bio-vector-kit",
+    "addedAt": "2027-01-02T19:16:24.489898Z",
+    "addedBy": "github-actions"
+  },
+  {
     "fullName": "LawrenceRiver/FigFox-Gen-skill",
     "cloneUrl": "https://github.com/LawrenceRiver/FigFox-Gen-skill.git",
     "localPath": "open-source/LawrenceRiver/FigFox-Gen-skill",
@@ -1158,6 +1167,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/LiX-Works/Origin_MCP-Skill_for_Scientific-Plots",
     "addedAt": "2026-10-11T18:39:55.684634Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "LifeSanctuary/Biomount",
+    "cloneUrl": "https://github.com/LifeSanctuary/Biomount.git",
+    "localPath": "open-source/LifeSanctuary/Biomount",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/LifeSanctuary/Biomount",
+    "addedAt": "2027-01-02T19:15:32.508749Z",
     "addedBy": "github-actions"
   },
   {
@@ -2202,6 +2220,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/cascamou/redpen-exam-tutor",
     "addedAt": "2026-12-16T06:55:41.780872Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "casenbenitez-creator/dichocore",
+    "cloneUrl": "https://github.com/casenbenitez-creator/dichocore.git",
+    "localPath": "open-source/casenbenitez-creator/dichocore",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/casenbenitez-creator/dichocore",
+    "addedAt": "2027-01-02T19:17:31.765301Z",
     "addedBy": "github-actions"
   },
   {
@@ -4578,6 +4605,15 @@
     "defaultBranch": "main",
     "upstreamUrl": "https://github.com/xuzhougeng/wisp-science",
     "addedAt": "2026-07-16T15:33:23.933108Z",
+    "addedBy": "github-actions"
+  },
+  {
+    "fullName": "xzx34/PaperDraw",
+    "cloneUrl": "https://github.com/xzx34/PaperDraw.git",
+    "localPath": "open-source/xzx34/PaperDraw",
+    "defaultBranch": "main",
+    "upstreamUrl": "https://github.com/xzx34/PaperDraw",
+    "addedAt": "2027-01-02T19:17:34.464218Z",
     "addedBy": "github-actions"
   },
   {

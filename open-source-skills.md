@@ -2,7 +2,7 @@
 
 Collected GitHub repositories that provide reusable skills, workflows, or domain-specific agent capabilities.
 
-Total repositories: **537**
+Total repositories: **541**
 
 ### [001TMF/pinakes](https://github.com/001TMF/pinakes)
 
@@ -331,6 +331,12 @@ Collected GitHub skill repository.
 ### [cascamou/redpen-exam-tutor](https://github.com/cascamou/redpen-exam-tutor)
 
 Collected GitHub skill repository.
+
+### [casenbenitez-creator/dichocore](https://github.com/casenbenitez-creator/dichocore)
+
+Composable Rust biostatistics pipeline (Table 1, Outliers/Fast-MCD, Multi-ROC DeLong, Uncertain Interval, Vickers DCA+Calibration, Power) with publication plots & strict QA.
+
+Example skill path: `python/dichocore/skills/biostat-pipeline/SKILL.md`
 
 ### [celikgo/GlowSky](https://github.com/celikgo/GlowSky)
 
@@ -1064,6 +1070,12 @@ Collected GitHub skill repository.
 
 Collected GitHub skill repository.
 
+### [LancetStudio/bio-vector-kit](https://github.com/LancetStudio/bio-vector-kit)
+
+Compose BioRender-grade, zero-AI-artifact, true-vector scientific mechanism figures, graphical abstracts, and cellular pathways by combining 9,000+ open-source medical illustrator SVGs (Bioicons, DBCLS TogoTV, Reactome, NIH/NIAID BioArt) with procedural biological brushes (curved phospholipid bilayers, cell clusters, DNA, arrows) via the bio-vector-kit MCP server or biofig CLI. Use whenever the user requests BioRender-style diagrams, SCI graphical abstracts, NSFC grant schematics, or editable SVG/PDF/AI biology figures.
+
+Example skill path: `skills/biorender-vector-composer/SKILL.md`
+
 ### [langxin11/maniplot](https://github.com/langxin11/maniplot)
 
 Collected GitHub skill repository.
@@ -1103,6 +1115,12 @@ Collected GitHub skill repository.
 ### [LHC0128/blender-scientific-modeling](https://github.com/LHC0128/blender-scientific-modeling)
 
 Collected GitHub skill repository.
+
+### [LifeSanctuary/Biomount](https://github.com/LifeSanctuary/Biomount)
+
+How to query biological databases through the biomount filesystem (tools, resources, PENDING retries, jq/TSV recipes). Read first.
+
+Example skill path: `biomount/skills/biomount-basics/SKILL.md`
 
 ### [lio-snp/SciVisRecipe](https://github.com/lio-snp/SciVisRecipe)
 
@@ -1174,9 +1192,7 @@ Collected GitHub skill repository.
 
 ### [malabz/easymsa-mcp](https://github.com/malabz/easymsa-mcp)
 
-Use when aligning homologous DNA, RNA or protein FASTA (.fa/.fasta/.faa/.aln) sequences, running SuperMUSCLE, MAFFT, MUSCLE, HAlign, FMAlign2, minipoa or ReAlign-N, working with viral, organellar or rRNA cohorts, or performing alignment QC and coordinate slicing. 用于多序列比对（MSA）、核酸或蛋白质序列比对、比对精修、质量检查与区间切片。
-
-Example skill path: `skills/multiple-sequence-alignment/SKILL.md`
+Collected GitHub skill repository.
 
 ### [MarbuelB/AI-Forge-Research-Edition](https://github.com/MarbuelB/AI-Forge-Research-Edition)
 
@@ -1260,9 +1276,7 @@ Collected GitHub skill repository.
 
 ### [mpiai/af3-msa-curation](https://github.com/mpiai/af3-msa-curation)
 
-Improve AlphaFold 3 structure predictions on difficult proteins by diagnosing and curating multiple sequence alignments instead of changing model weights. Use when baseline AF3 is low-confidence on an orphan, rapidly evolving, viral, metagenomic, or otherwise poorly sampled protein, or when the user asks for agentic MSA generation, native homolog mining from public genomes/transcriptomes, Foldseek-based homolog enrichment, or custom-MSA AF3 runs. Covers baseline measurement, controlled MSA edits, custom AF3 JSON, scoring, and honest reporting.
-
-Example skill path: `SKILL.md`
+Collected GitHub skill repository.
 
 ### [mtchuang1981/clin-data-nav](https://github.com/mtchuang1981/clin-data-nav)
 
@@ -1706,9 +1720,7 @@ Collected GitHub skill repository.
 
 ### [suanova/dsh-medicine](https://github.com/suanova/dsh-medicine)
 
-使用 AlphaFold2（经 ColabFold 封装）从氨基酸序列预测蛋白质单体与复合物的三维结构。 适用于单体折叠、蛋白-蛋白复合物建模、设计序列的自洽性验证（pLDDT / pTM / ipTM / PAE）。 要求 GPU；不含配体与核酸建模（此类任务改用 boltz / chai1 / openfold3）。
-
-Example skill path: `skills/alphafold2/SKILL.md`
+Collected GitHub skill repository.
 
 ### [Sulv-yi/bohr-product-weekly-skills](https://github.com/Sulv-yi/bohr-product-weekly-skills)
 
@@ -1872,9 +1884,7 @@ Collected GitHub skill repository.
 
 ### [vdshyyy/academic-workbench-skills](https://github.com/vdshyyy/academic-workbench-skills)
 
-数学建模的代码实现阶段：把模型说明落成可运行的 Python 或 MATLAB 代码，跑出真实结果表格、原始/过程/结果三类候选图和总体建模流程图，输出带随机种子与哈希的复现清单。不含选题与论文写作。Invoke when 用户要写求解代码、跑数模程序、出结果图和表，或说「编程手」「把模型实现出来」。
-
-Example skill path: `skills/math-coder/SKILL.md`
+Collected GitHub skill repository.
 
 ### [VILA-Lab/FigMirror](https://github.com/VILA-Lab/FigMirror)
 
@@ -2007,6 +2017,12 @@ Collected GitHub skill repository.
 ### [xuzhougeng/wisp-science](https://github.com/xuzhougeng/wisp-science)
 
 Collected GitHub skill repository.
+
+### [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw)
+
+Figures and tables for research papers, from Figure 1 to an appendix table. Use it when a display of a LaTeX paper is to be designed, drawn, refined, proofread or installed. Several model artists draw the same display in parallel, the author picks one by eye, and the pick is refined, proofread and put into the paper. Not for writing the text of a paper.
+
+Example skill path: `SKILL.md`
 
 ### [yangsong0626/medchem-design-skills](https://github.com/yangsong0626/medchem-design-skills)
 
